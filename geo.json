@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-23T12:43:37+09:00",
+ "generatedAt": "2026-11-30T13:15:45+09:00",
  "bots": [
   "GPTBot",
   "OAI-SearchBot",
@@ -117,7 +117,7 @@
    "label": "전자신문",
    "blocked": [],
    "partial": [],
-   "robots": false
+   "robots": true
   },
   {
    "host": "www.mt.co.kr",
@@ -214,16 +214,18 @@
    "label": "연합뉴스",
    "blocked": [
     "GPTBot",
-    "OAI-SearchBot",
-    "ChatGPT-User",
     "PerplexityBot",
     "ClaudeBot",
-    "Google-Extended",
     "CCBot",
     "meta-externalagent",
     "Applebot-Extended"
    ],
-   "partial": [],
+   "partial": [
+    "OAI-SearchBot",
+    "ChatGPT-User",
+    "Claude-SearchBot",
+    "Google-Extended"
+   ],
    "robots": true
   }
  ],
@@ -251,7 +253,7 @@
     "ShippingService"
    ],
    "contentLd": [],
-   "chars": 9047,
+   "chars": 9054,
    "canonical": "http://www.aqaralife.kr/",
    "updated": ""
   },
@@ -278,7 +280,7 @@
     "ShippingService"
    ],
    "contentLd": [],
-   "chars": 10024,
+   "chars": 10031,
    "canonical": "http://www.aqaralife.kr/aqaralife",
    "updated": ""
   },
@@ -305,7 +307,7 @@
     "ShippingService"
    ],
    "contentLd": [],
-   "chars": 10024,
+   "chars": 10031,
    "canonical": "http://www.aqaralife.kr/aqaralife",
    "updated": ""
   },
@@ -332,7 +334,7 @@
     "ShippingService"
    ],
    "contentLd": [],
-   "chars": 9365,
+   "chars": 9372,
    "canonical": "http://www.aqaralife.kr/111",
    "updated": ""
   },
@@ -359,7 +361,7 @@
     "ShippingService"
    ],
    "contentLd": [],
-   "chars": 9860,
+   "chars": 9867,
    "canonical": "http://www.aqaralife.kr/smarthome-bible",
    "updated": ""
   },
@@ -394,7 +396,7 @@
     "ShippingService"
    ],
    "contentLd": [],
-   "chars": 8429,
+   "chars": 8436,
    "canonical": "http://www.aqaralife.kr/blog",
    "updated": "2026-10-16"
   },
@@ -421,9 +423,9 @@
     "ShippingService"
    ],
    "contentLd": [],
-   "chars": 9314,
+   "chars": 9146,
    "canonical": "http://www.aqaralife.kr/newsroom",
-   "updated": "2026-10-16"
+   "updated": "2026-11-25"
   },
   {
    "label": "뉴스레터",
@@ -448,7 +450,7 @@
     "ShippingService"
    ],
    "contentLd": [],
-   "chars": 8197,
+   "chars": 7833,
    "canonical": "http://www.aqaralife.kr/newsletter",
    "updated": ""
   },
@@ -511,7 +513,7 @@
    "desc": "배선 설계부터 기기 연동, 자동화 시나리오 설정까지. 스마트홈 전문가가 직접 상담하고 시행착오 없는 설계를 제안합니다.",
    "descLen": 66,
    "h1": 0,
-   "h2": 6,
+   "h2": 4,
    "ld": [
     "DefinedRegion",
     "ImageObject",
@@ -523,7 +525,7 @@
     "ShippingService"
    ],
    "contentLd": [],
-   "chars": 10191,
+   "chars": 9371,
    "canonical": "http://www.aqaralife.kr/si_service",
    "updated": ""
   },
@@ -550,7 +552,7 @@
     "ShippingService"
    ],
    "contentLd": [],
-   "chars": 8045,
+   "chars": 8052,
    "canonical": "http://www.aqaralife.kr/case",
    "updated": ""
   },
@@ -580,7 +582,7 @@
    "contentLd": [
     "VideoObject"
    ],
-   "chars": 10410,
+   "chars": 10417,
    "canonical": "http://www.aqaralife.kr/company-platform",
    "updated": ""
   },
@@ -607,7 +609,7 @@
     "ShippingService"
    ],
    "contentLd": [],
-   "chars": 14006,
+   "chars": 14013,
    "canonical": "http://www.aqaralife.kr/inrequest",
    "updated": ""
   },
@@ -634,7 +636,7 @@
     "ShippingService"
    ],
    "contentLd": [],
-   "chars": 8804,
+   "chars": 8800,
    "canonical": "http://www.aqaralife.kr/partnership",
    "updated": ""
   }
