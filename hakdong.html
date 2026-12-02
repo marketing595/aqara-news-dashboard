@@ -398,6 +398,8 @@
       .brand h1{font-size:16px}
       .hdr-nav .nav-link{display:none}
       .hdr-nav .btn{margin-left:0;padding:8px 13px;font-size:13px}
+      .hdr-nav{gap:6px}
+      .hdr-nav .btn{height:34px;padding:0 12px}
       .wrap{grid-template-columns:1fr;grid-template-rows:40vh minmax(0,1fr);height:auto;min-height:calc(100dvh - var(--hdr))}
       .wrap.list-only{grid-template-rows:0 minmax(0,1fr)}
       .wrap.list-only .mapwrap{display:none}
@@ -422,6 +424,7 @@
         <button class="nav-link" onclick="navMap()">지도 전체 보기</button>
         <button class="nav-link" onclick="flyHQ()">아카라라이프 쇼룸</button>
         <button class="nav-link" onclick="setFilter('route')">내 코스 <span id="rtCnt"></span></button>
+        <a class="btn dark sm bookbtn" href="https://map.naver.com/p/entry/place/1739537271?placePath=%2Fticket%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612021128%26locale%3Dko%26svcName%3Dmap_pcv5&c=15.00,0,0,0,dh" onclick="return goBook(this)" target="_blank" rel="noopener">쇼룸 예약하기</a>
         <button class="btn primary sm" onclick="openBenefit()">웰컴 쿠폰 받기</button>
       </nav>
     </div>
@@ -760,7 +763,7 @@
     return `<div class="pp" style="--c:${c.color}"><span class="en">${brandHtml(s.en)}</span>
       <div class="nm">${esc(s.n)}</div>
       <div class="ds">${esc(s.d||'')}</div><div class="ad">${esc(s.a||'')}</div>
-      <div class="acts">${s.hl&&!PARK_ONLY?`<button class="btn primary sm" onclick="openBenefit()">웰컴 쿠폰</button>`:''}${s.id&&!PARK_ONLY?saveBtn(s.id):''}<a class="btn sm" href="${naverUrl(s)}" target="_blank" rel="noopener">네이버지도 ↗</a></div></div>`; }
+      <div class="acts">${s.hl&&!PARK_ONLY?`<a class="btn primary sm" href="${esc(bookUrl())}" onclick="return goBook(this)" target="_blank" rel="noopener">쇼룸 예약하기</a><button class="btn sm" onclick="openBenefit()">웰컴 쿠폰</button>`:''}${s.id&&!PARK_ONLY?saveBtn(s.id):''}<a class="btn sm" href="${naverUrl(s)}" target="_blank" rel="noopener">네이버지도 ↗</a></div></div>`; }
   const winHtml=s=>`<div class="nwin"><button class="x" onclick="closeInfo()" aria-label="닫기">×</button>${popupHtml(s)}</div>`;
   function openInfo(id){ const s=SPOTS.find(x=>x.id===id); if(!s||!MAP) return;
     const big=s.hl&&FILTER!=='route'; INFO_ID=id;
@@ -791,6 +794,13 @@
     if(window.innerWidth<=860) setMobileView('map');   // 목록만 보던 중이면 지도로 되돌린다
     flyTo(s.lat,s.lng,17,700); setTimeout(()=>openInfo(id),520); setActive(id,!fromList);
   }
+  /* 쇼룸 예약 = 네이버 예약 탭(hakdong.json benefits의 link). 클릭 수는 hakdong/stats/<KST 날짜>/book */
+  const BOOK_URL='https://map.naver.com/p/entry/place/1739537271?placePath=%2Fticket%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612021128%26locale%3Dko%26svcName%3Dmap_pcv5&c=15.00,0,0,0,dh';
+  function bookUrl(){ return BOOK_URL; }
+  function goBook(a){ a.href=bookUrl();
+    try{ if(DB){ const day=new Date(Date.now()+9*36e5).toISOString().slice(0,10); DB.ref('hakdong/stats/'+day+'/book').transaction(n=>(n||0)+1).catch(()=>{}); } }catch(e){}
+    try{ window.va&&window.va('event',{name:'book_click'}); }catch(e){}
+    return true; }
   function flyHQ(){ const s=SPOTS.find(x=>x.hl)||SPOTS.find(x=>x.cat==='iot'); if(s) focusSpot(s.id,true); }
 
   /* ───────── 주차장 탭 ─────────
