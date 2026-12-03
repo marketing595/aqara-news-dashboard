@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03 02:52",
+ "generatedAt": "2026-12-03 21:04",
  "months": [
   {
    "month": "2021-03",
@@ -249,9 +249,9 @@
   {
    "month": "2025-12",
    "blog": 24,
-   "youtube": 4,
+   "youtube": 3,
    "instagram": 3,
-   "total": 31
+   "total": 30
   },
   {
    "month": "2026-01",
@@ -329,6 +329,13 @@
    "youtube": 1,
    "instagram": 2,
    "total": 4
+  },
+  {
+   "month": "2026-12",
+   "blog": 0,
+   "youtube": 0,
+   "instagram": 1,
+   "total": 1
   }
  ]
 }
