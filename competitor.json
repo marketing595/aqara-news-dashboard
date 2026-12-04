@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03 19:18",
+ "generatedAt": "2026-12-05 02:04",
  "brands": [
   {
    "name": "아카라",
@@ -129,7 +129,7 @@
     "아카라 l100",
     "아카라카",
     "명조 아카라이브",
-    "원신 아카라이브"
+    "아카라이브 핫딜"
    ],
    "recent": [
     {
@@ -447,31 +447,31 @@
    "name": "삼성 스마트싱스",
    "me": false,
    "query": "삼성 스마트싱스",
-   "total": 69988,
+   "total": 69990,
    "sentiment": {
-    "pos": 32,
-    "neu": 26,
-    "neg": 2
+    "pos": 31,
+    "neu": 28,
+    "neg": 1
    },
    "keywords": [
     [
      "AI",
-     47
+     46
     ],
     [
      "삼성전자서비스",
-     29
+     23
     ],
     [
      "SmartThings",
      18
     ],
     [
-     "개최",
-     13
+     "시니어",
+     12
     ],
     [
-     "시니어",
+     "개최",
      12
     ],
     [
@@ -483,12 +483,20 @@
      11
     ],
     [
-     "제품을",
+     "역량과",
      11
     ],
     [
-     "역량과",
-     11
+     "갤럭시",
+     10
+    ],
+    [
+     "모바일",
+     10
+    ],
+    [
+     "삼성전자는",
+     10
     ],
     [
      "AI홈",
@@ -499,20 +507,16 @@
      10
     ],
     [
-     "활용",
+     "제품을",
      10
     ],
     [
-     "역량",
+     "활용",
      9
     ],
     [
      "기술경진",
      9
-    ],
-    [
-     "삼성전자는",
-     8
     ],
     [
      "혁신",
@@ -521,16 +525,12 @@
     [
      "안전",
      8
-    ],
-    [
-     "플랫폼",
-     8
     ]
    ],
    "posWords": [
     [
      "혁신",
-     21
+     20
     ],
     [
      "강화",
@@ -566,14 +566,26 @@
     "삼성 스마트싱스 허브",
     "삼성 스마트싱스",
     "삼성 스마트싱스 파인드",
+    "삼성 스마트싱스 연결",
     "삼성 스마트싱스 세탁기",
     "삼성 스마트싱스 허브 5세대",
-    "삼성 스마트싱스 스위치",
     "삼성 스마트싱스 공유",
-    "삼성 스마트싱스 도어락",
-    "삼성 스마트싱스 위치"
+    "삼성 스마트싱스 위치",
+    "삼성 스마트싱스 도어락"
    ],
    "recent": [
+    {
+     "title": "[단독]갤럭시부터 가전까지…삼성 '연결 생태계' 겨눈 美 특허분쟁, 4개...",
+     "source": "newskr.kr",
+     "date": "2026-12-04",
+     "link": "http://www.newskr.kr/news/articleView.html?idxno=108551"
+    },
+    {
+     "title": "삼성전자, CES 2027서 TV·가전·모바일 잇는 AI 통합 경험 공개",
+     "source": "dailypop.kr",
+     "date": "2026-12-04",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105355"
+    },
     {
      "title": "충남개발공사, 'AI스마트빌리지 : 충남혁신도시 주거건축의 미래' 세미...",
      "source": "cctimes.kr",
@@ -651,18 +663,6 @@
      "source": "ebn.co.kr",
      "date": "2026-12-02",
      "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733545"
-    },
-    {
-     "title": "삼성전자 자회사 플랙트그룹, 美 MS 우수 협력사상…\"AI 데이터센터 공...",
-     "source": "뉴시스",
-     "date": "2026-12-01",
-     "link": "https://n.news.naver.com/mnews/article/003/0014355458?sid=101"
-    },
-    {
-     "title": "삼성·테슬라 휴머노이드 격돌…가사노동 하루 2시간 겨냥",
-     "source": "g-enews.com",
-     "date": "2026-12-01",
-     "link": "https://www.g-enews.com/view.php?ud=2026113021040056709a1f309431_1"
     }
    ]
   },
@@ -670,90 +670,90 @@
    "name": "LG 씽큐",
    "me": false,
    "query": "LG 씽큐",
-   "total": 78510,
+   "total": 78518,
    "sentiment": {
-    "pos": 17,
-    "neu": 43,
+    "pos": 16,
+    "neu": 44,
     "neg": 0
    },
    "keywords": [
     [
      "LG전자",
-     71
+     67
     ],
     [
      "콜드체인",
-     58
-    ],
-    [
-     "시스템",
      49
     ],
     [
      "온도",
-     48
+     42
     ],
     [
-     "원격",
-     43
-    ],
-    [
-     "외부에서도",
+     "시스템",
      40
     ],
     [
-     "연동하면",
-     36
+     "원격",
+     39
     ],
     [
-     "실시간",
-     36
-    ],
-    [
-     "건물",
+     "외부에서도",
      34
     ],
     [
-     "사업장에서는",
+     "연동하면",
      32
+    ],
+    [
+     "실시간",
+     32
+    ],
+    [
+     "건물",
+     30
+    ],
+    [
+     "ThinQ",
+     28
     ],
     [
      "제어가",
-     32
+     28
     ],
     [
      "제어",
-     32
+     27
+    ],
+    [
+     "사업장에서는",
+     26
     ],
     [
      "냉장",
-     30
-    ],
-    [
-     "중앙",
-     30
-    ],
-    [
-     "멀티",
-     29
+     25
     ],
     [
      "앱과",
-     28
+     25
     ],
     [
-     "가능하다",
-     28
+     "중앙",
+     25
     ],
     [
-     "대규모",
-     28
+     "ACP",
+     24
+    ],
+    [
+     "냉난방",
+     24
     ]
    ],
    "posWords": [
     [
      "공략",
-     12
+     11
     ],
     [
      "강화",
@@ -773,14 +773,62 @@
     "lg 씽큐온",
     "lg 씽큐 와이파이",
     "lg 씽큐 연결",
-    "lg 씽큐 에어컨",
-    "lg 씽큐 냉장고",
     "lg 씽큐 세탁기",
     "lg 씽큐 티비연결",
-    "lg 씽큐온 구매방법",
-    "lg 씽큐 온 출시일"
+    "lg 씽큐 냉장고",
+    "lg 씽큐 에어컨",
+    "lg 씽큐 온 출시일",
+    "lg 씽큐 클로 출시일"
    ],
    "recent": [
+    {
+     "title": "8개월 만에 B2C·AX 수장 교체…박윤영號 KT 인사 문법 바뀌었다",
+     "source": "bloter.net",
+     "date": "2026-12-04",
+     "link": "https://n.news.naver.com/mnews/article/293/0000094320?sid=105"
+    },
+    {
+     "title": "\"내 일정 뭐야?\" AI홈 허브 LG 씽큐 온, 목소리까지 알아듣는다",
+     "source": "news.bizwatch.co.kr",
+     "date": "2026-12-04",
+     "link": "https://n.news.naver.com/mnews/article/648/0000053286?sid=101"
+    },
+    {
+     "title": "사용자 목소리 가려내는 '보이스 ID' 달았다…LG 씽큐 온, 초개인화 AI홈...",
+     "source": "consumernews.co.kr",
+     "date": "2026-12-04",
+     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769799"
+    },
+    {
+     "title": "LG전자 '씽큐 온', 가족 목소리 구분해 개인 일정 안내",
+     "source": "fieldnews.kr",
+     "date": "2026-12-04",
+     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33681"
+    },
+    {
+     "title": "LG전자, AI홈 허브 'LG 씽큐 온'에 고객 식별 '보이스 ID' 기능 탑재",
+     "source": "womentimes.co.kr",
+     "date": "2026-12-04",
+     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108551"
+    },
+    {
+     "title": "목소리로 가족 구분…LG전자, AI홈 진화",
+     "source": "it.chosun.com",
+     "date": "2026-12-04",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002676"
+    },
+    {
+     "title": "LG전자, 씽큐 온에 ‘보이스 ID’ 탑재…가족 목소리 구분해 개인 일정...",
+     "source": "thetracker.co.kr",
+     "date": "2026-12-04",
+     "link": "https://thetracker.co.kr/View.aspx?No=4344195"
+    },
+    {
+     "title": "LG 씽큐 온, 가족 목소리 구분한다…AI 보이스로 맞춤형 홈 구현",
+     "source": "greened.kr",
+     "date": "2026-12-04",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=356489"
+    },
     {
      "title": "프리미엄 소형가전 노리는 LG…첫 헤어드라이어 '에어듀' 언제 나오나",
      "source": "이데일리",
@@ -822,54 +870,6 @@
      "source": "segye.com",
      "date": "2026-12-01",
      "link": "https://n.news.naver.com/mnews/article/022/0004179397?sid=101"
-    },
-    {
-     "title": "신선식품 최적화 ‘LG 멀티 V 콜드체인 시스템’ 출시",
-     "source": "donga.com",
-     "date": "2026-12-01",
-     "link": "https://n.news.naver.com/mnews/article/020/0003766338?sid=101"
-    },
-    {
-     "title": "LG전자 ‘신선식품 저온유통’ 시장 공략",
-     "source": "joongang.co.kr",
-     "date": "2026-12-01",
-     "link": "https://n.news.naver.com/mnews/article/025/0003569065?sid=101"
-    },
-    {
-     "title": "LG전자, 고효율 냉장·냉동 솔루션 출시…콜드체인 시장 공략",
-     "source": "biztribune.co.kr",
-     "date": "2026-11-30",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363472"
-    },
-    {
-     "title": "LG전자, 신선식품 저온 유통 겨냥 '멀티 V 콜드체인 시스템' 선봬",
-     "source": "efnews.co.kr",
-     "date": "2026-11-30",
-     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134418"
-    },
-    {
-     "title": "LG전자, 실외기4대 하나로 묶은 냉장·냉동시스템으로 콜드체인 공략",
-     "source": "catchnews.kr",
-     "date": "2026-11-30",
-     "link": "https://www.catchnews.kr/news/articleView.html?idxno=131146"
-    },
-    {
-     "title": "LG전자, 싱가포르에 AI홈 체험 매장 열어…동남아 시장 넓힌다",
-     "source": "ebn.co.kr",
-     "date": "2026-11-30",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1732633"
-    },
-    {
-     "title": "실외기 통합·부품 일괄 공급…LG전자, 저온창고 솔루션 출시",
-     "source": "newstomato.com",
-     "date": "2026-11-30",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1322400&inflow=N"
-    },
-    {
-     "title": "LG전자, 신선식품 겨냥 '콜드체인' 신제품 출시…\"실외기 4대 배관 하나...",
-     "source": "bizwnews.com",
-     "date": "2026-11-30",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=153751"
     }
    ]
   },
@@ -877,102 +877,106 @@
    "name": "구글홈",
    "me": false,
    "query": "구글 홈",
-   "total": 76718,
+   "total": 76733,
    "sentiment": {
-    "pos": 30,
-    "neu": 19,
-    "neg": 11
+    "pos": 20,
+    "neu": 28,
+    "neg": 12
    },
    "keywords": [
     [
      "AI",
-     52
-    ],
-    [
-     "냅냅",
-     35
+     41
     ],
     [
      "통신",
-     28
+     16
     ],
     [
-     "데이터",
-     28
+     "냅냅",
+     16
     ],
     [
      "KT",
-     26
+     15
     ],
     [
-     "고객은",
-     24
+     "으로",
+     14
+    ],
+    [
+     "가족",
+     13
+    ],
+    [
+     "아래는",
+     13
+    ],
+    [
+     "번역한",
+     13
+    ],
+    [
+     "데이터",
+     12
+    ],
+    [
+     "기사를",
+     12
+    ],
+    [
+     "번역",
+     12
+    ],
+    [
+     "기사의",
+     12
+    ],
+    [
+     "전문",
+     12
     ],
     [
      "라이트",
-     23
+     12
     ],
     [
-     "플러스",
-     22
+     "입니다",
+     11
     ],
     [
-     "화면에서",
-     20
+     "오류가",
+     11
     ],
     [
-     "티빙",
-     20
-    ],
-    [
-     "유튜브",
-     20
-    ],
-    [
-     "프리미엄",
-     20
+     "고객은",
+     11
     ],
     [
      "적립",
-     19
-    ],
-    [
-     "광고형",
-     19
-    ],
-    [
-     "스탠다드",
-     19
-    ],
-    [
-     "이용량과",
-     18
-    ],
-    [
-     "주요",
-     18
-    ],
-    [
-     "직접",
-     17
+     11
     ]
    ],
    "posWords": [
     [
      "프리미엄",
-     20
-    ],
-    [
-     "글로벌",
-     3
+     10
     ],
     [
      "투자",
      3
     ],
     [
-     "수출",
+     "글로벌",
      2
+    ],
+    [
+     "인기",
+     1
+    ],
+    [
+     "강화",
+     1
     ],
     [
      "호평",
@@ -983,7 +987,7 @@
      1
     ],
     [
-     "우수",
+     "수출",
      1
     ]
    ],
@@ -995,100 +999,100 @@
     "구글 홈페이지",
     "구글 홈 미니 1세대",
     "구글 홈 미니 2세대",
-    "구글 홈바 삭제 방법",
     "구글 홈 미니 초기화",
-    "구글 홈 제미나이"
+    "구글 홈바 삭제 방법",
+    "구글 홈 연결"
    ],
    "recent": [
     {
-     "title": "[재계 투데이] 삼성전자, CES 앞서 '더 퍼스트 룩' 연다 外",
-     "source": "news.dealsitetv.com",
-     "date": "2026-12-03",
-     "link": "https://news.dealsitetv.com/articles/179622"
+     "title": "\"내 일정 뭐야?\" AI홈 허브 LG 씽큐 온, 목소리까지 알아듣는다",
+     "source": "news.bizwatch.co.kr",
+     "date": "2026-12-04",
+     "link": "https://n.news.naver.com/mnews/article/648/0000053286?sid=101"
     },
     {
-     "title": "[통신 풍향계] KT 'AI 토큰 5000억개 처리'·LGU+ '구세군 자선냄비 설치...",
-     "source": "newsworks.co.kr",
-     "date": "2026-12-03",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905436"
+     "title": "사용자 목소리 가려내는 '보이스 ID' 달았다…LG 씽큐 온, 초개인화 AI홈...",
+     "source": "consumernews.co.kr",
+     "date": "2026-12-04",
+     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769799"
     },
     {
-     "title": "[IT는 지금] 카카오, ‘모두의 카톡설명서’ 리뉴얼 공개 外",
-     "source": "dealsite.co.kr",
-     "date": "2026-12-03",
-     "link": "https://dealsite.co.kr/articles/174009"
+     "title": "LG전자 '씽큐 온', 가족 목소리 구분해 개인 일정 안내",
+     "source": "fieldnews.kr",
+     "date": "2026-12-04",
+     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33681"
     },
     {
-     "title": "[산업 브리핑] SK텔레콤·KT·LG유플러스·SK브로드밴드",
-     "source": "niceeconomy.co.kr",
-     "date": "2026-12-03",
-     "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92157"
+     "title": "LG전자, AI홈 허브 'LG 씽큐 온'에 고객 식별 '보이스 ID' 기능 탑재",
+     "source": "womentimes.co.kr",
+     "date": "2026-12-04",
+     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108551"
     },
     {
-     "title": "[고삼석 칼럼] CES가 보여준 AI 기술 트렌드와 미래",
-     "source": "지디넷",
-     "date": "2026-12-03",
-     "link": "https://n.news.naver.com/mnews/article/092/0002448051?sid=105"
-    },
-    {
-     "title": "[통신업계 소식] KT, 국내 추론 AI 모델로 글로벌 AI 토큰 시장서 성과 ...",
-     "source": "viva100.com",
-     "date": "2026-12-03",
-     "link": "https://www.viva100.com/article/20261203500207"
-    },
-    {
-     "title": "“크리스마스 테이블 위 작은 별”… 광주신세계, 시즌 한정 ‘별사과’...",
-     "source": "breaknews.com",
-     "date": "2026-12-03",
-     "link": "http://www.breaknews.com/1256274"
-    },
-    {
-     "title": "[Biz 포커스] 삼성전자, CES 앞두고 단독행사 '더 퍼스트 룩' 개최…DX 비...",
-     "source": "newsian.co.kr",
-     "date": "2026-12-03",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102529"
-    },
-    {
-     "title": "오픈AI 챗GPT Dots, 월 100달러부터였던 문턱 낮춰 20달러 플러스에도 열...",
-     "source": "wikitree.co.kr",
-     "date": "2026-12-03",
-     "link": "https://www.wikitree.co.kr/articles/1179877"
-    },
-    {
-     "title": "KGM, 원하는 곳으로 찾아가는 '홈케어 서비스' 출시",
-     "source": "breaknews.com",
-     "date": "2026-12-02",
-     "link": "http://www.breaknews.com/1256227"
-    },
-    {
-     "title": "[게임뉴스] 스마일게이트 및 몬스터 헌터 나우 소식 외",
-     "source": "gamevu.co.kr",
-     "date": "2026-12-02",
-     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=62763"
-    },
-    {
-     "title": "\"스마트폰 없어도 돼\"… AI 비서 경쟁 치열",
+     "title": "청소·설거지 모션 데이터, AI시대 새 먹거리",
      "source": "매일경제",
-     "date": "2026-12-02",
-     "link": "https://n.news.naver.com/mnews/article/009/0005772371?sid=105"
+     "date": "2026-12-04",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773523?sid=101"
     },
     {
-     "title": "유심 없는 스마트폰 활용법…펫캠부터 차량 내비까지",
-     "source": "digitaltoday.co.kr",
-     "date": "2026-12-02",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720045"
+     "title": "목소리로 가족 구분…LG전자, AI홈 진화",
+     "source": "it.chosun.com",
+     "date": "2026-12-04",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002676"
     },
     {
-     "title": "홈앤코, 20억원 프리 시리즈A 유치",
+     "title": "LG전자, 씽큐 온에 ‘보이스 ID’ 탑재…가족 목소리 구분해 개인 일정...",
+     "source": "thetracker.co.kr",
+     "date": "2026-12-04",
+     "link": "https://thetracker.co.kr/View.aspx?No=4344195"
+    },
+    {
+     "title": "LG 씽큐 온, 가족 목소리 구분한다…AI 보이스로 맞춤형 홈 구현",
+     "source": "greened.kr",
+     "date": "2026-12-04",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=356489"
+    },
+    {
+     "title": "\"연말 특수 살아있네\" GS25, 케이크·와인 매출 177%·80%↑",
+     "source": "breaknews.com",
+     "date": "2026-12-04",
+     "link": "http://www.breaknews.com/1256796"
+    },
+    {
+     "title": "애프터스윔, 수영 후 케어에서 습관 관리로…‘작심삼수’ 누적 참여 2...",
+     "source": "venturesquare.net",
+     "date": "2026-12-04",
+     "link": "https://www.venturesquare.net/1134111/"
+    },
+    {
+     "title": "[단독] 독자 수익모델 못 찾은 롯데온 '트위즈'…1년 4개월 만에 종료",
      "source": "hansbiz.co.kr",
-     "date": "2026-12-02",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889531"
+     "date": "2026-12-04",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890438"
     },
     {
-     "title": "홈앤코, 20억 프리 시리즈 A 투자 유치…집수리 넘어 건물 유지보수 사...",
-     "source": "전자신문",
-     "date": "2026-12-02",
-     "link": "https://n.news.naver.com/mnews/article/030/0003492512?sid=101"
+     "title": "3만편 중 7900편 뚫었다…한성대 이재권 교수 '뉴립스 논문' 채택",
+     "source": "뉴시스",
+     "date": "2026-12-04",
+     "link": "https://n.news.naver.com/mnews/article/003/0014363286?sid=102"
+    },
+    {
+     "title": "[유통갤러리] 롯데하이마트, 10년 만에 '모바일 대전'…400억원 물량 할...",
+     "source": "theviewers.co.kr",
+     "date": "2026-12-04",
+     "link": "https://theviewers.co.kr/View.aspx?No=4343033"
+    },
+    {
+     "title": "수라바야의 더운 바람, 홍대에 분다…인니 솔 밴드 디 말로즈 \"모든 건...",
+     "source": "뉴시스",
+     "date": "2026-12-04",
+     "link": "https://m.entertain.naver.com/article/003/0014363064"
+    },
+    {
+     "title": "신세계까사, 연말 '홀리데이 고객 감사제'..다이닝 가구 최대 30% 할인",
+     "source": "breaknews.com",
+     "date": "2026-12-04",
+     "link": "http://www.breaknews.com/1256670"
     }
    ]
   }
