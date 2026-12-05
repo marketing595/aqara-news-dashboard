@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05 02:04",
+ "generatedAt": "2026-12-06 02:16",
  "brands": [
   {
    "name": "아카라",
@@ -128,8 +128,8 @@
     "아카라 홈캠",
     "아카라 l100",
     "아카라카",
-    "명조 아카라이브",
-    "아카라이브 핫딜"
+    "원신 아카라이브",
+    "명조 아카라이브"
    ],
    "recent": [
     {
@@ -342,13 +342,13 @@
     "헤이홈",
     "헤이홈 홈캠",
     "헤이홈 sd카드",
-    "헤이홈 중국",
     "헤이홈 거치대",
     "헤이홈 연결",
     "헤이홈 오프라인",
     "헤이홈 공유",
+    "헤이홈 중국",
     "헤이홈 카메라",
-    "헤이홈 홈캠 거치대"
+    "헤이홈 프로"
    ],
    "recent": [
     {
@@ -566,12 +566,12 @@
     "삼성 스마트싱스 허브",
     "삼성 스마트싱스",
     "삼성 스마트싱스 파인드",
-    "삼성 스마트싱스 연결",
     "삼성 스마트싱스 세탁기",
-    "삼성 스마트싱스 허브 5세대",
     "삼성 스마트싱스 공유",
+    "삼성 스마트싱스 허브 5세대",
+    "삼성 스마트싱스 허브 4세대",
     "삼성 스마트싱스 위치",
-    "삼성 스마트싱스 도어락"
+    "삼성 스마트싱스 스위치"
    ],
    "recent": [
     {
@@ -670,16 +670,16 @@
    "name": "LG 씽큐",
    "me": false,
    "query": "LG 씽큐",
-   "total": 78518,
+   "total": 78519,
    "sentiment": {
-    "pos": 16,
-    "neu": 44,
+    "pos": 15,
+    "neu": 45,
     "neg": 0
    },
    "keywords": [
     [
      "LG전자",
-     67
+     66
     ],
     [
      "콜드체인",
@@ -691,7 +691,7 @@
     ],
     [
      "시스템",
-     40
+     39
     ],
     [
      "원격",
@@ -699,23 +699,23 @@
     ],
     [
      "외부에서도",
-     34
-    ],
-    [
-     "연동하면",
-     32
+     33
     ],
     [
      "실시간",
      32
     ],
     [
-     "건물",
-     30
+     "연동하면",
+     31
     ],
     [
      "ThinQ",
-     28
+     30
+    ],
+    [
+     "건물",
+     29
     ],
     [
      "제어가",
@@ -730,10 +730,6 @@
      26
     ],
     [
-     "냉장",
-     25
-    ],
-    [
      "앱과",
      25
     ],
@@ -746,14 +742,18 @@
      24
     ],
     [
-     "냉난방",
+     "가능하다",
+     24
+    ],
+    [
+     "대규모",
      24
     ]
    ],
    "posWords": [
     [
      "공략",
-     11
+     10
     ],
     [
      "강화",
@@ -772,15 +772,21 @@
     "lg 씽큐",
     "lg 씽큐온",
     "lg 씽큐 와이파이",
-    "lg 씽큐 연결",
     "lg 씽큐 세탁기",
+    "lg 씽큐 연결",
     "lg 씽큐 티비연결",
     "lg 씽큐 냉장고",
+    "lg 씽큐 에러",
     "lg 씽큐 에어컨",
-    "lg 씽큐 온 출시일",
-    "lg 씽큐 클로 출시일"
+    "lg 씽큐 온 출시일"
    ],
    "recent": [
+    {
+     "title": "\"내 일정은 뭐야?\" LG 씽큐 온, 목소리까지 알아듣도록 진화",
+     "source": "news.tf.co.kr",
+     "date": "2026-12-05",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558692?sid=101"
+    },
     {
      "title": "8개월 만에 B2C·AX 수장 교체…박윤영號 KT 인사 문법 바뀌었다",
      "source": "bloter.net",
@@ -864,12 +870,6 @@
      "source": "webeconomy.co.kr",
      "date": "2026-12-01",
      "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2396998"
-    },
-    {
-     "title": "LG전자 ‘신선식품 저온 창고’ 공략",
-     "source": "segye.com",
-     "date": "2026-12-01",
-     "link": "https://n.news.naver.com/mnews/article/022/0004179397?sid=101"
     }
    ]
   },
@@ -877,36 +877,20 @@
    "name": "구글홈",
    "me": false,
    "query": "구글 홈",
-   "total": 76733,
+   "total": 76743,
    "sentiment": {
-    "pos": 20,
-    "neu": 28,
-    "neg": 12
+    "pos": 17,
+    "neu": 33,
+    "neg": 10
    },
    "keywords": [
     [
      "AI",
-     41
-    ],
-    [
-     "통신",
-     16
-    ],
-    [
-     "냅냅",
-     16
-    ],
-    [
-     "KT",
-     15
-    ],
-    [
-     "으로",
-     14
+     36
     ],
     [
      "가족",
-     13
+     15
     ],
     [
      "아래는",
@@ -917,15 +901,15 @@
      13
     ],
     [
-     "데이터",
-     12
-    ],
-    [
      "기사를",
      12
     ],
     [
      "번역",
+     12
+    ],
+    [
+     "으로",
      12
     ],
     [
@@ -937,38 +921,62 @@
      12
     ],
     [
-     "라이트",
-     12
-    ],
-    [
      "입니다",
      11
     ],
     [
+     "출신",
+     11
+    ],
+    [
      "오류가",
-     11
+     10
     ],
     [
-     "고객은",
-     11
+     "KT",
+     10
     ],
     [
-     "적립",
-     11
+     "냅냅",
+     10
+    ],
+    [
+     "구글번역",
+     9
+    ],
+    [
+     "높이기를",
+     9
+    ],
+    [
+     "노력하고",
+     9
+    ],
+    [
+     "있습니다",
+     9
     ]
    ],
    "posWords": [
     [
      "프리미엄",
-     10
+     6
     ],
     [
      "투자",
      3
     ],
     [
+     "우수",
+     2
+    ],
+    [
      "글로벌",
      2
+    ],
+    [
+     "확대",
+     1
     ],
     [
      "인기",
@@ -981,14 +989,6 @@
     [
      "호평",
      1
-    ],
-    [
-     "최초",
-     1
-    ],
-    [
-     "수출",
-     1
     ]
    ],
    "related": [
@@ -1000,10 +1000,70 @@
     "구글 홈 미니 1세대",
     "구글 홈 미니 2세대",
     "구글 홈 미니 초기화",
-    "구글 홈바 삭제 방법",
-    "구글 홈 연결"
+    "구글 홈화면 없애기",
+    "구글 홈바 삭제 방법"
    ],
    "recent": [
+    {
+     "title": "AI 코딩 에이전트 사용량부터 리셋 시점까지 한눈에…트라피스트, 로컬...",
+     "source": "aitimes.kr",
+     "date": "2026-12-05",
+     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43056"
+    },
+    {
+     "title": "\"내 일정은 뭐야?\" LG 씽큐 온, 목소리까지 알아듣도록 진화",
+     "source": "news.tf.co.kr",
+     "date": "2026-12-05",
+     "link": "https://n.news.naver.com/mnews/article/629/0000558692?sid=101"
+    },
+    {
+     "title": "㈜광주신세계, 크리스마스 시즌 한정 '모젤 트리 와인' 선보여",
+     "source": "breaknews.com",
+     "date": "2026-12-05",
+     "link": "http://www.breaknews.com/1257060"
+    },
+    {
+     "title": "김민석 당대표·한병도 원내대표, 825조 예산·확대간부회의서 다뤄",
+     "source": "breaknews.com",
+     "date": "2026-12-05",
+     "link": "http://www.breaknews.com/1257066"
+    },
+    {
+     "title": "[VC's Pick]고객 마음 읽는 AI…300억 뭉칫돈 몰린 채널톡",
+     "source": "이데일리",
+     "date": "2026-12-05",
+     "link": "https://n.news.naver.com/mnews/article/018/0006420634?sid=101"
+    },
+    {
+     "title": "AI쇼핑비서 급증 속, 美 유통업계 대응 '고심'",
+     "source": "choicenews.co.kr",
+     "date": "2026-12-05",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173802"
+    },
+    {
+     "title": "홈·테이블데코페어, 17일 코엑스서 개막..500여곳 참가",
+     "source": "breaknews.com",
+     "date": "2026-12-05",
+     "link": "http://www.breaknews.com/1257057"
+    },
+    {
+     "title": "롯데웰푸드, '빼빼로 수익금 나눔' 대한민국광고대상 특별상",
+     "source": "breaknews.com",
+     "date": "2026-12-05",
+     "link": "http://www.breaknews.com/1257055"
+    },
+    {
+     "title": "\"AI가 끝까지 대체 못 할 시장\"…강남권 뚫은 '직영 집수리'에 VC도 베팅",
+     "source": "머니투데이",
+     "date": "2026-12-05",
+     "link": "https://n.news.naver.com/mnews/article/008/0005451087?sid=101"
+    },
+    {
+     "title": "“화장실 청소영상 제발 파세요”…미국기업이 한국 가사업체 구애한 까...",
+     "source": "매일경제",
+     "date": "2026-12-05",
+     "link": "https://n.news.naver.com/mnews/article/009/0005773670?sid=101"
+    },
     {
      "title": "\"내 일정 뭐야?\" AI홈 허브 LG 씽큐 온, 목소리까지 알아듣는다",
      "source": "news.bizwatch.co.kr",
@@ -1033,66 +1093,6 @@
      "source": "매일경제",
      "date": "2026-12-04",
      "link": "https://n.news.naver.com/mnews/article/009/0005773523?sid=101"
-    },
-    {
-     "title": "목소리로 가족 구분…LG전자, AI홈 진화",
-     "source": "it.chosun.com",
-     "date": "2026-12-04",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002676"
-    },
-    {
-     "title": "LG전자, 씽큐 온에 ‘보이스 ID’ 탑재…가족 목소리 구분해 개인 일정...",
-     "source": "thetracker.co.kr",
-     "date": "2026-12-04",
-     "link": "https://thetracker.co.kr/View.aspx?No=4344195"
-    },
-    {
-     "title": "LG 씽큐 온, 가족 목소리 구분한다…AI 보이스로 맞춤형 홈 구현",
-     "source": "greened.kr",
-     "date": "2026-12-04",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=356489"
-    },
-    {
-     "title": "\"연말 특수 살아있네\" GS25, 케이크·와인 매출 177%·80%↑",
-     "source": "breaknews.com",
-     "date": "2026-12-04",
-     "link": "http://www.breaknews.com/1256796"
-    },
-    {
-     "title": "애프터스윔, 수영 후 케어에서 습관 관리로…‘작심삼수’ 누적 참여 2...",
-     "source": "venturesquare.net",
-     "date": "2026-12-04",
-     "link": "https://www.venturesquare.net/1134111/"
-    },
-    {
-     "title": "[단독] 독자 수익모델 못 찾은 롯데온 '트위즈'…1년 4개월 만에 종료",
-     "source": "hansbiz.co.kr",
-     "date": "2026-12-04",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890438"
-    },
-    {
-     "title": "3만편 중 7900편 뚫었다…한성대 이재권 교수 '뉴립스 논문' 채택",
-     "source": "뉴시스",
-     "date": "2026-12-04",
-     "link": "https://n.news.naver.com/mnews/article/003/0014363286?sid=102"
-    },
-    {
-     "title": "[유통갤러리] 롯데하이마트, 10년 만에 '모바일 대전'…400억원 물량 할...",
-     "source": "theviewers.co.kr",
-     "date": "2026-12-04",
-     "link": "https://theviewers.co.kr/View.aspx?No=4343033"
-    },
-    {
-     "title": "수라바야의 더운 바람, 홍대에 분다…인니 솔 밴드 디 말로즈 \"모든 건...",
-     "source": "뉴시스",
-     "date": "2026-12-04",
-     "link": "https://m.entertain.naver.com/article/003/0014363064"
-    },
-    {
-     "title": "신세계까사, 연말 '홀리데이 고객 감사제'..다이닝 가구 최대 30% 할인",
-     "source": "breaknews.com",
-     "date": "2026-12-04",
-     "link": "http://www.breaknews.com/1256670"
     }
    ]
   }
