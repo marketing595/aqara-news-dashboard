@@ -1333,7 +1333,6 @@
            <div class="flex flex-col gap-0.5 min-w-[110px]">
              <p class="text-[11px] font-extrabold text-[#7C5CFF]/60 tracking-wide px-2 pb-1">업무</p>
              <button id="mktBtn-weekly" onclick="mktSub('weekly')" class="text-left px-2 py-1 rounded-lg text-[13px] font-medium text-[#5B44C7] hover:bg-[#EDE9FF] whitespace-nowrap">주간보고</button>
-             <button id="mktBtn-bogo" onclick="mktSub('bogo')" class="text-left px-2 py-1 rounded-lg text-[13px] font-medium text-[#5B44C7] hover:bg-[#EDE9FF] whitespace-nowrap">📑 보고</button>
              <button id="mktBtn-calendar" onclick="mktSub('calendar')" class="text-left px-2 py-1 rounded-lg text-[13px] font-medium text-[#5B44C7] hover:bg-[#EDE9FF] whitespace-nowrap">이슈 캘린더</button>
              <button id="mktBtn-rnr" onclick="mktSub('rnr')" class="text-left px-2 py-1 rounded-lg text-[13px] font-medium text-[#5B44C7] hover:bg-[#EDE9FF] whitespace-nowrap">TASKS</button>
              <button id="mktBtn-cdb" onclick="mktSub('cdb')" class="text-left px-2 py-1 rounded-lg text-[13px] font-medium text-[#5B44C7] hover:bg-[#EDE9FF] whitespace-nowrap">🗂 DB</button>
@@ -1386,7 +1385,6 @@
        <div id="view-budget" class="hidden"><div id="budBody"></div></div>
        <div id="view-rnr" class="hidden"><div id="rrBody"></div></div>
        <div id="view-cdb" class="hidden"><div id="cdbBody"></div></div>
-       <div id="view-bogo" class="hidden"><div id="bgBody"></div></div>
        <div id="mktKpiSlot"></div>
        <div id="mktAdSlot"></div>
        <div id="mktReportSlot"></div>
@@ -9812,7 +9810,6 @@
       const buv=document.getElementById('view-budget'); if(buv) buv.classList.toggle('hidden', s!=='budget');
       const rrv=document.getElementById('view-rnr'); if(rrv) rrv.classList.toggle('hidden', s!=='rnr');
       const cdv=document.getElementById('view-cdb'); if(cdv) cdv.classList.toggle('hidden', s!=='cdb');
-      const bgv=document.getElementById('view-bogo'); if(bgv) bgv.classList.toggle('hidden', s!=='bogo');
       document.getElementById('mktSec-insta').classList.toggle('hidden', s!=='insta');
       document.getElementById('mktSec-blog').classList.toggle('hidden', s!=='blog');
       document.getElementById('mktSec-thumb').classList.toggle('hidden', s!=='thumb');
@@ -9821,7 +9818,7 @@
       // 종합 리포트 클러스터
       const sr=document.getElementById('subnav-report'); if(sr) sr.classList.toggle('hidden', s!=='report');
       if(s!=='report'){ ['report','campaign','market','competitor','cdj','export','kpi'].forEach(v=>{ const el=document.getElementById('view-'+v); if(el) el.classList.add('hidden'); }); }
-      ['weekly','bogo','medialist','calendar','rnr','cdb','insta','blog','thumb','prpitch','ad','semops','seminar','rsvp','semcopy','raffle','brandbook','lanseon','hakmap','budget','report'].forEach(x=>{ const b=document.getElementById('mktBtn-'+x); if(b){ b.className='text-left px-2 py-1 rounded-lg text-[13px] whitespace-nowrap transition-all '+(x===s ? 'bg-[#7C5CFF] text-white font-semibold' : 'text-[#5B44C7] font-medium hover:bg-[#EDE9FF]'); } });
+      ['weekly','medialist','calendar','rnr','cdb','insta','blog','thumb','prpitch','ad','semops','seminar','rsvp','semcopy','raffle','brandbook','lanseon','hakmap','budget','report'].forEach(x=>{ const b=document.getElementById('mktBtn-'+x); if(b){ b.className='text-left px-2 py-1 rounded-lg text-[13px] whitespace-nowrap transition-all '+(x===s ? 'bg-[#7C5CFF] text-white font-semibold' : 'text-[#5B44C7] font-medium hover:bg-[#EDE9FF]'); } });
       if(s==='weekly'){ wkOpen(); }
       if(s==='medialist'){ renderMediaList(); }
       if(s==='calendar'){ renderCalendar(); }
@@ -9841,7 +9838,6 @@
       if(s==='budget'){ renderBudget(); }
       if(s==='rnr'){ renderRnr(); }
       if(s==='cdb'){ renderCdb(); }
-      if(s==='bogo'){ renderBogo(); }
       if(s==='report'){ mktReportSub(mktRptView); }
 
     }
@@ -10402,158 +10398,6 @@
     function prCalDrop(e,date){ e.preventDefault(); let t='',type='기획'; const j=e.dataTransfer.getData('application/json'); if(j){ try{ const o=JSON.parse(j); t=o.t||''; type=o.type||'기획'; }catch(_){} } if(!t) t=(e.dataTransfer.getData('text/plain')||'').trim(); if(!t) return;
       const ref=prRef('sched'); const item={t:t,type:type,date:date}; if(ref) ref.push(item); else { PR_SCHED['loc'+Date.now()]=item; renderPrCalendar(); } }
     function prSchedDel(id){ const ref=prRef('sched'); if(ref) ref.child(id).remove(); else { delete PR_SCHED[id]; renderPrCalendar(); } }
-    // ===== 📑 보고 (2026-12-07) — 보고 건 관리 + 외부 공유 링크 =====
-    // 분류 = 주간보고와 같은 프로젝트 목록(Firebase projects, 색 공유). 보고 건 = Firebase bogo/items/<id>.
-    // 외부 공유 = bogo/share/<키>{scope:'all'|'p:<프로젝트id>'|'i:<보고id>', label, created} → /b/<키> (bogo.html, 로그인 없이 보기 전용)
-    const BG_TYPES=['수시보고','주간보고','월간보고','기획안','결과보고','회의록'];
-    const BG_STATUS=[['draft','작성 중','#6E6E73','#F1F1EF'],['done','보고 완료','#4F6B3A','#E5EFDD'],['fb','피드백 반영 중','#C77A34','#FBEBD9'],['close','종료','#8A8A8E','#EDEDEB']];
-    let BG={items:{},share:{}}, bgProj={}, bgRef=null, bgProjRef=null, bgLocal=false;
-    let bgF={p:'',t:'',s:'',m:'',q:'',mode:'group'};
-    function bgUseFB(){ return typeof wkUseFB==='function' && wkUseFB(); }
-    function bgLoadLocal(){ try{ BG=JSON.parse(localStorage.getItem('aqaraBogo')||'{"items":{},"share":{}}'); }catch(e){ BG={items:{},share:{}}; } BG.items=BG.items||{}; BG.share=BG.share||{}; try{ bgProj=JSON.parse(localStorage.getItem('aqaraProjects')||'{}'); }catch(e){} }
-    function bgSaveLocal(){ try{ localStorage.setItem('aqaraBogo', JSON.stringify(BG)); }catch(e){} }
-    function bgStart(){
-      if(bgUseFB()){
-        if(!bgRef){ bgRef=WK_DB.ref('bogo'); bgRef.on('value', function(s){ const v=s.val()||{}; BG={items:v.items||{}, share:v.share||{}}; if(mktSection==='bogo'&&!bgEditing()) bgPaint(); }, function(e){ console.warn('보고 읽기 오류', e&&e.message); }); }
-        if(!bgProjRef){ bgProjRef=WK_DB.ref('projects'); bgProjRef.on('value', function(s){ bgProj=s.val()||{}; if(mktSection==='bogo'&&!bgEditing()) bgPaint(); }, function(){}); }
-        bgLocal=false;
-      } else { bgLocal=true; bgLoadLocal(); setTimeout(function(){ if(bgUseFB()&&mktSection==='bogo') renderBogo(); },1500); }
-    }
-    function bgEditing(){ return !!document.getElementById('bgModal'); }
-    function bgUpdate(u){ // u: { 'items/<id>': {...} | null, 'share/<k>': ... }
-      if(bgUseFB()){ const x={}; for(const p in u) x['bogo/'+p]=u[p]; return WK_DB.ref().update(x).catch(function(e){ alert('저장 실패: '+(e&&e.message)); }); }
-      for(const p in u){ const [a,b]=p.split('/'); if(u[p]==null) delete BG[a][b]; else BG[a][b]=u[p]; }
-      bgSaveLocal(); bgPaint(); return Promise.resolve(); }
-    function bgNewId(n){ const c='abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789'; let s=''; const r=new Uint32Array(n); (window.crypto||window.msCrypto).getRandomValues(r); for(let i=0;i<n;i++) s+=c[r[i]%c.length]; return s; }
-    function bgProjs(){ return (typeof wkProjListFrom==='function') ? wkProjListFrom(bgProj) : []; }
-    function bgProjOf(pid){ return bgProjs().filter(p=>p.id===pid)[0]||null; }
-    function bgStat(k){ return BG_STATUS.filter(s=>s[0]===k)[0]||BG_STATUS[0]; }
-    function bgList(){ return Object.keys(BG.items||{}).map(id=>Object.assign({id:id}, BG.items[id])).sort((a,b)=> (b.date||'').localeCompare(a.date||'') || (b.created||0)-(a.created||0)); }
-    function bgSafeUrl(u){ u=(u||'').trim(); if(!u) return ''; if(!/^https?:\/\//i.test(u)) u='https://'+u; return /^https?:\/\/[^\s]+$/i.test(u)?u:''; }
-    function bgFiltered(){ const q=bgF.q.trim().toLowerCase();
-      return bgList().filter(r=>{
-        if(bgF.p){ if(bgF.p==='_none'){ if(r.project&&bgProjOf(r.project)) return false; } else if(r.project!==bgF.p) return false; }
-        if(bgF.t && r.type!==bgF.t) return false;
-        if(bgF.s && (r.status||'draft')!==bgF.s) return false;
-        if(bgF.m && (r.date||'').slice(0,7)!==bgF.m) return false;
-        if(q && ![r.title,r.to,r.author,r.body,r.feedback].join(' ').toLowerCase().includes(q)) return false;
-        return true; }); }
-    function renderBogo(){ bgStart(); bgPaint(); }
-    function bgCard(r){ const p=bgProjOf(r.project), st=bgStat(r.status||'draft');
-      const links=(r.links||[]).filter(l=>l&&l.u);
-      return '<div class="card p-4 hover:shadow-cardhover transition cursor-pointer" onclick="bgEdit(\''+r.id+'\')">'
-        +'<div class="flex items-center gap-1.5 flex-wrap text-[11.5px] mb-1.5">'
-          +'<span class="text-slate-500 tabular-nums">'+esc(r.date||'날짜 없음')+'</span>'
-          +(p?'<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-md font-semibold" style="background:'+p.color+'1A;color:'+p.color+'"><span style="width:6px;height:6px;border-radius:9px;background:'+p.color+'"></span>'+esc(p.name)+'</span>':'<span class="px-1.5 py-0.5 rounded-md bg-slate-100 text-slate-500">미분류</span>')
-          +(r.type?'<span class="px-1.5 py-0.5 rounded-md border border-[#E6E6E3] text-slate-600">'+esc(r.type)+'</span>':'')
-          +'<span class="px-1.5 py-0.5 rounded-md font-semibold" style="background:'+st[3]+';color:'+st[2]+'">'+st[1]+'</span>'
-          +'<button onclick="event.stopPropagation();bgShareOpen(\'i:'+r.id+'\')" title="이 보고만 외부 공유" class="ml-auto text-slate-400 hover:text-[#7C5CFF] px-1">🔗</button>'
-        +'</div>'
-        +'<p class="text-[15px] font-bold text-ink leading-snug">'+esc(r.title||'(제목 없음)')+'</p>'
-        +((r.to||r.author)?'<p class="text-[12px] text-slate-500 mt-0.5">'+(r.to?'보고 대상 '+esc(r.to):'')+(r.to&&r.author?' · ':'')+(r.author?'작성 '+esc(r.author):'')+'</p>':'')
-        +(r.body?'<p class="text-[13px] text-slate-600 mt-2 whitespace-pre-line" style="display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden">'+esc(r.body)+'</p>':'')
-        +(r.feedback?'<p class="text-[12.5px] mt-2 px-2.5 py-1.5 rounded-lg bg-[#FFF8DC] text-[#6B5200] whitespace-pre-line"><b>피드백</b> '+esc(r.feedback)+'</p>':'')
-        +(links.length?'<div class="flex flex-wrap gap-1.5 mt-2.5">'+links.map(l=>'<a href="'+esc(l.u)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()" class="inline-flex items-center gap-1 text-[12px] px-2 py-1 rounded-lg bg-[#F4F1FF] text-[#5B44C7] hover:bg-[#EDE9FF] max-w-[260px] truncate">↗ '+esc(l.t||l.u.replace(/^https?:\/\//,'').slice(0,40))+'</a>').join('')+'</div>':'')
-      +'</div>'; }
-    function bgPaint(){ const el=document.getElementById('bgBody'); if(!el) return;
-      const all=bgList(), list=bgFiltered(), projs=bgProjs();
-      const cnt=function(f){ return all.filter(f).length; };
-      const chip=function(val,label,color,n){ const on=bgF.p===val; return '<button onclick="bgSet(\'p\',\''+val+'\')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[12.5px] border transition '+(on?'bg-ink text-white border-ink font-semibold':'bg-white text-slate-600 border-[#E6E6E3] hover:border-slate-400')+'">'+(color?'<span style="width:7px;height:7px;border-radius:9px;background:'+color+'"></span>':'')+esc(label)+' <span class="'+(on?'text-white/60':'text-slate-400')+'">'+n+'</span></button>'; };
-      const months=[...new Set(all.map(r=>(r.date||'').slice(0,7)).filter(Boolean))].sort().reverse();
-      const sel=function(key,opts,ph){ return '<select onchange="bgSet(\''+key+'\',this.value)" class="text-[12.5px] border border-[#E6E6E3] rounded-lg px-2 py-1.5 bg-white"><option value="">'+ph+'</option>'+opts.map(o=>'<option value="'+esc(o[0])+'"'+(bgF[key]===o[0]?' selected':'')+'>'+esc(o[1])+'</option>').join('')+'</select>'; };
-      const shares=Object.keys(BG.share||{}).length;
-      let h='<div class="flex items-end justify-between gap-3 flex-wrap mb-4">'
-        +'<div><h2 class="text-xl font-extrabold text-ink">📑 보고</h2><p class="text-[13px] text-slate-500 mt-0.5">보고 건을 주간보고와 같은 분류(프로젝트)로 모아 두고, 필요한 것만 외부 링크로 공유합니다.'+(bgLocal?' <span class="text-ared">· 서버 연결 전이라 이 기기에만 저장 중</span>':'')+'</p></div>'
-        +'<div class="flex gap-2"><button onclick="bgShareOpen(\'\')" class="text-[13px] px-3.5 py-2 rounded-lg border border-[#D9D2FF] text-[#5B44C7] bg-white hover:bg-[#F4F1FF] font-semibold">🔗 외부 공유 링크'+(shares?' <span class="text-[#7C5CFF]/60">'+shares+'</span>':'')+'</button>'
-        +'<button onclick="bgEdit(\'\')" class="text-[13px] px-3.5 py-2 rounded-lg bg-[#7C5CFF] text-white font-semibold hover:brightness-110">+ 새 보고</button></div></div>';
-      h+='<div class="card p-3.5 mb-4"><div class="flex flex-wrap gap-1.5">'+chip('','전체','',all.length)
-        +projs.map(p=>chip(p.id,p.name,p.color,cnt(r=>r.project===p.id))).join('')
-        +chip('_none','미분류','#B8B8B4',cnt(r=>!r.project||!bgProjOf(r.project)))+'</div>'
-        +'<div class="flex flex-wrap items-center gap-2 mt-3 pt-3 border-t border-[#F0F0EE]">'
-        +sel('t',BG_TYPES.map(t=>[t,t]),'유형 전체')+sel('s',BG_STATUS.map(s=>[s[0],s[1]]),'상태 전체')+sel('m',months.map(m=>[m,m.replace('-','년 ')+'월']),'기간 전체')
-        +'<input id="bgQ" value="'+esc(bgF.q)+'" oninput="bgF.q=this.value;clearTimeout(window._bgQt);window._bgQt=setTimeout(function(){bgPaint();var e=document.getElementById(\'bgQ\');if(e){e.focus();e.setSelectionRange(e.value.length,e.value.length);}},250)" placeholder="제목·대상·내용 검색" class="text-[12.5px] border border-[#E6E6E3] rounded-lg px-2.5 py-1.5 w-[200px]">'
-        +'<div class="ml-auto inline-flex rounded-lg border border-[#E6E6E3] overflow-hidden text-[12.5px]">'
-          +['group','date'].map(m=>'<button onclick="bgSet(\'mode\',\''+m+'\')" class="px-3 py-1.5 '+(bgF.mode===m?'bg-ink text-white font-semibold':'bg-white text-slate-600')+'">'+(m==='group'?'분류별':'최신순')+'</button>').join('')
-        +'</div></div></div>';
-      if(!list.length){ h+='<div class="card p-10 text-center text-slate-400 text-sm">'+(all.length?'조건에 맞는 보고가 없습니다.':'아직 등록된 보고가 없습니다. <b class="text-ink">+ 새 보고</b>로 시작하세요.')+'</div>'; el.innerHTML=h; return; }
-      if(bgF.mode==='date'){ h+='<div class="grid gap-3 md:grid-cols-2 xl:grid-cols-3">'+list.map(bgCard).join('')+'</div>'; }
-      else {
-        const groups=projs.map(p=>({p:p, rows:list.filter(r=>r.project===p.id)})).concat([{p:null, rows:list.filter(r=>!r.project||!bgProjOf(r.project))}]).filter(g=>g.rows.length);
-        h+=groups.map(g=>'<section class="mb-6"><div class="flex items-center gap-2 mb-2.5"><span style="width:10px;height:10px;border-radius:3px;background:'+(g.p?g.p.color:'#B8B8B4')+'"></span><h3 class="text-[15px] font-extrabold text-ink">'+esc(g.p?g.p.name:'미분류')+'</h3><span class="text-[12px] text-slate-400">'+g.rows.length+'건</span>'
-          +(g.p?'<button onclick="bgShareOpen(\'p:'+g.p.id+'\')" class="text-[12px] text-slate-400 hover:text-[#7C5CFF] ml-1">🔗 이 분류 공유</button>':'')+'</div>'
-          +'<div class="grid gap-3 md:grid-cols-2 xl:grid-cols-3">'+g.rows.map(bgCard).join('')+'</div></section>').join('');
-      }
-      el.innerHTML=h; }
-    function bgSet(k,v){ bgF[k]=(k==='p'&&bgF.p===v)?'':v; bgPaint(); }
-    function bgModal(inner, wide){ bgClose(); const d=document.createElement('div'); d.id='bgModal';
-      d.className='fixed inset-0 z-50 bg-black/40 flex items-start justify-center overflow-y-auto p-4 sm:p-10';
-      d.innerHTML='<div class="bg-white rounded-2xl shadow-xl w-full '+(wide?'max-w-[720px]':'max-w-[560px]')+' p-5 sm:p-6" onclick="event.stopPropagation()">'+inner+'</div>';
-      d.addEventListener('mousedown', function(e){ if(e.target===d) bgClose(); });
-      document.body.appendChild(d); }
-    function bgClose(){ const m=document.getElementById('bgModal'); if(m){ m.remove(); bgPaint(); } }
-    function bgLinkRow(l){ return '<div class="bgLink flex gap-1.5 mb-1.5"><input class="bgLt w-[34%] text-[13px] border border-[#E6E6E3] rounded-lg px-2.5 py-1.5" placeholder="이름 (예: 보고서 PPT)" value="'+esc(l.t||'')+'"><input class="bgLu flex-1 text-[13px] border border-[#E6E6E3] rounded-lg px-2.5 py-1.5" placeholder="https://" value="'+esc(l.u||'')+'"><button onclick="this.parentNode.remove()" class="text-slate-400 hover:text-ared px-1.5">✕</button></div>'; }
-    function bgEdit(id){ const r=id?(BG.items[id]||{}):{date:(typeof todayStr==='function'?todayStr():new Date().toISOString().slice(0,10)),status:'draft',type:'수시보고',author:(function(){ try{ return localStorage.getItem('aqaraBogoAuthor')||''; }catch(e){ return ''; } })(),project:bgF.p&&bgF.p!=='_none'?bgF.p:''};
-      const inp='w-full text-[13.5px] border border-[#E6E6E3] rounded-lg px-3 py-2 focus:outline-none focus:border-[#7C5CFF]';
-      const lab=function(t){ return '<label class="block text-[12px] font-bold text-slate-500 mb-1 mt-3">'+t+'</label>'; };
-      const projOpts='<option value="">미분류</option>'+bgProjs().map(p=>'<option value="'+p.id+'"'+(r.project===p.id?' selected':'')+'>'+esc(p.name)+'</option>').join('');
-      bgModal('<div class="flex items-center justify-between mb-1"><h3 class="text-lg font-extrabold">'+(id?'보고 수정':'새 보고')+'</h3><button onclick="bgClose()" class="text-slate-400 hover:text-ink text-xl leading-none">✕</button></div>'
-        +lab('제목')+'<input id="bgTitle" class="'+inp+'" value="'+esc(r.title||'')+'" placeholder="예: 11월 세미나 결과 보고">'
-        +'<div class="grid grid-cols-2 sm:grid-cols-4 gap-2">'
-          +'<div>'+lab('분류')+'<select id="bgProj" class="'+inp+'">'+projOpts+'</select></div>'
-          +'<div>'+lab('유형')+'<select id="bgType" class="'+inp+'">'+BG_TYPES.map(t=>'<option'+(r.type===t?' selected':'')+'>'+t+'</option>').join('')+'</select></div>'
-          +'<div>'+lab('보고일')+'<input id="bgDate" type="date" class="'+inp+'" value="'+esc(r.date||'')+'"></div>'
-          +'<div>'+lab('상태')+'<select id="bgStatus" class="'+inp+'">'+BG_STATUS.map(s=>'<option value="'+s[0]+'"'+((r.status||'draft')===s[0]?' selected':'')+'>'+s[1]+'</option>').join('')+'</select></div>'
-        +'</div>'
-        +'<div class="grid grid-cols-2 gap-2"><div>'+lab('보고 대상')+'<input id="bgTo" class="'+inp+'" value="'+esc(r.to||'')+'" placeholder="예: 대표님, 경영회의"></div><div>'+lab('작성자')+'<input id="bgAuthor" class="'+inp+'" value="'+esc(r.author||'')+'" placeholder="이름"></div></div>'
-        +lab('요약 · 내용')+'<textarea id="bgBodyIn" rows="6" class="'+inp+' leading-relaxed" placeholder="핵심 내용을 적어 두세요">'+esc(r.body||'')+'</textarea>'
-        +lab('피드백 · 지시사항')+'<textarea id="bgFb" rows="2" class="'+inp+'" placeholder="보고 후 받은 피드백">'+esc(r.feedback||'')+'</textarea>'
-        +lab('자료 링크 (외부 링크)')+'<div id="bgLinks">'+((r.links&&r.links.length?r.links:[{}]).map(bgLinkRow).join(''))+'</div>'
-        +'<button onclick="document.getElementById(\'bgLinks\').insertAdjacentHTML(\'beforeend\',bgLinkRow({}))" class="text-[12.5px] text-[#5B44C7] font-semibold mt-0.5">+ 링크 추가</button>'
-        +'<div class="flex items-center gap-2 mt-5 pt-4 border-t border-[#F0F0EE]">'
-          +(id?'<button onclick="bgDel(\''+id+'\')" class="text-[13px] text-ared hover:underline">삭제</button><button onclick="bgShareOpen(\'i:'+id+'\')" class="text-[13px] text-[#5B44C7] hover:underline ml-2">🔗 이 보고 공유</button>':'')
-          +'<button onclick="bgClose()" class="ml-auto text-[13px] px-4 py-2 rounded-lg border border-[#E6E6E3]">취소</button>'
-          +'<button onclick="bgSave(\''+(id||'')+'\')" class="text-[13px] px-5 py-2 rounded-lg bg-[#7C5CFF] text-white font-semibold">저장</button>'
-        +'</div>', true);
-      setTimeout(function(){ const t=document.getElementById('bgTitle'); if(t&&!id) t.focus(); },30); }
-    function bgSave(id){ const g=function(x){ const e=document.getElementById(x); return e?e.value.trim():''; };
-      const title=g('bgTitle'); if(!title){ alert('제목을 입력하세요.'); return; }
-      const links=[...document.querySelectorAll('#bgLinks .bgLink')].map(row=>({t:row.querySelector('.bgLt').value.trim(), u:bgSafeUrl(row.querySelector('.bgLu').value)})).filter(l=>l.u);
-      const old=id?(BG.items[id]||{}):{}; const nid=id||bgNewId(10);
-      const rec={title:title, project:g('bgProj'), type:g('bgType'), date:g('bgDate'), status:g('bgStatus')||'draft', to:g('bgTo'), author:g('bgAuthor'),
-        body:document.getElementById('bgBodyIn').value, feedback:document.getElementById('bgFb').value, links:links, created:old.created||Date.now(), updated:Date.now()};
-      try{ localStorage.setItem('aqaraBogoAuthor', rec.author); }catch(e){}
-      const u={}; u['items/'+nid]=rec; BG.items[nid]=rec; bgUpdate(u).then(function(){ bgClose(); }); }
-    function bgDel(id){ const r=BG.items[id]; if(!r||!confirm('"'+(r.title||'')+'" 보고를 삭제할까요?')) return;
-      const u={}; u['items/'+id]=null; Object.keys(BG.share||{}).forEach(k=>{ if(BG.share[k]&&BG.share[k].scope==='i:'+id) u['share/'+k]=null; });
-      delete BG.items[id]; bgUpdate(u).then(function(){ bgClose(); }); }
-    // --- 외부 공유 링크 ---
-    function bgShareUrl(k){ return location.origin+'/b/'+k; }
-    function bgScopeLabel(sc){ if(!sc||sc==='all') return '전체 보고';
-      if(sc.indexOf('p:')===0){ const p=bgProjOf(sc.slice(2)); return '분류 · '+(p?p.name:'(삭제된 분류)'); }
-      if(sc.indexOf('i:')===0){ const r=BG.items[sc.slice(2)]; return '보고 1건 · '+(r?r.title:'(삭제된 보고)'); }
-      return sc; }
-    function bgShareOpen(scope){
-      const opts=[['all','전체 보고']].concat(bgProjs().map(p=>['p:'+p.id,'분류 · '+p.name]));
-      if(scope&&scope.indexOf('i:')===0) opts.unshift([scope, bgScopeLabel(scope)]);
-      const ks=Object.keys(BG.share||{}).sort((a,b)=>(BG.share[b].created||0)-(BG.share[a].created||0));
-      bgModal('<div class="flex items-center justify-between mb-1"><h3 class="text-lg font-extrabold">🔗 외부 공유 링크</h3><button onclick="bgClose()" class="text-slate-400 hover:text-ink text-xl leading-none">✕</button></div>'
-        +'<p class="text-[12.5px] text-slate-500">로그인 없이 <b>보기만</b> 가능한 링크입니다. 링크를 아는 사람은 누구나 볼 수 있으니 대외비는 공유하지 마세요. 필요 없어지면 <b>끄기</b>로 바로 막을 수 있습니다.</p>'
-        +'<div class="mt-4 p-3.5 rounded-xl bg-[#F4F1FF]"><p class="text-[12px] font-bold text-[#5B44C7] mb-2">새 링크 만들기</p>'
-          +'<div class="flex flex-wrap gap-2"><select id="bgShScope" class="flex-1 min-w-[180px] text-[13px] border border-[#E1DBFF] rounded-lg px-2.5 py-2 bg-white">'+opts.map(o=>'<option value="'+esc(o[0])+'"'+((scope||'all')===o[0]?' selected':'')+'>'+esc(o[1])+'</option>').join('')+'</select>'
-          +'<input id="bgShLabel" class="flex-1 min-w-[160px] text-[13px] border border-[#E1DBFF] rounded-lg px-2.5 py-2" placeholder="메모 (예: 본부장님 공유용)">'
-          +'<button onclick="bgShareCreate()" class="text-[13px] px-4 py-2 rounded-lg bg-[#7C5CFF] text-white font-semibold">링크 만들기</button></div></div>'
-        +'<p class="text-[12px] font-bold text-slate-500 mt-5 mb-2">만든 링크 '+ks.length+'개</p>'
-        +(ks.length?ks.map(k=>{ const s=BG.share[k]; return '<div class="flex items-center gap-2 py-2 border-b border-[#F0F0EE] text-[13px]"><div class="min-w-0 flex-1"><p class="font-semibold truncate">'+esc(bgScopeLabel(s.scope))+(s.label?' <span class="font-normal text-slate-400">· '+esc(s.label)+'</span>':'')+'</p><p class="text-[11.5px] text-slate-400 truncate">'+esc(bgShareUrl(k))+'</p></div>'
-          +'<button onclick="bgCopy(\''+k+'\',this)" class="shrink-0 px-2.5 py-1 rounded-lg border border-[#E6E6E3] hover:border-slate-400">복사</button>'
-          +'<a href="/b/'+k+'" target="_blank" rel="noopener" class="shrink-0 px-2.5 py-1 rounded-lg border border-[#E6E6E3] hover:border-slate-400">열기</a>'
-          +'<button onclick="bgShareOff(\''+k+'\')" class="shrink-0 px-2.5 py-1 rounded-lg text-ared hover:bg-[#FBE9E4]">끄기</button></div>'; }).join(''):'<p class="text-[13px] text-slate-400">아직 없습니다.</p>'));
-    }
-    function bgShareCreate(){ const sc=document.getElementById('bgShScope').value||'all'; const label=document.getElementById('bgShLabel').value.trim();
-      const k=bgNewId(12); const u={}; u['share/'+k]={scope:sc,label:label,created:Date.now()}; BG.share[k]=u['share/'+k];
-      bgUpdate(u).then(function(){ bgShareOpen(sc); bgCopy(k); }); }
-    function bgShareOff(k){ if(!confirm('이 링크를 끌까요? 이미 받은 사람도 더 이상 볼 수 없습니다.')) return; const u={}; u['share/'+k]=null; const sc=(BG.share[k]||{}).scope; delete BG.share[k]; bgUpdate(u).then(function(){ bgShareOpen(sc&&sc.indexOf('i:')===0?sc:''); }); }
-    function bgCopy(k,btn){ const url=bgShareUrl(k); const done=function(){ if(btn){ const t=btn.textContent; btn.textContent='복사됨 ✓'; setTimeout(function(){ btn.textContent=t; },1400); } else { try{ (typeof toast==='function')?toast('링크를 복사했습니다'):0; }catch(e){} } };
-      if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done,function(){ prompt('링크를 복사하세요',url); }); else prompt('링크를 복사하세요',url); }
     // ===== 주간보고 (Firebase 실시간 공유 · 프로젝트·댓글·드래그) =====
     const WK_FIELDS=[{k:'done',label:'금주 진행 · 성과'},{k:'plan',label:'차주 계획'},{k:'issue',label:'이슈 · 공유'}];
     const WK_PALETTE=['#7C5CFF','#2563EB','#059669','#D97706','#DC2626','#DB2777','#0891B2','#65A30D','#9333EA','#E11D48'];
