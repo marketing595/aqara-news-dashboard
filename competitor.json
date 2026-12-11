@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10 08:29",
+ "generatedAt": "2026-12-11 10:37",
  "brands": [
   {
    "name": "아카라",
@@ -126,10 +126,10 @@
     "아카라 k100",
     "아카라 스위치",
     "아카라 홈캠",
-    "아카라 l100",
     "아카라치",
-    "아카라카",
-    "명조 아카라이브"
+    "아카라 l100",
+    "명조 아카라이브",
+    "아카라카"
    ],
    "recent": [
     {
@@ -343,12 +343,12 @@
     "헤이홈 홈캠",
     "헤이홈 sd카드",
     "헤이홈 거치대",
-    "헤이홈 연결",
     "헤이홈 오프라인",
+    "헤이홈 연결",
     "헤이홈 공유",
     "헤이홈 카메라",
-    "헤이홈캠",
-    "헤이홈 설치"
+    "헤이홈 케어",
+    "헤이홈캠"
    ],
    "recent": [
     {
@@ -447,40 +447,36 @@
    "name": "삼성 스마트싱스",
    "me": false,
    "query": "삼성 스마트싱스",
-   "total": 70034,
+   "total": 70037,
    "sentiment": {
-    "pos": 34,
-    "neu": 25,
+    "pos": 33,
+    "neu": 26,
     "neg": 1
    },
    "keywords": [
     [
      "AI",
-     37
+     41
+    ],
+    [
+     "삼성전자는",
+     23
     ],
     [
      "SmartThings",
      22
     ],
     [
-     "삼성전자는",
-     21
+     "프로",
+     18
     ],
     [
      "AI홈",
      18
     ],
     [
-     "프로",
-     17
-    ],
-    [
      "에너지",
-     17
-    ],
-    [
-     "제어",
-     15
+     16
     ],
     [
      "IoT",
@@ -491,23 +487,27 @@
      15
     ],
     [
-     "기술을",
-     13
+     "제어",
+     15
     ],
     [
      "빌딩",
      13
     ],
     [
-     "단지",
-     13
-    ],
-    [
-     "통합관제",
-     13
+     "기술을",
+     12
     ],
     [
      "냉각",
+     12
+    ],
+    [
+     "단지",
+     12
+    ],
+    [
+     "통합관제",
      12
     ],
     [
@@ -519,12 +519,12 @@
      11
     ],
     [
-     "단독",
-     11
+     "기반",
+     10
     ],
     [
-     "박명순",
-     11
+     "단독",
+     10
     ]
    ],
    "posWords": [
@@ -533,12 +533,12 @@
      20
     ],
     [
-     "혁신",
-     12
+     "확대",
+     13
     ],
     [
-     "확대",
-     12
+     "혁신",
+     9
     ],
     [
      "수상",
@@ -557,23 +557,41 @@
      2
     ],
     [
-     "계약",
+     "돌파",
      1
     ]
    ],
    "related": [
     "삼성 스마트싱스 스테이션",
     "삼성 스마트싱스 파인드",
-    "삼성 스마트싱스 허브",
     "삼성 스마트싱스",
+    "삼성 스마트싱스 허브",
     "삼성 스마트싱스 공유",
     "삼성 스마트싱스 세탁기",
     "삼성 스마트싱스 허브 5세대",
+    "삼성 스마트싱스 연결",
     "삼성 스마트싱스 허브 4세대",
-    "삼성 스마트싱스 에어컨",
-    "삼성 스마트싱스 스위치"
+    "삼성 스마트싱스 에어컨"
    ],
    "recent": [
+    {
+     "title": "[현장] 하수처리장·작업장이 '웰니스' 된 까닭···먹고 바르던 건강,...",
+     "source": "womaneconomy.co.kr",
+     "date": "2026-12-10",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262177"
+    },
+    {
+     "title": "[2026 결산-가전] 中 공세에 흔들린 가전업계…AI·B2B서 돌파구 모색",
+     "source": "pointdaily.co.kr",
+     "date": "2026-12-10",
+     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329527"
+    },
+    {
+     "title": "스마트홈 넘어 건강·돌봄 공간으로…대한휴먼해비타트의학회 출범",
+     "source": "한국경제",
+     "date": "2026-12-10",
+     "link": "https://n.news.naver.com/mnews/article/015/0005364198?sid=101"
+    },
     {
      "title": "넥스트투자조합, 반려동물 AI 헬스케어 기업 십일리터에 첫 투자",
      "source": "lawissue.co.kr",
@@ -645,24 +663,6 @@
      "source": "sentv.co.kr",
      "date": "2026-12-09",
      "link": "https://www.sentv.co.kr/article/view/sentv202612090145"
-    },
-    {
-     "title": "삼성전자 '19조 빅딜' 승부수 … 美 모덱서스 인수로 북미 AI 인프라 공...",
-     "source": "biz.newdaily.co.kr",
-     "date": "2026-12-09",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950141.html"
-    },
-    {
-     "title": "십일리터, 스마트폰 사진으로 반려동물 질환 분석…삼성전자·DB손보와...",
-     "source": "e-science.co.kr",
-     "date": "2026-12-09",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141832"
-    },
-    {
-     "title": "삼성전자, 19조원 투입해 美 모덱서스 전격 인수…AI 데이터센터 냉각시...",
-     "source": "queen.co.kr",
-     "date": "2026-12-09",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467651"
     }
    ]
   },
@@ -784,13 +784,13 @@
     "lg 씽큐",
     "lg 씽큐온",
     "lg 씽큐 와이파이",
-    "lg 씽큐 연결",
     "lg 씽큐 세탁기",
+    "lg 씽큐 연결",
     "lg 씽큐 제습기",
     "lg 씽큐 허브",
     "lg 씽큐 냉장고",
     "lg 씽큐 에러",
-    "lg 씽큐 티비연결"
+    "lg 씽큐 끄는법"
    ],
    "recent": [
     {
@@ -889,98 +889,102 @@
    "name": "구글홈",
    "me": false,
    "query": "구글 홈",
-   "total": 76963,
+   "total": 76985,
    "sentiment": {
-    "pos": 34,
-    "neu": 20,
-    "neg": 6
+    "pos": 23,
+    "neu": 29,
+    "neg": 8
    },
    "keywords": [
     [
      "AI",
-     70
+     62
     ],
     [
      "한국",
-     38
-    ],
-    [
-     "LG전자",
-     37
+     21
     ],
     [
      "오픈AI",
-     32
+     19
     ],
     [
-     "정기현",
-     31
-    ],
-    [
-     "사업을",
-     25
-    ],
-    [
-     "결제",
-     20
-    ],
-    [
-     "부사장으로",
+     "LG전자",
      18
     ],
     [
-     "최근까지",
-     17
+     "정기현",
+     16
     ],
     [
-     "부사장",
-     17
+     "사업을",
+     15
+    ],
+    [
+     "결제",
+     13
+    ],
+    [
+     "최근까지",
+     11
+    ],
+    [
+     "부사장으로",
+     11
     ],
     [
      "프로덕트",
-     17
+     11
     ],
     [
-     "선임",
-     16
+     "으로",
+     10
     ],
     [
-     "신임",
-     16
+     "번역한",
+     10
     ],
     [
-     "대표에",
-     15
+     "기사의",
+     10
     ],
     [
-     "제품을",
-     15
+     "전문",
+     10
+    ],
+    [
+     "입니다",
+     10
     ],
     [
      "매니저로",
-     15
+     10
     ],
     [
-     "본사에서는",
-     14
+     "제품을",
+     10
     ],
     [
-     "플레이",
-     14
+     "아래는",
+     9
     ]
    ],
    "posWords": [
     [
      "협업",
-     17
-    ],
-    [
-     "파트너십",
      12
     ],
     [
+     "파트너십",
+     9
+    ],
+    [
      "글로벌",
-     5
+     4
+    ],
+    [
+     "성장",
+     2
     ],
     [
      "첨단",
@@ -992,20 +996,16 @@
     ],
     [
      "강화",
-     2
+     1
     ],
     [
-     "확대",
-     2
-    ],
-    [
-     "투자",
+     "프리미엄",
      1
     ]
    ],
    "related": [
-    "구글 홈 허브",
     "구글 홈 스피커",
+    "구글 홈 허브",
     "구글 홈",
     "구글 홈 미니",
     "구글 홈페이지",
@@ -1013,98 +1013,98 @@
     "구글 홈 연결",
     "구글 홈 미니 2세대",
     "구글 홈 미니 초기화",
-    "구글 홈 허브 2세대"
+    "구글 홈 어시스턴트"
    ],
    "recent": [
     {
-     "title": "미국증시 다우지수 '약보합'..엔비디아 '반등' vs SW주 '뚝'",
-     "source": "choicenews.co.kr",
-     "date": "2026-12-10",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173919"
+     "title": "[리테일 인사이드] 아성다이소·CJ올리브영·배달의민족·무신사·11번가...",
+     "source": "kdfnews.com",
+     "date": "2026-12-11",
+     "link": "http://www.kdfnews.com/news/articleView.html?idxno=192139"
     },
     {
-     "title": "스마트폰 팔아도 적자…삼성, 갤럭시 AI 유료화 승부수",
-     "source": "dealsite.co.kr",
-     "date": "2026-12-10",
-     "link": "https://dealsite.co.kr/articles/174390"
+     "title": "은행 전산망 먹통 막아라…영국, AI·양자 위협 대응 금융보안 강화",
+     "source": "digitaltoday.co.kr",
+     "date": "2026-12-11",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722070"
     },
     {
-     "title": "메타 뮤즈, EU 성인에 열렸다…AI 안경엔 ‘몇 달 안에’ 탑재, 요금은 ...",
-     "source": "wikitree.co.kr",
-     "date": "2026-12-10",
-     "link": "https://www.wikitree.co.kr/articles/1181908"
-    },
-    {
-     "title": "S&P500에 가려진 AI 투자 충격…\"테슬라 주가 26% 더 떨어질 수도\" [박신...",
-     "source": "한국경제",
-     "date": "2026-12-10",
-     "link": "https://n.news.naver.com/mnews/article/015/0005364003?sid=104"
-    },
-    {
-     "title": "개교 80주년 앞둔 강원대, 고등교육의 새로운 100년을 열다",
-     "source": "kwnews.co.kr",
-     "date": "2026-12-10",
-     "link": "https://n.news.naver.com/mnews/article/087/0001236828?sid=102"
-    },
-    {
-     "title": "[강원대 개교 80주년 특집] 네 개의 캠퍼스 하나의 비전, 미래 100년 열다",
-     "source": "kado.net",
-     "date": "2026-12-10",
-     "link": "https://n.news.naver.com/mnews/article/654/0000216146?sid=102"
-    },
-    {
-     "title": "구글·삼성 AI 안경 한국 판매 시작, 네이버 지도 길 안내와 카카오톡 통...",
-     "source": "platum.kr",
-     "date": "2026-12-09",
-     "link": "https://platum.kr/archives/300661"
-    },
-    {
-     "title": "은행이 외면한 10억명… 인도 금융 문턱 낮추는 AI",
-     "source": "newscj.com",
-     "date": "2026-12-09",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456174"
-    },
-    {
-     "title": "SK인텔릭스 임직원, 폐플라스틱 우산 400개 만들어 아동시설 전달",
+     "title": "김다현, 2027학년도 대학 진학 안 한다..“더 나은 미래 위해 항해의 닻...",
      "source": "breaknews.com",
-     "date": "2026-12-09",
-     "link": "http://www.breaknews.com/1258353"
+     "date": "2026-12-11",
+     "link": "http://www.breaknews.com/1258964"
     },
     {
-     "title": "오픈AI 한국 대표에 정기현씨",
-     "source": "khan.co.kr",
-     "date": "2026-12-09",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488040?sid=105"
+     "title": "[연재] 길 위에서 세상을 읽다⑮ 프렌치-인디언 전쟁, 영국이 획득한 땅...",
+     "source": "geconomy.co.kr",
+     "date": "2026-12-11",
+     "link": "https://www.geconomy.co.kr/news/article.html?no=326624"
     },
     {
-     "title": "모바일 결제는 퍼졌지만 대출은 막힌 인도, 10억 명의 신용을 AI가 매긴...",
-     "source": "platum.kr",
-     "date": "2026-12-09",
-     "link": "https://platum.kr/archives/300601"
+     "title": "미국증시 다우지수 '출렁'...캐터필러 · 빅테크 & 금융주 '급락'",
+     "source": "choicenews.co.kr",
+     "date": "2026-12-11",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173958"
     },
     {
-     "title": "오픈AI, 한국 대표에 LG전자 출신 정기현 선임···소비자·기업 사업 분...",
-     "source": "enewstoday.co.kr",
-     "date": "2026-12-09",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502773"
+     "title": "극장 못 간 영웅시대 모여라! 임영웅 ‘아임 히어로 더 스타디움 2’, 1...",
+     "source": "sportsseoul.com",
+     "date": "2026-12-11",
+     "link": "https://m.entertain.naver.com/article/468/0001287014"
     },
     {
-     "title": "오픈AI 韓대표에 AI홈 전문가… 기기 사업 힘 싣나",
-     "source": "파이낸셜뉴스",
-     "date": "2026-12-09",
-     "link": "https://n.news.naver.com/mnews/article/014/0005616897?sid=105"
+     "title": "임영웅 콘서트 영화 '아임 히어로 더 스타디움 2'…16일 IPTV·OTT 동시 공...",
+     "source": "jemin.com",
+     "date": "2026-12-11",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851254"
     },
     {
-     "title": "오픈AI, 정기현 신임 한국 대표 선임",
-     "source": "cstimes.com",
-     "date": "2026-12-09",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=731304"
+     "title": "[영웅신문] 임영웅, 영화 '아임 히어로 더 스타디움 2' 16일 TVOD 공개…...",
+     "source": "topstarnews.net",
+     "date": "2026-12-11",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298547"
     },
     {
-     "title": "오픈AI 코리아, 정기현 신임 대표 선임...소비자 사업 지휘봉",
-     "source": "dizzotv.com",
-     "date": "2026-12-09",
-     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/09/2026120980168.html"
+     "title": "구글 인텔리전트 아이웨어 판매 시작 \"스마트폰 꺼내지 않고 제미나이 ...",
+     "source": "econovill.com",
+     "date": "2026-12-11",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=760433"
+    },
+    {
+     "title": "해외서 메뉴판 읽고 길 찾고…AI 안경 하나면 스마트폰 '쏙'[모닝폰]",
+     "source": "이데일리",
+     "date": "2026-12-11",
+     "link": "https://n.news.naver.com/mnews/article/018/0006423788?sid=105"
+    },
+    {
+     "title": "구글 제미나이 포 홈, 말로 알려 준 강아지 이름·손전등 위치 기억…미...",
+     "source": "wikitree.co.kr",
+     "date": "2026-12-11",
+     "link": "https://www.wikitree.co.kr/articles/1182272"
+    },
+    {
+     "title": "[현장] AI 연산하는 기지국부터 드론 탐지까지…이통3사, 6G 청사진 제시",
+     "source": "news2day.co.kr",
+     "date": "2026-12-10",
+     "link": "https://www.news2day.co.kr/article/20261210500386"
+    },
+    {
+     "title": "진천군, 전문체육 성과부터 생활체육 인프라 확충까지",
+     "source": "breaknews.com",
+     "date": "2026-12-10",
+     "link": "http://www.breaknews.com/1258713"
+    },
+    {
+     "title": "[2026 결산-가전] 中 공세에 흔들린 가전업계…AI·B2B서 돌파구 모색",
+     "source": "pointdaily.co.kr",
+     "date": "2026-12-10",
+     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329527"
+    },
+    {
+     "title": "오픈AI, 정기현 신임 한국 대표 선임...소비자 사업 및 오피스 운영 총괄",
+     "source": "dailysecu.com",
+     "date": "2026-12-10",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210152"
     }
    ]
   }
