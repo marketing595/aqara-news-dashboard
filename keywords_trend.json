@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12 22:43",
+ "generatedAt": "2026-12-13 20:43",
  "period": "month",
  "startDate": "2024-10-01",
  "endDate": "2026-11-30",
@@ -46,9 +46,9 @@
     36.8
    ],
    "volPct": 4,
-   "qMonthly": 7920,
-   "qPc": 3000,
-   "qMobile": 4920
+   "qMonthly": 7840,
+   "qPc": 2950,
+   "qMobile": 4890
   },
   {
    "name": "아카라라이프",
@@ -86,9 +86,9 @@
     5.97
    ],
    "volPct": 1,
-   "qMonthly": 1330,
-   "qPc": 630,
-   "qMobile": 700
+   "qMonthly": 1310,
+   "qPc": 620,
+   "qMobile": 690
   },
   {
    "name": "아카라 도어락",
@@ -126,9 +126,9 @@
     17.51
    ],
    "volPct": 2,
-   "qMonthly": 3850,
-   "qPc": 860,
-   "qMobile": 2990
+   "qMonthly": 3890,
+   "qPc": 830,
+   "qMobile": 3060
   },
   {
    "name": "매터",
@@ -238,9 +238,9 @@
     21.08
    ],
    "volPct": 3,
-   "qMonthly": 4250,
-   "qPc": 770,
-   "qMobile": 3480
+   "qMonthly": 4310,
+   "qPc": 760,
+   "qMobile": 3550
   },
   {
    "name": "스마트 조명",
@@ -278,8 +278,8 @@
     7.84
    ],
    "volPct": 1,
-   "qMonthly": 1690,
-   "qPc": 480,
+   "qMonthly": 1670,
+   "qPc": 460,
    "qMobile": 1210
   },
   {
@@ -358,9 +358,9 @@
     61.13
    ],
    "volPct": 7,
-   "qMonthly": 13790,
-   "qPc": 6070,
-   "qMobile": 7720
+   "qMonthly": 13680,
+   "qPc": 5990,
+   "qMobile": 7690
   },
   {
    "name": "스마트 플러그",
@@ -398,9 +398,9 @@
     38.34
    ],
    "volPct": 5,
-   "qMonthly": 7980,
-   "qPc": 2770,
-   "qMobile": 5210
+   "qMonthly": 7880,
+   "qPc": 2690,
+   "qMobile": 5190
   },
   {
    "name": "홈캠",
@@ -438,9 +438,9 @@
     246.94
    ],
    "volPct": 30,
-   "qMonthly": 51500,
-   "qPc": 11200,
-   "qMobile": 40300
+   "qMonthly": 49900,
+   "qPc": 10600,
+   "qMobile": 39300
   },
   {
    "name": "재실센서",
@@ -518,9 +518,9 @@
     44.28
    ],
    "volPct": 5,
-   "qMonthly": 9500,
-   "qPc": 1730,
-   "qMobile": 7770
+   "qMonthly": 9390,
+   "qPc": 1680,
+   "qMobile": 7710
   },
   {
    "name": "홈네트워크",
@@ -558,9 +558,9 @@
     2.6
    ],
    "volPct": 0,
-   "qMonthly": 590,
-   "qPc": 240,
-   "qMobile": 350
+   "qMonthly": 570,
+   "qPc": 230,
+   "qMobile": 340
   },
   {
    "name": "스마트홈 허브",
@@ -598,9 +598,9 @@
     0.35
    ],
    "volPct": 0,
-   "qMonthly": 170,
+   "qMonthly": 160,
    "qPc": 50,
-   "qMobile": 120
+   "qMobile": 110
   },
   {
    "name": "스마트 초인종",
@@ -638,9 +638,9 @@
     2.05
    ],
    "volPct": 0,
-   "qMonthly": 520,
+   "qMonthly": 510,
    "qPc": 150,
-   "qMobile": 370
+   "qMobile": 360
   },
   {
    "name": "스마트 온도조절기",
@@ -678,8 +678,8 @@
     1.26
    ],
    "volPct": 0,
-   "qMonthly": 290,
-   "qPc": 70,
+   "qMonthly": 280,
+   "qPc": 60,
    "qMobile": 220
   },
   {
@@ -758,9 +758,9 @@
     1.67
    ],
    "volPct": 0,
-   "qMonthly": 390,
-   "qPc": 200,
-   "qMobile": 190
+   "qMonthly": 370,
+   "qPc": 190,
+   "qMobile": 180
   },
   {
    "name": "스마트 콘센트",
@@ -798,9 +798,9 @@
     12.48
    ],
    "volPct": 2,
-   "qMonthly": 2610,
-   "qPc": 760,
-   "qMobile": 1850
+   "qMonthly": 2560,
+   "qPc": 740,
+   "qMobile": 1820
   },
   {
    "name": "혼수 가전",
@@ -839,8 +839,8 @@
    ],
    "volPct": 0,
    "qMonthly": 490,
-   "qPc": 170,
-   "qMobile": 320
+   "qPc": 160,
+   "qMobile": 330
   },
   {
    "name": "홈오피스",
@@ -958,9 +958,9 @@
     26.83
    ],
    "volPct": 3,
-   "qMonthly": 6150,
-   "qPc": 1510,
-   "qMobile": 4640
+   "qMonthly": 6120,
+   "qPc": 1470,
+   "qMobile": 4650
   },
   {
    "name": "LG 씽큐",
@@ -1038,9 +1038,9 @@
     9.52
    ],
    "volPct": 1,
-   "qMonthly": 2260,
+   "qMonthly": 2290,
    "qPc": 750,
-   "qMobile": 1510
+   "qMobile": 1540
   },
   {
    "name": "애플 홈킷",
@@ -1149,9 +1149,9 @@
     0.2
    ],
    "volPct": 0,
-   "qMonthly": 130,
+   "qMonthly": 140,
    "qPc": 40,
-   "qMobile": 90
+   "qMobile": 100
   },
   {
    "name": "헤이홈",
@@ -1189,9 +1189,9 @@
     197.28
    ],
    "volPct": 24,
-   "qMonthly": 40480,
-   "qPc": 8080,
-   "qMobile": 32400
+   "qMonthly": 39830,
+   "qPc": 7830,
+   "qMobile": 32000
   },
   {
    "name": "코맥스",
@@ -1229,9 +1229,9 @@
     42.63
    ],
    "volPct": 5,
-   "qMonthly": 9440,
-   "qPc": 3550,
-   "qMobile": 5890
+   "qMonthly": 9250,
+   "qPc": 3440,
+   "qMobile": 5810
   },
   {
    "name": "스레드",
@@ -1269,9 +1269,9 @@
     819.75
    ],
    "volPct": 100,
-   "qMonthly": 203000,
-   "qPc": 140600,
-   "qMobile": 62400
+   "qMonthly": 200600,
+   "qPc": 137400,
+   "qMobile": 63200
   },
   {
    "name": "지그비",
@@ -1309,9 +1309,9 @@
     6.55
    ],
    "volPct": 1,
-   "qMonthly": 1380,
-   "qPc": 450,
-   "qMobile": 930
+   "qMonthly": 1370,
+   "qPc": 430,
+   "qMobile": 940
   },
   {
    "name": "IoT 인테리어",
@@ -1497,9 +1497,9 @@
     118.26
    ],
    "volPct": 14,
-   "qMonthly": 26410,
-   "qPc": 8110,
-   "qMobile": 18300
+   "qMonthly": 26120,
+   "qPc": 7920,
+   "qMobile": 18200
   },
   {
    "name": "셀프인테리어",
@@ -1537,8 +1537,8 @@
     23.2
    ],
    "volPct": 3,
-   "qMonthly": 4860,
-   "qPc": 1790,
+   "qMonthly": 4790,
+   "qPc": 1720,
    "qMobile": 3070
   },
   {
@@ -1577,8 +1577,8 @@
     17.41
    ],
    "volPct": 2,
-   "qMonthly": 3450,
-   "qPc": 1200,
+   "qMonthly": 3400,
+   "qPc": 1150,
    "qMobile": 2250
   },
   {
@@ -1617,9 +1617,9 @@
     23.12
    ],
    "volPct": 3,
-   "qMonthly": 4850,
-   "qPc": 1600,
-   "qMobile": 3250
+   "qMonthly": 4820,
+   "qPc": 1580,
+   "qMobile": 3240
   },
   {
    "name": "집꾸미기",
@@ -1657,9 +1657,9 @@
     20.65
    ],
    "volPct": 3,
-   "qMonthly": 4340,
-   "qPc": 1830,
-   "qMobile": 2510
+   "qMonthly": 4300,
+   "qPc": 1800,
+   "qMobile": 2500
   },
   {
    "name": "구경하는집",
@@ -1697,9 +1697,9 @@
     1.91
    ],
    "volPct": 0,
-   "qMonthly": 490,
+   "qMonthly": 510,
    "qPc": 110,
-   "qMobile": 380
+   "qMobile": 400
   },
   {
    "name": "신혼 인테리어",
