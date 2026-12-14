@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T13:17:30+09:00",
+ "generatedAt": "2026-12-14T19:45:46+09:00",
  "bots": [
   "GPTBot",
   "OAI-SearchBot",
@@ -159,7 +159,6 @@
    "blocked": [
     "GPTBot",
     "ClaudeBot",
-    "Google-Extended",
     "CCBot",
     "meta-externalagent",
     "Applebot-Extended"
@@ -168,7 +167,8 @@
     "OAI-SearchBot",
     "ChatGPT-User",
     "PerplexityBot",
-    "Claude-SearchBot"
+    "Claude-SearchBot",
+    "Google-Extended"
    ],
    "robots": true
   },
@@ -253,7 +253,7 @@
     "ShippingService"
    ],
    "contentLd": [],
-   "chars": 9054,
+   "chars": 9084,
    "canonical": "http://www.aqaralife.kr/",
    "updated": ""
   },
@@ -396,7 +396,7 @@
     "ShippingService"
    ],
    "contentLd": [],
-   "chars": 8436,
+   "chars": 8439,
    "canonical": "http://www.aqaralife.kr/blog",
    "updated": "2026-10-16"
   },
@@ -423,7 +423,7 @@
     "ShippingService"
    ],
    "contentLd": [],
-   "chars": 9147,
+   "chars": 9148,
    "canonical": "http://www.aqaralife.kr/newsroom",
    "updated": "2026-11-25"
   },
