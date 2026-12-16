@@ -1,32 +1,24 @@
 {
- "generatedAt": "2026-12-15 14:16",
+ "generatedAt": "2026-12-16 12:46",
  "brands": [
   {
    "name": "아카라",
    "me": true,
    "query": "아카라 스마트홈",
-   "total": 1564,
+   "total": 1567,
    "sentiment": {
-    "pos": 24,
-    "neu": 36,
+    "pos": 21,
+    "neu": 39,
     "neg": 0
    },
    "keywords": [
     [
      "인테리어",
-     42
+     46
     ],
     [
      "도어락",
      20
-    ],
-    [
-     "AI",
-     17
-    ],
-    [
-     "IoT",
-     15
     ],
     [
      "AIoT",
@@ -37,11 +29,23 @@
      13
     ],
     [
-     "전문기업",
+     "IoT",
      12
     ],
     [
+     "공간",
+     11
+    ],
+    [
+     "서울",
+     11
+    ],
+    [
      "세미나",
+     11
+    ],
+    [
+     "전문기업",
      11
     ],
     [
@@ -51,14 +55,6 @@
     [
      "L100",
      10
-    ],
-    [
-     "공간",
-     9
-    ],
-    [
-     "서울",
-     9
     ],
     [
      "이상헌",
@@ -73,15 +69,19 @@
      9
     ],
     [
+     "AI",
+     8
+    ],
+    [
      "시스템",
      8
     ],
     [
-     "AX",
-     8
+     "주거",
+     7
     ],
     [
-     "테이블데코페어",
+     "생활",
      7
     ]
    ],
@@ -91,16 +91,8 @@
      7
     ],
     [
-     "혁신",
-     6
-    ],
-    [
      "프리미엄",
      5
-    ],
-    [
-     "강화",
-     4
     ],
     [
      "협업",
@@ -115,7 +107,15 @@
      2
     ],
     [
+     "강화",
+     2
+    ],
+    [
      "수상",
+     2
+    ],
+    [
+     "확대",
      2
     ]
    ],
@@ -124,14 +124,32 @@
     "아카라 도어락",
     "아카라",
     "아카라 k100",
-    "아카라 스위치",
-    "아카라 홈캠",
     "아카라치",
+    "아카라 홈캠",
+    "아카라 스위치",
     "아카라 l100",
     "아카라카",
-    "명조 아카라이브"
+    "아카라이브 19"
    ],
    "recent": [
+    {
+     "title": "같은 거실이 '명상실'에서 '북유럽 숲'으로…아카라라이프, 맞춤형 스마...",
+     "source": "bizwnews.com",
+     "date": "2026-12-16",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=155311"
+    },
+    {
+     "title": "아카라라이프, '홈테이블데코페어'서 스마트홈 인테리어 전시",
+     "source": "머니투데이",
+     "date": "2026-12-15",
+     "link": "https://n.news.naver.com/mnews/article/008/0005455771?sid=101"
+    },
+    {
+     "title": "아카라라이프, 개인 맞춤형 스마트홈 인테리어 선봬",
+     "source": "beyondpost.co.kr",
+     "date": "2026-12-15",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=2026121515584676546a9e4dd7f_30"
+    },
     {
      "title": "아카라라이프, 홈테이블데코페어에서 '나다운 공간' 만드는 스마트홈 인...",
      "source": "thepowernews.co.kr",
@@ -203,24 +221,6 @@
      "source": "bizwnews.com",
      "date": "2026-11-14",
      "link": "http://www.bizwnews.com/news/articleView.html?idxno=151895"
-    },
-    {
-     "title": "2026 홈·테이블데코페어, 12월17일 코엑스서 개막",
-     "source": "imwood.co.kr",
-     "date": "2026-11-11",
-     "link": "https://www.imwood.co.kr/news/articleView.html?idxno=42330"
-    },
-    {
-     "title": "아카라라이프, 논현동 가구거리 쇼룸 정보 담은 안내 지도 공개",
-     "source": "beyondpost.co.kr",
-     "date": "2026-11-11",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=20261111153049405746a9e4dd7f_30"
-    },
-    {
-     "title": "\"논현동 인테리어 거리 한눈에\"... 아카라라이프, '학동역 인테리어 투...",
-     "source": "thepowernews.co.kr",
-     "date": "2026-11-11",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=20261111131542693337600e7ec7_7"
     }
    ]
   },
@@ -228,7 +228,7 @@
    "name": "헤이홈",
    "me": false,
    "query": "헤이홈",
-   "total": 1027,
+   "total": 1028,
    "sentiment": {
     "pos": 6,
     "neu": 35,
@@ -272,15 +272,11 @@
      19
     ],
     [
-     "베이비페어",
-     18
-    ],
-    [
      "제품은",
      18
     ],
     [
-     "코베",
+     "베이비페어",
      17
     ],
     [
@@ -288,12 +284,12 @@
      17
     ],
     [
-     "노출된",
-     15
+     "코베",
+     16
     ],
     [
-     "니스툴그로우",
-     14
+     "노출된",
+     15
     ],
     [
      "홈캠",
@@ -305,6 +301,10 @@
     ],
     [
      "단자가",
+     14
+    ],
+    [
+     "Pro",
      14
     ]
    ],
@@ -346,11 +346,17 @@
     "헤이홈 연결",
     "헤이홈 오프라인",
     "헤이홈 공유",
-    "헤이홈 카메라",
+    "헤이홈 프로",
     "헤이홈 홈캠 거치대",
-    "헤이홈 프로"
+    "헤이홈 카메라"
    ],
    "recent": [
+    {
+     "title": "[12월 16일 고용24 채용정보] 고퀄·슈퍼플레이스·폴라리스쓰리디·동화...",
+     "source": "news2day.co.kr",
+     "date": "2026-12-16",
+     "link": "https://www.news2day.co.kr/article/20261216500020"
+    },
     {
      "title": "[12월 9일 고용24 채용정보] 크리에이츠·패러데이다이나믹스·위즈코어...",
      "source": "news2day.co.kr",
@@ -434,12 +440,6 @@
      "source": "news.tvchosun.com",
      "date": "2026-11-13",
      "link": "https://n.news.naver.com/mnews/article/448/0000650744?sid=102"
-    },
-    {
-     "title": "\"집에 오면 수건 덮고 코드 뽑는다\"…우리 집 홈카메라, 누군가 훔쳐볼...",
-     "source": "abcn.kr",
-     "date": "2026-11-12",
-     "link": "https://www.abcn.kr/news/articleView.html?idxno=94462"
     }
    ]
   },
@@ -447,222 +447,218 @@
    "name": "삼성 스마트싱스",
    "me": false,
    "query": "삼성 스마트싱스",
-   "total": 70062,
+   "total": 70187,
    "sentiment": {
-    "pos": 35,
-    "neu": 23,
-    "neg": 2
+    "pos": 44,
+    "neu": 15,
+    "neg": 1
    },
    "keywords": [
     [
-     "AI",
-     55
-    ],
-    [
-     "삼성전자는",
-     24
-    ],
-    [
-     "SmartThings",
-     22
-    ],
-    [
-     "분석",
-     16
-    ],
-    [
-     "케어",
-     13
-    ],
-    [
-     "프로",
-     13
-    ],
-    [
-     "반려동물",
-     12
-    ],
-    [
      "가전",
-     12
+     54
     ],
     [
-     "에너지",
-     12
+     "메리티지",
+     51
     ],
     [
-     "AI홈",
-     12
+     "공급",
+     43
     ],
     [
-     "빌딩",
-     12
+     "연결",
+     41
     ],
     [
-     "냉각",
-     12
+     "독점",
+     40
     ],
     [
-     "제어",
-     11
+     "기반",
+     36
     ],
     [
-     "IoT",
-     11
+     "할인",
+     34
     ],
     [
-     "서옥기",
-     11
+     "주택보험료",
+     32
     ],
     [
-     "투자",
-     11
+     "가전의",
+     31
     ],
     [
-     "기술을",
-     10
+     "프로그램",
+     29
     ],
     [
-     "결합해",
-     10
+     "차별화된",
+     29
+    ],
+    [
+     "주택",
+     28
+    ],
+    [
+     "경쟁력과",
+     28
+    ],
+    [
+     "이상직",
+     27
+    ],
+    [
+     "부사장은",
+     27
+    ],
+    [
+     "경험",
+     27
+    ],
+    [
+     "가치를",
+     26
+    ],
+    [
+     "인정받은",
+     26
     ]
    ],
    "posWords": [
     [
-     "투자",
-     20
+     "계약",
+     32
     ],
     [
      "확대",
-     14
+     11
     ],
     [
-     "수상",
-     8
+     "공략",
+     10
+    ],
+    [
+     "글로벌",
+     6
+    ],
+    [
+     "주목",
+     1
     ],
     [
      "우수",
-     6
+     1
     ],
     [
-     "혁신",
-     6
-    ],
-    [
-     "성장",
-     3
-    ],
-    [
-     "1위",
-     2
-    ],
-    [
-     "개선",
+     "강화",
      1
     ]
    ],
    "related": [
-    "삼성 스마트싱스 스테이션",
     "삼성 스마트싱스",
+    "삼성 스마트싱스 스테이션",
     "삼성 스마트싱스 허브",
     "삼성 스마트싱스 파인드",
     "삼성 스마트싱스 공유",
     "삼성 스마트싱스 세탁기",
+    "삼성 스마트싱스 오류",
     "삼성 스마트싱스 허브 5세대",
-    "삼성 스마트싱스 냉장고",
-    "삼성 스마트싱스 앱",
-    "삼성 스마트싱스 스위치"
+    "삼성 스마트싱스 스위치",
+    "삼성 스마트싱스 허브 4세대"
    ],
    "recent": [
     {
-     "title": "십일리터, 2026년 데이터바우처 지원사업 우수사례 '부총리상' 수상",
-     "source": "newspim.com",
-     "date": "2026-12-15",
-     "link": "https://www.newspim.com/news/view/20261215000742"
+     "title": "삼성전자, 美 5위 주택 건설사 '메리티지 홈즈'에 가전 독점 공급",
+     "source": "businessplus.kr",
+     "date": "2026-12-16",
+     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121557"
     },
     {
-     "title": "라이펫 운영사 십일리터, 데이터바우처 우수사례 통해 ‘부총리상’ 수...",
-     "source": "etoday.co.kr",
-     "date": "2026-12-15",
-     "link": "https://www.etoday.co.kr/news/view/2661075"
+     "title": "K-가전, 북미 건설사 뚫고 B2B 시장 공략 가속",
+     "source": "4th.kr",
+     "date": "2026-12-16",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124278"
     },
     {
-     "title": "십일리터, AI 펫 헬스케어 기술력 입증…데이터바우처 우수사례 부총리...",
-     "source": "전자신문",
-     "date": "2026-12-15",
-     "link": "https://n.news.naver.com/mnews/article/030/0003497089?sid=101"
+     "title": "삼성전자, 2029년까지 美 메리티지 홈즈와 가전 독점 공급 계약…B2B 확...",
+     "source": "thepublic.kr",
+     "date": "2026-12-16",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331760"
     },
     {
-     "title": "십일리터, 데이터바우처 지원사업 우수사례 선정...부총리상 수상",
-     "source": "magazine.hankyung.com",
-     "date": "2026-12-15",
-     "link": "https://n.news.naver.com/mnews/article/050/0000114541?sid=101"
+     "title": "삼성전자, 美메리티지 홈즈에 가전제품 독점공급",
+     "source": "todayenergy.kr",
+     "date": "2026-12-16",
+     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307034"
     },
     {
-     "title": "십일리터, 2026년 데이터바우처 우수사례 선정 및 ‘부총리상’ 수상",
-     "source": "view.asiae.co.kr",
-     "date": "2026-12-15",
-     "link": "https://n.news.naver.com/mnews/article/277/0005856609?sid=101"
+     "title": "삼성전자, 美 월풀 대신 메리티지 홈즈에 가전 독점 공급",
+     "source": "sateconomy.co.kr",
+     "date": "2026-12-16",
+     "link": "https://sateconomy.co.kr/news/view/1065579368675597"
     },
     {
-     "title": "십일리터, 데이터바우처 우수사례 ‘부총리상’ 수상…반려동물 피부 질...",
-     "source": "thevaluenews.co.kr",
-     "date": "2026-12-15",
-     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204387"
+     "title": "삼성전자, 미국 대형 주택 건설사에 생활가전 독점 공급",
+     "source": "newspost.kr",
+     "date": "2026-12-16",
+     "link": "https://www.newspost.kr/news/articleView.html?idxno=228539"
     },
     {
-     "title": "‘음성 안내·수어·오디오 자막까지’…삼성 스마트 TV, 美 ‘가디 어워...",
-     "source": "swtvnews.com",
-     "date": "2026-12-15",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065580742045716"
+     "title": "삼성전자, '스마트싱스' 앞세워 美 5대 주택건설사 안방 진출",
+     "source": "opinionnews.co.kr",
+     "date": "2026-12-16",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148430"
     },
     {
-     "title": "십일리터, 사진 한 장으로 반려동물 피부 질환 9종 판별…데이터바우처...",
-     "source": "venturesquare.net",
-     "date": "2026-12-15",
-     "link": "https://www.venturesquare.net/1137335/"
+     "title": "삼성전자, 美 대형 주택건설사에 가전 독점 공급",
+     "source": "hg-times.com",
+     "date": "2026-12-16",
+     "link": "https://www.hg-times.com/news/articleView.html?idxno=307969"
     },
     {
-     "title": "삼성화재, 11월 손해보험 업계 '독보적 1위' 수성…현대해상·DB손해보험...",
-     "source": "thebigdata.co.kr",
-     "date": "2026-12-15",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=2026121416313896489511086197_23"
+     "title": "미국 새집에 삼성 가전 깔린다… 삼성전자, 메리티지 홈즈와 2029년까지...",
+     "source": "kr.aving.net",
+     "date": "2026-12-16",
+     "link": "https://kr.aving.net/news/articleView.html?idxno=1818244"
     },
     {
-     "title": "빅웨이브로보틱스, 삼성전자 도입·레인보우로보틱스 등 400개사 공급망...",
-     "source": "financialpost.co.kr",
-     "date": "2026-12-15",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306849"
+     "title": "삼성전자, 메모리 가격상승에 엇갈린 사업환경…부문별 '윈윈' 대응전략...",
+     "source": "seouleconews.com",
+     "date": "2026-12-16",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95690"
     },
     {
-     "title": "삼성전자, 스마트 TV 접근성 개선으로 ‘가디 어워즈’ 수상",
-     "source": "이데일리",
-     "date": "2026-12-15",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425406?sid=101"
+     "title": "삼성전자가 미국 대형 주택 건설사에 생활가전을 통으로 공급...B2B 확장",
+     "source": "osen.co.kr",
+     "date": "2026-12-16",
+     "link": "https://n.news.naver.com/mnews/article/109/0005654082?sid=105"
     },
     {
-     "title": "김철기 삼성전자 DA 부사장, 'AI 홈' 가속...'유지보수 비용'이 변수",
-     "source": "insightkorea.co.kr",
-     "date": "2026-12-15",
-     "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261320"
+     "title": "삼성전자, 미국 대형 건설사에 가전 독점 공급…\"현지 협력 확대\"",
+     "source": "news.einfomax.co.kr",
+     "date": "2026-12-16",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449860"
     },
     {
-     "title": "“해킹 막아야 팔린다”⋯ 삼성 ‘녹스’ vs LG ‘쉴드’, 가전 보안 경...",
+     "title": "삼성전자, 미 5위 주택 건설사에 가전 독점 공급…B2B 공략 속도",
+     "source": "newstomato.com",
+     "date": "2026-12-16",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324366&inflow=N"
+    },
+    {
+     "title": "삼성전자, 美 5위 주택 건설사에 가전 독점 공급···북미 B2B 공략",
+     "source": "finomy.com",
+     "date": "2026-12-16",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=270120"
+    },
+    {
+     "title": "삼성전자, 美 대형 주택 건설사 신규 주택에 가전 8종 독점 공급",
      "source": "viva100.com",
-     "date": "2026-12-15",
-     "link": "https://www.viva100.com/article/20261214500733"
-    },
-    {
-     "title": "수면무호흡 잡아내는 머리맡 스마트폰 [내일은 천억클럽]",
-     "source": "매일경제",
-     "date": "2026-12-14",
-     "link": "https://n.news.naver.com/mnews/article/024/0000110316?sid=101"
-    },
-    {
-     "title": "제조사 다른 가전도 연결 척척 … 지능형 홈 시장 핵심기술 '매터'",
-     "source": "매일경제",
-     "date": "2026-12-14",
-     "link": "https://n.news.naver.com/mnews/article/009/0005777602?sid=101"
+     "date": "2026-12-16",
+     "link": "https://www.viva100.com/article/20261216500489"
     }
    ]
   },
@@ -670,44 +666,40 @@
    "name": "LG 씽큐",
    "me": false,
    "query": "LG 씽큐",
-   "total": 78542,
+   "total": 78543,
    "sentiment": {
-    "pos": 18,
+    "pos": 17,
     "neu": 39,
-    "neg": 3
+    "neg": 4
    },
    "keywords": [
     [
      "LG전자",
-     55
+     54
     ],
     [
      "AI",
-     38
+     39
     ],
     [
      "ThinQ",
      33
     ],
     [
-     "콜드체인",
-     24
-    ],
-    [
-     "온도",
-     22
-    ],
-    [
      "시스템",
      22
     ],
     [
-     "원격",
+     "콜드체인",
+     22
+    ],
+    [
+     "온도",
      21
     ],
     [
-     "외부에서도",
-     18
+     "원격",
+     20
     ],
     [
      "연동하면",
@@ -722,11 +714,15 @@
      17
     ],
     [
-     "실시간",
-     16
+     "외부에서도",
+     17
     ],
     [
      "LG전자는",
+     15
+    ],
+    [
+     "실시간",
      15
     ],
     [
@@ -734,15 +730,15 @@
      15
     ],
     [
-     "제어가",
-     14
-    ],
-    [
      "허브",
      13
     ],
     [
      "멀티",
+     13
+    ],
+    [
+     "제어가",
      13
     ],
     [
@@ -757,11 +753,11 @@
     ],
     [
      "공략",
-     5
+     4
     ],
     [
      "강화",
-     4
+     3
     ],
     [
      "첨단",
@@ -786,13 +782,19 @@
     "lg 씽큐 세탁기",
     "lg 씽큐 와이파이",
     "lg 씽큐 연결",
-    "lg 씽큐 허브",
     "lg 씽큐 냉장고",
+    "lg 씽큐 허브",
     "lg 씽큐 에러",
-    "lg 씽큐 끄는법",
-    "lg 씽큐 제습기"
+    "lg 씽큐 제습기",
+    "lg 씽큐 끄는법"
    ],
    "recent": [
+    {
+     "title": "가전접근성 평가와 음성 매뉴얼 구축 경험으로 본 장애인 소비자와 AI 맞...",
+     "source": "ablenews.co.kr",
+     "date": "2026-12-15",
+     "link": "https://www.ablenews.co.kr/news/articleView.html?idxno=235133"
+    },
     {
      "title": "“해킹 막아야 팔린다”⋯ 삼성 ‘녹스’ vs LG ‘쉴드’, 가전 보안 경...",
      "source": "viva100.com",
@@ -836,16 +838,16 @@
      "link": "https://www.sentv.co.kr/article/view/sentv202612120020"
     },
     {
-     "title": "TV·가전이 집을 움직인다…삼성·LG전자 'AI 홈' 정면승부 [미리보는 CE...",
-     "source": "뉴시스",
-     "date": "2026-12-12",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379234?sid=101"
-    },
-    {
      "title": "LG엔솔 사태에 보안 경각심 확산…삼성·LG, AI 가전도 보안 경쟁",
      "source": "news1.kr",
      "date": "2026-12-12",
      "link": "https://n.news.naver.com/mnews/article/421/0009341196?sid=101"
+    },
+    {
+     "title": "TV·가전이 집을 움직인다…삼성·LG전자 'AI 홈' 정면승부 [미리보는 CE...",
+     "source": "뉴시스",
+     "date": "2026-12-12",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379234?sid=101"
     },
     {
      "title": "LG전자 '제로 레이버 홈' 승부수…25억대 애플 생태계 올라탄다",
@@ -876,12 +878,6 @@
      "source": "startuptoday.co.kr",
      "date": "2026-12-09",
      "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821433"
-    },
-    {
-     "title": "오픈AI, 한국 대표에 정기현 전 LG전자 부사장 선임···AI 생태계 확장",
-     "source": "greened.kr",
-     "date": "2026-12-09",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=356854"
     }
    ]
   },
@@ -889,90 +885,90 @@
    "name": "구글홈",
    "me": false,
    "query": "구글 홈",
-   "total": 77071,
+   "total": 77095,
    "sentiment": {
-    "pos": 22,
-    "neu": 33,
-    "neg": 5
+    "pos": 20,
+    "neu": 31,
+    "neg": 9
    },
    "keywords": [
     [
      "TV",
-     43
-    ],
-    [
-     "4K",
-     28
+     33
     ],
     [
      "QLED",
-     28
+     20
     ],
     [
-     "샤오미",
-     24
-    ],
-    [
-     "AI",
+     "4K",
      19
     ],
     [
-     "한양증권",
+     "샤오미",
      17
     ],
     [
-     "콘텐츠를",
+     "AI",
      16
+    ],
+    [
+     "번역",
+     13
+    ],
+    [
+     "으로",
+     13
+    ],
+    [
+     "콘텐츠를",
+     13
+    ],
+    [
+     "아래는",
+     12
+    ],
+    [
+     "기사를",
+     12
+    ],
+    [
+     "번역한",
+     12
+    ],
+    [
+     "기사의",
+     12
+    ],
+    [
+     "전문",
+     12
+    ],
+    [
+     "입니다",
+     12
     ],
     [
      "TV를",
-     16
+     12
     ],
     [
-     "MTS",
-     15
+     "있습니다",
+     11
     ],
     [
-     "OTT",
-     15
+     "사진을",
+     11
     ],
     [
      "3년",
-     14
-    ],
-    [
-     "화면",
-     13
-    ],
-    [
-     "온라인동영상서비스",
-     13
-    ],
-    [
-     "무상",
-     11
-    ],
-    [
-     "보증",
-     11
-    ],
-    [
-     "프로",
-     11
-    ],
-    [
-     "전면",
-     11
-    ],
-    [
-     "화면에서",
      11
     ]
    ],
    "posWords": [
     [
-     "투자",
-     5
+     "공략",
+     4
     ],
     [
      "협업",
@@ -983,11 +979,7 @@
      4
     ],
     [
-     "공략",
-     4
-    ],
-    [
-     "개선",
+     "투자",
      3
     ],
     [
@@ -995,116 +987,120 @@
      3
     ],
     [
-     "파트너십",
+     "1위",
      2
     ],
     [
-     "확대",
+     "호실적",
+     2
+    ],
+    [
+     "계약",
      2
     ]
    ],
    "related": [
-    "구글 홈 허브",
     "구글 홈 스피커",
+    "구글 홈 허브",
     "구글 홈",
     "구글 홈 미니",
     "구글 홈페이지",
     "구글 홈화면 없애기",
     "구글 홈 미니 초기화",
     "구글 홈 연결",
-    "구글 홈 미니 2세대",
+    "구글 홈 스피커 2026",
     "구글 홈 미니 연결"
    ],
    "recent": [
     {
-     "title": "제미나이 에이전트 한국 출시…메일·일정 한 대화로",
-     "source": "coinreaders.com",
-     "date": "2026-12-15",
-     "link": "http://coinreaders.com/278773"
-    },
-    {
-     "title": "[LG그룹 역할추적]① 구광모 엔비디아·MS 협력… 권봉석 계열사 3곳 이...",
-     "source": "newsclaim.co.kr",
-     "date": "2026-12-15",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086955"
-    },
-    {
-     "title": "뷰소닉, 4K 빔프로젝터 'LX720-4K RGB' 등 6종 연말 결산전 진행",
-     "source": "betanews.net",
-     "date": "2026-12-15",
-     "link": "https://www.betanews.net/article/view/beta202612150120"
-    },
-    {
-     "title": "횡성군, 서울 강남 직통 고속버스 내년 1월 개통",
+     "title": "수지 ‘하렘의 남자들’ 황제 된다..이종원·덱스 등 후궁 5인 라인업",
      "source": "breaknews.com",
-     "date": "2026-12-15",
-     "link": "http://www.breaknews.com/1260162"
+     "date": "2026-12-16",
+     "link": "http://www.breaknews.com/1260613"
     },
     {
-     "title": "GKL사회공헌재단, 보호아동·자립준비청년 겨울나기 위해 4500만원 기부",
+     "title": "집 안으로 들어온 피지컬 AI…상용화 경쟁 본격",
+     "source": "4th.kr",
+     "date": "2026-12-16",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124281"
+    },
+    {
+     "title": "공룡 너겟 본뜬 키캡·키링 굿즈 호응…하림, '용가리치킨 클릭커 패키...",
+     "source": "popcornnews.net",
+     "date": "2026-12-16",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=144352"
+    },
+    {
+     "title": "삼성전자, 미국 주택 건설사 '메리티지 홈즈'에 가전 독점 공급",
      "source": "breaknews.com",
-     "date": "2026-12-15",
-     "link": "http://www.breaknews.com/1260098"
+     "date": "2026-12-16",
+     "link": "http://www.breaknews.com/1260589"
     },
     {
-     "title": "[기업家] LG전자 ㉗ㅣ 피지컬 AI 안전 인증 첫 획득…사운드 스위트 콤팩...",
-     "source": "cbci.co.kr",
-     "date": "2026-12-15",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636283"
+     "title": "LG유플러스, 고객 추천 조사 IPTV·초고속인터넷 2년 연속 1위",
+     "source": "breaknews.com",
+     "date": "2026-12-16",
+     "link": "http://www.breaknews.com/1260584"
     },
     {
-     "title": "'피지컬 AI 정조준' 퀄컴ㆍ'영혼의 파트너' 한국…무엇이 특별한가 봤더...",
-     "source": "econovill.com",
-     "date": "2026-12-15",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=760389"
+     "title": "키링·키캡으로 변신한 '용가리'…하림, 한정판 패키지 2차 행사",
+     "source": "pointe.co.kr",
+     "date": "2026-12-16",
+     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89392"
     },
     {
-     "title": "[유통갤러리] 현대백화점 식품관, 2030 매출 껑충…제철 식재료·손질 서...",
-     "source": "theviewers.co.kr",
-     "date": "2026-12-15",
-     "link": "https://theviewers.co.kr/View.aspx?No=4358453"
+     "title": "용가리치킨이 키링·키캡으로...하림, 한정판 클릭커 이벤트",
+     "source": "wolyo.co.kr",
+     "date": "2026-12-16",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322216"
     },
     {
-     "title": "클로드 아이폰 위젯, 말로 만들지만 앱 닫아도 사용량 차감…하루 30회...",
+     "title": "\"먹고 즐기는 용가리 굿즈\" 하림, 클릭커 패키지 2차 이벤트",
+     "source": "뉴시스",
+     "date": "2026-12-16",
+     "link": "https://n.news.naver.com/mnews/article/003/0014386035?sid=103"
+    },
+    {
+     "title": "경기도자페어, 한옥 정취 담아 코엑스서 개막",
+     "source": "breaknews.com",
+     "date": "2026-12-16",
+     "link": "http://www.breaknews.com/1260529"
+    },
+    {
+     "title": "경기도, 재택자립훈련 시범사업 17곳 선정",
+     "source": "breaknews.com",
+     "date": "2026-12-16",
+     "link": "http://www.breaknews.com/1260530"
+    },
+    {
+     "title": "미국 증시 3대 지수 동반 하락…엔비디아 약세 속 강세 보이는 '이곳'",
      "source": "wikitree.co.kr",
-     "date": "2026-12-15",
-     "link": "https://www.wikitree.co.kr/articles/1183240"
+     "date": "2026-12-16",
+     "link": "https://www.wikitree.co.kr/articles/1183601"
     },
     {
-     "title": "제미나이 라이브, 음성 대화 중 ‘Ask Gemini’ 눌러 타이핑…재시작 없...",
-     "source": "wikitree.co.kr",
-     "date": "2026-12-15",
-     "link": "https://www.wikitree.co.kr/articles/1183208"
+     "title": "하림, '용가리치킨 클릭커 패키지' 2차 구매 인증 이벤트",
+     "source": "slist.kr",
+     "date": "2026-12-16",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=790129"
     },
     {
-     "title": "Vite 취약점 노린 백도어 변종 3종이 7시간 만에 등장…클로드 코드·코...",
-     "source": "wikitree.co.kr",
-     "date": "2026-12-15",
-     "link": "https://www.wikitree.co.kr/articles/1183207"
+     "title": "KB증권 \"현대차, 로보택시 핵심 공급자 부각…목표가는 하향\"",
+     "source": "jasm.co.kr",
+     "date": "2026-12-16",
+     "link": "https://www.jasm.co.kr/news/view/328337/?sc=Naver"
     },
     {
-     "title": "샤오미코리아, 4K QLED 스마트 TV 신제품 출시",
-     "source": "segyebiz.com",
-     "date": "2026-12-14",
-     "link": "http://www.segyebiz.com/newsView/20261214516018?OutUrl=naver"
+     "title": "오라클 호실적에 9.89% 급등 vs 엔비디아 중국 출하 중단 속 연중 최저",
+     "source": "gukjenews.com",
+     "date": "2026-12-16",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783298"
     },
     {
-     "title": "한화생명볼파크 2만 석 시대 앞뒀지만 주차장 확충은 200면..",
-     "source": "breaknews.com",
-     "date": "2026-12-14",
-     "link": "http://www.breaknews.com/1259888"
-    },
-    {
-     "title": "괴산군, 괴산스포츠타운서 유소년 축구 동계전지훈련 스토브리그 전개",
-     "source": "breaknews.com",
-     "date": "2026-12-14",
-     "link": "http://www.breaknews.com/1259926"
-    },
-    {
-     "title": "지배구조 개선 외치던 MBK, 내부통제 도마 위…계열사 前 직원 정보유출...",
-     "source": "joongangenews.com",
-     "date": "2026-12-14",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571057"
+     "title": "다우 1.62%↓·나스닥 올해 상승분 반납…엔비디아 고점 대비 반토막[뉴...",
+     "source": "news1.kr",
+     "date": "2026-12-16",
+     "link": "https://n.news.naver.com/mnews/article/421/0009347232?sid=101"
     }
    ]
   }
