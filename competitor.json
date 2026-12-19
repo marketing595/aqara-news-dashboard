@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-19 00:04",
+ "generatedAt": "2026-12-19 23:16",
  "brands": [
   {
    "name": "아카라",
    "me": true,
    "query": "아카라 스마트홈",
-   "total": 1569,
+   "total": 1570,
    "sentiment": {
     "pos": 20,
     "neu": 40,
@@ -22,7 +22,7 @@
     ],
     [
      "서울",
-     13
+     14
     ],
     [
      "AIoT",
@@ -33,7 +33,7 @@
      13
     ],
     [
-     "공간",
+     "조명",
      11
     ],
     [
@@ -49,7 +49,11 @@
      11
     ],
     [
-     "조명",
+     "테이블데코페어",
+     10
+    ],
+    [
+     "공간",
      10
     ],
     [
@@ -65,23 +69,19 @@
      9
     ],
     [
-     "테이블데코페어",
-     8
-    ],
-    [
-     "AI",
-     8
-    ],
-    [
-     "시스템",
-     8
-    ],
-    [
      "주거",
      7
     ],
     [
-     "생활",
+     "AI",
+     7
+    ],
+    [
+     "한국실내건축가협회",
+     7
+    ],
+    [
+     "현장에서",
      7
     ]
    ],
@@ -121,17 +121,23 @@
    ],
    "related": [
     "아카라이브",
-    "아카라",
     "아카라 도어락",
+    "아카라",
     "아카라 k100",
     "아카라치",
-    "아카라 스위치",
     "아카라 홈캠",
+    "아카라 스위치",
     "아카라 l100",
-    "아카라이브 19",
-    "아카라카"
+    "아카라카",
+    "아카라이브 19"
    ],
    "recent": [
+    {
+     "title": "가구·소품 한자리에…코엑스서 홈·테이블데코페어 열려",
+     "source": "서울경제",
+     "date": "2026-12-19",
+     "link": "https://n.news.naver.com/mnews/article/011/0004694506?sid=101"
+    },
     {
      "title": "서울 홈·테이블데코페어, 20일까지 코엑스서 개최",
      "source": "beyondpost.co.kr",
@@ -215,12 +221,6 @@
      "source": "bizwnews.com",
      "date": "2026-11-19",
      "link": "http://www.bizwnews.com/news/articleView.html?idxno=152472"
-    },
-    {
-     "title": "아카라라이프·한국실내건축가협회, '스마트홈 인테리어 2026' 세미나 공...",
-     "source": "머니투데이",
-     "date": "2026-11-19",
-     "link": "https://n.news.naver.com/mnews/article/008/0005443747?sid=101"
     }
    ]
   },
@@ -345,10 +345,10 @@
     "헤이홈 거치대",
     "헤이홈 연결",
     "헤이홈 오프라인",
-    "헤이홈 중국",
     "헤이홈 공유",
-    "헤이홈 카메라",
-    "헤이홈 홈캠 거치대"
+    "헤이홈 중국",
+    "헤이홈 프로",
+    "헤이홈 카메라"
    ],
    "recent": [
     {
@@ -447,7 +447,7 @@
    "name": "삼성 스마트싱스",
    "me": false,
    "query": "삼성 스마트싱스",
-   "total": 70246,
+   "total": 70247,
    "sentiment": {
     "pos": 40,
     "neu": 19,
@@ -542,7 +542,7 @@
     ],
     [
      "글로벌",
-     5
+     6
     ],
     [
      "협업",
@@ -566,14 +566,20 @@
     "삼성 스마트싱스",
     "삼성 스마트싱스 허브",
     "삼성 스마트싱스 파인드",
-    "삼성 스마트싱스 공유",
     "삼성 스마트싱스 세탁기",
-    "삼성 스마트싱스 오류",
-    "삼성 스마트싱스 스위치",
+    "삼성 스마트싱스 공유",
     "삼성 스마트싱스 앱",
-    "삼성 스마트싱스 허브 5세대"
+    "삼성 스마트싱스 스위치",
+    "삼성 스마트싱스 오류",
+    "삼성 스마트싱스 도어락"
    ],
    "recent": [
+    {
+     "title": "삼성 스마트싱스 유료화 후폭풍…홈 어시스턴트 측, 직접 연동 권고",
+     "source": "kpinews.kr",
+     "date": "2026-12-19",
+     "link": "https://www.kpinews.kr/newsView/1065561767739733"
+    },
     {
      "title": "북미 주방 겨냥한 삼성전자…CES 신제품·현지 공급망 확대",
      "source": "asiatime.co.kr",
@@ -657,12 +663,6 @@
      "source": "choicenews.co.kr",
      "date": "2026-12-17",
      "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174109"
-    },
-    {
-     "title": "삼성전자, 미국 5위 주택 건설사 메리티지 홈즈 가전 독점 공급",
-     "source": "news.bbsi.co.kr",
-     "date": "2026-12-17",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125379"
     }
    ]
   },
@@ -679,7 +679,7 @@
    "keywords": [
     [
      "LG전자",
-     48
+     47
     ],
     [
      "AI",
@@ -687,11 +687,11 @@
     ],
     [
      "ThinQ",
-     32
+     31
     ],
     [
      "LG전자는",
-     17
+     18
     ],
     [
      "AI홈",
@@ -702,15 +702,15 @@
      17
     ],
     [
+     "원격",
+     16
+    ],
+    [
      "시스템",
-     17
+     16
     ],
     [
      "콜드체인",
-     17
-    ],
-    [
-     "원격",
      16
     ],
     [
@@ -719,22 +719,18 @@
     ],
     [
      "연동하면",
-     14
-    ],
-    [
-     "제어",
-     14
-    ],
-    [
-     "외부에서도",
-     14
+     13
     ],
     [
      "허브",
      13
     ],
     [
-     "ACP",
+     "제어",
+     13
+    ],
+    [
+     "외부에서도",
      13
     ],
     [
@@ -747,6 +743,10 @@
     ],
     [
      "실시간",
+     12
+    ],
+    [
+     "ACP",
      12
     ]
    ],
@@ -788,15 +788,21 @@
     "lg 씽큐",
     "lg 씽큐온",
     "lg 씽큐 세탁기",
-    "lg 씽큐 연결",
     "lg 씽큐 와이파이",
+    "lg 씽큐 연결",
     "lg 씽큐 리모컨",
     "lg 씽큐 허브",
+    "lg 씽큐 제습기",
     "lg 씽큐 냉장고",
-    "lg 씽큐 에러",
-    "lg 씽큐 제습기"
+    "lg 씽큐 에러"
    ],
    "recent": [
+    {
+     "title": "LG전자, 애플과 손잡고 집 지키는 AI로 '씽큐' 생태계 확장",
+     "source": "news1.kr",
+     "date": "2026-12-19",
+     "link": "https://n.news.naver.com/mnews/article/421/0009354062?sid=101"
+    },
     {
      "title": "월풀 텃밭 파고드는 삼성·LG, 美 건설사 손잡고 B2B 가전 공략",
      "source": "g-enews.com",
@@ -880,12 +886,6 @@
      "source": "news1.kr",
      "date": "2026-12-12",
      "link": "https://n.news.naver.com/mnews/article/421/0009341196?sid=101"
-    },
-    {
-     "title": "TV·가전이 집을 움직인다…삼성·LG전자 'AI 홈' 정면승부 [미리보는 CE...",
-     "source": "뉴시스",
-     "date": "2026-12-12",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379234?sid=101"
     }
    ]
   },
@@ -893,11 +893,11 @@
    "name": "구글홈",
    "me": false,
    "query": "구글 홈",
-   "total": 77132,
+   "total": 77139,
    "sentiment": {
     "pos": 13,
-    "neu": 31,
-    "neg": 16
+    "neu": 32,
+    "neg": 15
    },
    "keywords": [
     [
@@ -942,35 +942,35 @@
     ],
     [
      "높이기를",
-     18
+     16
     ],
     [
      "노력하고",
-     18
+     16
     ],
     [
      "있습니다",
-     18
+     16
     ],
     [
      "naver",
-     16
+     15
     ],
     [
      "com",
-     16
+     15
     ],
     [
      "번역에",
-     16
+     14
     ],
     [
      "오류가",
-     16
+     14
     ],
     [
      "break9874",
-     14
+     13
     ]
    ],
    "posWords": [
@@ -979,15 +979,19 @@
      5
     ],
     [
+     "1위",
+     3
+    ],
+    [
      "계약",
      3
     ],
     [
-     "협업",
+     "투자",
      2
     ],
     [
-     "1위",
+     "협업",
      2
     ],
     [
@@ -995,31 +999,69 @@
      2
     ],
     [
+     "혁신",
+     1
+    ],
+    [
      "확대",
-     1
-    ],
-    [
-     "우수",
-     1
-    ],
-    [
-     "강화",
      1
     ]
    ],
    "related": [
-    "구글 홈 허브",
     "구글 홈 스피커",
+    "구글 홈 허브",
     "구글 홈",
     "구글 홈 미니",
     "구글 홈페이지",
     "구글 홈 제미나이",
-    "구글 홈화면 없애기",
     "구글 홈 미니 초기화",
+    "구글 홈화면 없애기",
     "구글 홈 스피커 2026",
     "구글 홈 미니 연결"
    ],
    "recent": [
+    {
+     "title": "CES는 나의 산티아고였다… 11년의 기술 순례길",
+     "source": "betanews.net",
+     "date": "2026-12-19",
+     "link": "https://www.betanews.net/article/view/beta202612190030"
+    },
+    {
+     "title": "‘데뷔 1년’ 산토스 브라보스, 첫 팬 콘서트 투어 48시간만 전석 매진",
+     "source": "breaknews.com",
+     "date": "2026-12-19",
+     "link": "http://www.breaknews.com/1261896"
+    },
+    {
+     "title": "연말 역주행 보이넥스트도어 ‘123-78’..日 틱톡 ‘바이럴 50’ 1위",
+     "source": "breaknews.com",
+     "date": "2026-12-19",
+     "link": "http://www.breaknews.com/1261894"
+    },
+    {
+     "title": "한미정상 4번째 회동...트럼프, 무역적자·방위비 동시 압박",
+     "source": "ytn.co.kr",
+     "date": "2026-12-19",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449075?sid=100"
+    },
+    {
+     "title": "[통신리뷰] LG유플러스, 고객 추천 조사 IPTV·초고속인터넷 2년 연속 1위...",
+     "source": "theguru.co.kr",
+     "date": "2026-12-19",
+     "link": "https://www.theguru.co.kr/news/article.html?no=111290"
+    },
+    {
+     "title": "로블록스 개인 리플레이 공개…13세 미만은 다른 앱으로 직접 공유 못 해",
+     "source": "jemin.com",
+     "date": "2026-12-19",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853087"
+    },
+    {
+     "title": "'태국판 배민' 의료 슈퍼앱으로 파격행보…약 배송부터 비대면 진료까지",
+     "source": "머니투데이",
+     "date": "2026-12-19",
+     "link": "https://n.news.naver.com/mnews/article/008/0005457542?sid=101"
+    },
     {
      "title": "'천원숍'서 매출 4.5조 유통공룡으로…박정부 다이소 회장의 균일가 30년",
      "source": "breaknews.com",
@@ -1067,48 +1109,6 @@
      "source": "breaknews.com",
      "date": "2026-12-17",
      "link": "http://www.breaknews.com/1261292"
-    },
-    {
-     "title": "KB국민카드 '바로할인' 쓰면 GS25 전 품목 20% 할인",
-     "source": "breaknews.com",
-     "date": "2026-12-17",
-     "link": "http://www.breaknews.com/1261301"
-    },
-    {
-     "title": "[오늘의 카드] KB국민카드·하나카드·현대카드·신한카드",
-     "source": "financialreview.co.kr",
-     "date": "2026-12-17",
-     "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=47260"
-    },
-    {
-     "title": "유진그룹, 걷기 기부 '유진이랑 가치걸음'으로 자립준비청년 지원",
-     "source": "breaknews.com",
-     "date": "2026-12-17",
-     "link": "http://www.breaknews.com/1261264"
-    },
-    {
-     "title": "컬리푸드페스타 2026 개막..116개 식품사·184개 브랜드 참여",
-     "source": "breaknews.com",
-     "date": "2026-12-17",
-     "link": "http://www.breaknews.com/1261265"
-    },
-    {
-     "title": "[통신 브리핑] KT·LG유플러스",
-     "source": "niceeconomy.co.kr",
-     "date": "2026-12-17",
-     "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92387"
-    },
-    {
-     "title": "혁명적 신개념 글로벌 농구투어 '프로젝트 B'. 박지현, 야마모토 등 40인...",
-     "source": "sportschosun.com",
-     "date": "2026-12-17",
-     "link": "https://m.sports.naver.com/basketball/article/076/0004475998"
-    },
-    {
-     "title": "구글 비즈, AI 영상 무료 생성 확 풀었다…내년 1월 말까지 최대 25개 제...",
-     "source": "digitaltoday.co.kr",
-     "date": "2026-12-17",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723434"
     }
    ]
   }
