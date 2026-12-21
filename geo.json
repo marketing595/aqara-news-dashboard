@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T19:45:46+09:00",
+ "generatedAt": "2026-12-21T11:09:00+09:00",
  "bots": [
   "GPTBot",
   "OAI-SearchBot",
@@ -183,7 +183,12 @@
    "host": "www.boannews.com",
    "label": "보안뉴스",
    "blocked": [],
-   "partial": [],
+   "partial": [
+    "OAI-SearchBot",
+    "ChatGPT-User",
+    "PerplexityBot",
+    "Google-Extended"
+   ],
    "robots": true
   },
   {
@@ -253,7 +258,7 @@
     "ShippingService"
    ],
    "contentLd": [],
-   "chars": 9084,
+   "chars": 9054,
    "canonical": "http://www.aqaralife.kr/",
    "updated": ""
   },
@@ -396,7 +401,7 @@
     "ShippingService"
    ],
    "contentLd": [],
-   "chars": 8439,
+   "chars": 8443,
    "canonical": "http://www.aqaralife.kr/blog",
    "updated": "2026-10-16"
   },
