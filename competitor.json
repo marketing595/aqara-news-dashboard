@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22 02:57",
+ "generatedAt": "2026-12-23 00:55",
  "brands": [
   {
    "name": "아카라",
@@ -129,7 +129,7 @@
     "아카라 홈캠",
     "아카라카",
     "아카라 l100",
-    "명조 아카라이브"
+    "아카라치 카메라"
    ],
    "recent": [
     {
@@ -228,7 +228,7 @@
    "name": "헤이홈",
    "me": false,
    "query": "헤이홈",
-   "total": 1028,
+   "total": 1029,
    "sentiment": {
     "pos": 6,
     "neu": 35,
@@ -276,16 +276,16 @@
      18
     ],
     [
-     "베이비페어",
-     17
-    ],
-    [
      "타포",
      17
     ],
     [
-     "코베",
+     "베이비페어",
      16
+    ],
+    [
+     "코베",
+     15
     ],
     [
      "노출된",
@@ -351,6 +351,12 @@
     "헤이홈 프로"
    ],
    "recent": [
+    {
+     "title": "영화인 줄 알았더니 우리 집이네…한가인도 놀란 '천만 앱' [손안의 패권...",
+     "source": "한국경제",
+     "date": "2026-12-22",
+     "link": "https://n.news.naver.com/mnews/article/015/0005368356?sid=105"
+    },
     {
      "title": "[12월 16일 고용24 채용정보] 고퀄·슈퍼플레이스·폴라리스쓰리디·동화...",
      "source": "news2day.co.kr",
@@ -434,12 +440,6 @@
      "source": "srtimes.kr",
      "date": "2026-11-13",
      "link": "http://www.srtimes.kr/news/articleView.html?idxno=217468"
-    },
-    {
-     "title": "\"아기·강아지 보려다 집 털린다\"…해킹 무방비 홈캠 10종, 살아남은 제...",
-     "source": "news.tvchosun.com",
-     "date": "2026-11-13",
-     "link": "https://n.news.naver.com/mnews/article/448/0000650744?sid=102"
     }
    ]
   },
@@ -447,118 +447,118 @@
    "name": "삼성 스마트싱스",
    "me": false,
    "query": "삼성 스마트싱스",
-   "total": 70244,
+   "total": 70381,
    "sentiment": {
     "pos": 33,
-    "neu": 27,
-    "neg": 0
+    "neu": 25,
+    "neg": 2
    },
    "keywords": [
     [
-     "가전",
-     46
+     "AI",
+     72
     ],
     [
-     "삼성전자는",
+     "노태문",
+     44
+    ],
+    [
+     "에이전틱",
+     44
+    ],
+    [
+     "기기를",
      38
     ],
     [
-     "AI",
-     35
+     "세계",
+     36
     ],
     [
-     "연결",
-     19
+     "삼성전자는",
+     32
     ],
     [
-     "플랫폼",
-     18
+     "파트너사와",
+     30
     ],
     [
-     "메리티지",
-     18
+     "5500종",
+     28
     ],
     [
-     "할인",
-     15
+     "440여개",
+     27
     ],
     [
-     "주택보험료",
-     14
-    ],
-    [
-     "LG전자",
-     12
-    ],
-    [
-     "B2B",
-     12
-    ],
-    [
-     "독점",
-     12
-    ],
-    [
-     "공급",
-     12
+     "이상의",
+     26
     ],
     [
      "SmartThings",
-     11
+     23
     ],
     [
-     "부모님",
-     11
+     "사장",
+     23
     ],
     [
-     "플랫폼인",
-     11
+     "지원하는",
+     20
     ],
     [
-     "선물용",
-     11
+     "플랫폼",
+     17
     ],
     [
-     "건설사",
-     11
+     "가전",
+     17
     ],
     [
-     "가전의",
-     11
+     "TV",
+     16
+    ],
+    [
+     "11월",
+     16
+    ],
+    [
+     "4억8000만명을",
+     15
     ]
    ],
    "posWords": [
     [
-     "계약",
-     8
+     "확대",
+     17
     ],
     [
-     "공략",
-     7
+     "협업",
+     13
     ],
     [
      "글로벌",
      6
     ],
     [
-     "1위",
-     6
-    ],
-    [
-     "확대",
-     5
-    ],
-    [
-     "호평",
-     2
-    ],
-    [
      "강화",
+     3
+    ],
+    [
+     "기대",
      2
     ],
     [
      "돌파",
-     2
+     1
+    ],
+    [
+     "1위",
+     1
+    ],
+    [
+     "개선",
+     1
     ]
    ],
    "related": [
@@ -567,102 +567,102 @@
     "삼성 스마트싱스 허브",
     "삼성 스마트싱스 파인드",
     "삼성 스마트싱스 세탁기",
-    "삼성 스마트싱스 공유",
-    "삼성 스마트싱스 앱",
     "삼성 스마트싱스 스위치",
+    "삼성 스마트싱스 홈캠",
     "삼성 스마트싱스 오류",
-    "삼성 스마트싱스 허브 5세대"
+    "삼성 스마트싱스 공유",
+    "삼성 스마트싱스 앱"
    ],
    "recent": [
     {
-     "title": "고객은 한 명, 소비는 3세대…브랜드가 놓치고 있는 '샌드위치 세대'",
-     "source": "the-pr.co.kr",
-     "date": "2026-12-21",
-     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63834"
+     "title": "노태문 “AI는 필요한 순간 도움 주는 존재”",
+     "source": "donga.com",
+     "date": "2026-12-23",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771756?sid=101"
     },
     {
-     "title": "'배터리 공급사' 넘어 '차주'로…이재용의 GV90 선택이 갖는 의미",
-     "source": "newsway.co.kr",
-     "date": "2026-12-21",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026122110295951855"
+     "title": "“일상 스며드는 신뢰의 AI”… 삼성 두 수장의 AI 승부수",
+     "source": "kmib.co.kr",
+     "date": "2026-12-23",
+     "link": "https://n.news.naver.com/mnews/article/005/0001892869?sid=101"
     },
     {
-     "title": "아파트 옵션표가 달라진다…가전 연동 기대에 코콤·현대에이치티 호가...",
-     "source": "pinpointnews.co.kr",
-     "date": "2026-12-21",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516323"
+     "title": "신제품 살 이유 만들라…삼성의 화두 ‘스며든 AI’",
+     "source": "joongang.co.kr",
+     "date": "2026-12-23",
+     "link": "https://n.news.naver.com/mnews/article/025/0003574528?sid=101"
     },
     {
-     "title": "삼성·LG, CES서 AI 미래전략 총집결…가전 넘어 신사업 경쟁",
-     "source": "press9.kr",
-     "date": "2026-12-21",
-     "link": "https://www.press9.kr/news/articleView.html?idxno=90613"
+     "title": "삼성전자 노태문, 내년 TV·가전·폰에 에이전틱 AI 탑재…맡길 범위는...",
+     "source": "wikitree.co.kr",
+     "date": "2026-12-22",
+     "link": "https://www.wikitree.co.kr/articles/1185541"
     },
     {
-     "title": "삼성·LG전자, AI가전 격차 한 자릿수...CES서 휴머노이드 맞불",
-     "source": "asiaa.co.kr",
-     "date": "2026-12-21",
-     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=276979"
+     "title": "노태문 \"가전·모바일 전반에 에이전틱 AI\"…삼성 DX 전략 본격화",
+     "source": "smarttoday.co.kr",
+     "date": "2026-12-22",
+     "link": "https://www.smarttoday.co.kr/ko-kr/articles/114849"
     },
     {
-     "title": "[인사이트] AI시대, 삼성전자는 왜 냉각설비 기업에 19조원을 베팅했나",
-     "source": "kbiznews.co.kr",
-     "date": "2026-12-21",
-     "link": "https://www.kbiznews.co.kr/news/articleView.html?idxno=200078"
+     "title": "잠든 사이 AI가 머리 위치 조절…텐마인즈 ‘AI 슬립봇 프로’, 임상연...",
+     "source": "venturesquare.net",
+     "date": "2026-12-22",
+     "link": "https://www.venturesquare.net/1139409/"
     },
     {
-     "title": "[분석] 신혼·1인 가구는 LG·효도 선물은 삼성…AI 가전 리뷰서 갈린 브...",
-     "source": "financialpost.co.kr",
-     "date": "2026-12-20",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307801"
+     "title": "노태문 “모든 완제품에 AI 에이전트 적용”…위기 돌파 승부수",
+     "source": "서울경제",
+     "date": "2026-12-22",
+     "link": "https://n.news.naver.com/mnews/article/011/0004695627?sid=101"
     },
     {
-     "title": "AI 가전 판 키우는 삼성·LG…내년 주도권 싸움 본격화",
-     "source": "ajunews.com",
-     "date": "2026-12-20",
-     "link": "https://www.ajunews.com/view/20261220141842176"
+     "title": "“배경처럼 스며드는 AI, 핵심은 신뢰”… 삼성 가전·폰, ‘생태계’로...",
+     "source": "kmib.co.kr",
+     "date": "2026-12-22",
+     "link": "https://n.news.naver.com/mnews/article/005/0001892817?sid=101"
     },
     {
-     "title": "B2B·구독이 바꾼 체질…LG전자, 국내 3대 신평사 잇단 호평",
-     "source": "financialpost.co.kr",
-     "date": "2026-12-20",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307799"
+     "title": "노태문 삼성전자 사장, 에이전틱 AI 방향 구체화...개인화 서비스·데이...",
+     "source": "consumernews.co.kr",
+     "date": "2026-12-22",
+     "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=771155"
     },
     {
-     "title": "LG전자, AI 가전 온라인 상위권 ‘3년째 최다’…삼성 ‘AI TV’ 앞세워 ...",
-     "source": "dnews.co.kr",
-     "date": "2026-12-20",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612201123329390052"
+     "title": "텐마인즈 AI 슬립봇, 임상연구서 정자세 코골이 평균 29% 감소",
+     "source": "lawissue.co.kr",
+     "date": "2026-12-22",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612221644147043204ead0791_12"
     },
     {
-     "title": "中국 추격에 칩플레이션까지…삼성, '에이전틱 AI TV'로 돌파구",
-     "source": "g-enews.com",
-     "date": "2026-12-20",
-     "link": "https://www.g-enews.com/view.php?ud=202612181422178056139bf6e4b2_1"
+     "title": "텐마인즈, 슬립봇 프로 정자세 코골이 최대 49%p 감소",
+     "source": "hansbiz.co.kr",
+     "date": "2026-12-22",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897306"
     },
     {
-     "title": "AI가전 우위 제각각…LG는 냉장고·세탁기, 삼성은 TV 제품 수",
-     "source": "jasm.co.kr",
-     "date": "2026-12-20",
-     "link": "https://www.jasm.co.kr/news/view/328714/?sc=Naver"
+     "title": "[전자 레이더] 삼성전자·LG전자, 일상 기술 접점 확대…AI 동반자·3단 ...",
+     "source": "thevaluenews.co.kr",
+     "date": "2026-12-22",
+     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204665"
     },
     {
-     "title": "LG전자, AI 가전 선호도 3년 연속 1위…삼성전자 추격 가속",
-     "source": "g-enews.com",
-     "date": "2026-12-20",
-     "link": "https://www.g-enews.com/view.php?ud=202612201324568667112616b072_1"
+     "title": "[기고] 에이전틱 AI 시대, 선택의 주체는 언제나 '사람'이다",
+     "source": "rightknow.co.kr",
+     "date": "2026-12-22",
+     "link": "http://www.rightknow.co.kr/news/articleView.html?idxno=35607"
     },
     {
-     "title": "“신혼은 LG, 효도는 삼성”…AI 가전 민심 엇갈렸다",
-     "source": "economist.co.kr",
-     "date": "2026-12-20",
-     "link": "https://n.news.naver.com/mnews/article/243/0000107401?sid=101"
+     "title": "노태문 삼성전자 사장 “AI가 먼저 제안하되 결정은 사용자가 해야”",
+     "source": "todayeconomic.com",
+     "date": "2026-12-22",
+     "link": "https://www.todayeconomic.com/news/article.html?no=33401"
     },
     {
-     "title": "LG전자는 '신혼 필수템', 삼성전자는 '효도 선물'",
-     "source": "아이뉴스24",
-     "date": "2026-12-20",
-     "link": "https://n.news.naver.com/mnews/article/031/0001085530?sid=101"
+     "title": "다음 전장은 '집'… 삼성전자의 AI홈 승부수는",
+     "source": "sisaweek.com",
+     "date": "2026-12-22",
+     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239670"
     }
    ]
   },
@@ -670,90 +670,90 @@
    "name": "LG 씽큐",
    "me": false,
    "query": "LG 씽큐",
-   "total": 78532,
+   "total": 78534,
    "sentiment": {
-    "pos": 19,
-    "neu": 37,
-    "neg": 4
+    "pos": 21,
+    "neu": 33,
+    "neg": 6
    },
    "keywords": [
     [
      "AI",
-     48
+     53
     ],
     [
      "LG전자",
-     45
+     38
     ],
     [
      "ThinQ",
      29
     ],
     [
-     "AI홈",
-     18
-    ],
-    [
      "LG전자는",
-     18
-    ],
-    [
-     "플랫폼",
-     15
-    ],
-    [
-     "원격",
-     15
-    ],
-    [
-     "시스템",
-     15
+     19
     ],
     [
      "가전",
-     14
+     17
     ],
     [
-     "온도",
-     14
+     "AI홈",
+     17
     ],
     [
-     "콜드체인",
-     14
+     "플랫폼",
+     16
     ],
     [
      "허브",
-     13
+     14
     ],
     [
      "LG전자의",
      12
     ],
     [
-     "제어",
-     12
-    ],
-    [
-     "연동하면",
-     11
-    ],
-    [
-     "외부에서도",
-     11
-    ],
-    [
-     "ACP",
+     "온도",
      11
     ],
     [
      "ID",
      11
+    ],
+    [
+     "가족",
+     11
+    ],
+    [
+     "원격",
+     10
+    ],
+    [
+     "목소리를",
+     10
+    ],
+    [
+     "ON",
+     9
+    ],
+    [
+     "내년",
+     9
+    ],
+    [
+     "보이스",
+     9
+    ],
+    [
+     "콜드체인",
+     9
     ]
    ],
    "posWords": [
     [
      "확대",
-     9
+     10
     ],
     [
      "공략",
@@ -768,6 +768,10 @@
      2
     ],
     [
+     "계약",
+     1
+    ],
+    [
      "파트너십",
      1
     ],
@@ -777,10 +781,6 @@
     ],
     [
      "1위",
-     1
-    ],
-    [
-     "글로벌",
      1
     ]
    ],
@@ -797,6 +797,42 @@
     "lg 씽큐 계정보는법"
    ],
    "recent": [
+    {
+     "title": "한전 해킹에…삼성·LG 스마트홈 이용자도 전력 사용량 '깜깜'",
+     "source": "ebn.co.kr",
+     "date": "2026-12-22",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734986"
+    },
+    {
+     "title": "200만대 팔린 의류관리기…다음은 10대에게 묻는다",
+     "source": "4th.kr",
+     "date": "2026-12-22",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124649"
+    },
+    {
+     "title": "영화인 줄 알았더니 우리 집이네…한가인도 놀란 '천만 앱' [손안의 패권...",
+     "source": "한국경제",
+     "date": "2026-12-22",
+     "link": "https://n.news.naver.com/mnews/article/015/0005368356?sid=105"
+    },
+    {
+     "title": "TV·가전·모바일에 에이전틱 AI…삼성의 승부수",
+     "source": "4th.kr",
+     "date": "2026-12-22",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124637"
+    },
+    {
+     "title": "[삼성·LG 달라진 제조 공식] 中 원가 경쟁력 이식하는 LG…가전 설계부...",
+     "source": "dealsite.co.kr",
+     "date": "2026-12-22",
+     "link": "https://dealsite.co.kr/articles/174975"
+    },
+    {
+     "title": "美 대형 건설사와 잇단 ‘다년•독점 계약’⋯ 삼성•LG, 북미 빌더 가전...",
+     "source": "viva100.com",
+     "date": "2026-12-22",
+     "link": "https://www.viva100.com/article/20261221500725"
+    },
     {
      "title": "AI 가전 판 키우는 삼성·LG…내년 주도권 싸움 본격화",
      "source": "ajunews.com",
@@ -850,42 +886,6 @@
      "source": "ablenews.co.kr",
      "date": "2026-12-15",
      "link": "https://www.ablenews.co.kr/news/articleView.html?idxno=235133"
-    },
-    {
-     "title": "“해킹 막아야 팔린다”⋯ 삼성 ‘녹스’ vs LG ‘쉴드’, 가전 보안 경...",
-     "source": "viva100.com",
-     "date": "2026-12-15",
-     "link": "https://www.viva100.com/article/20261214500733"
-    },
-    {
-     "title": "모두의 ‘AI 비서’ 떴다…전화·TV·카톡으로 뭐든 물어보세요",
-     "source": "hani.co.kr",
-     "date": "2026-12-14",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836842?sid=105"
-    },
-    {
-     "title": "[모두의 AI③] 대국민 AI 시대 개막, SKT·KT·카카오 에이전트 경쟁 본격...",
-     "source": "epnc.co.kr",
-     "date": "2026-12-14",
-     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411185"
-    },
-    {
-     "title": "카카오-LG그룹 'AI 동맹'...통신·가전·공공까지 전 영역",
-     "source": "thelec.kr",
-     "date": "2026-12-14",
-     "link": "https://www.thelec.kr/news/articleView.html?idxno=66822"
-    },
-    {
-     "title": "전화·TV·카톡으로 AI 쓴다...'모두의AI' 15일 전국민 서비스",
-     "source": "thelec.kr",
-     "date": "2026-12-14",
-     "link": "https://www.thelec.kr/news/articleView.html?idxno=66814"
-    },
-    {
-     "title": "LG전자, 580리터 4도어 스마트 냉장고 'Fit&Max' 인도네시아 공개",
-     "source": "g-enews.com",
-     "date": "2026-12-14",
-     "link": "https://www.g-enews.com/view.php?ud=2026121322462814878c1ed9d56c_1"
     }
    ]
   },
@@ -893,109 +893,105 @@
    "name": "구글홈",
    "me": false,
    "query": "구글 홈",
-   "total": 77198,
+   "total": 77219,
    "sentiment": {
-    "pos": 20,
-    "neu": 32,
-    "neg": 8
+    "pos": 16,
+    "neu": 33,
+    "neg": 11
    },
    "keywords": [
     [
      "tv",
-     46
+     34
     ],
     [
      "LG유플러스",
-     38
-    ],
-    [
-     "사진을",
-     31
-    ],
-    [
-     "앞서",
-     30
-    ],
-    [
-     "홈갤러리",
-     30
-    ],
-    [
-     "날씨",
-     29
-    ],
-    [
-     "금융",
-     28
-    ],
-    [
-     "플레이",
-     28
+     23
     ],
     [
      "TV",
-     27
-    ],
-    [
-     "LG유플러스는",
-     27
-    ],
-    [
-     "안드로이드",
-     26
-    ],
-    [
-     "TV로",
-     24
-    ],
-    [
-     "쑥쑥찰칵",
-     23
-    ],
-    [
-     "기록",
-     23
-    ],
-    [
-     "앱을",
-     23
-    ],
-    [
-     "포토에",
-     22
-    ],
-    [
-     "스토어에서",
      21
     ],
     [
-     "TV에서",
+     "AI",
+     19
+    ],
+    [
+     "앞서",
+     19
+    ],
+    [
+     "사진을",
+     19
+    ],
+    [
+     "홈갤러리",
+     19
+    ],
+    [
+     "LG유플러스는",
+     19
+    ],
+    [
+     "날씨",
      18
+    ],
+    [
+     "금융",
+     17
+    ],
+    [
+     "플레이",
+     16
+    ],
+    [
+     "TV로",
+     16
+    ],
+    [
+     "제공하는",
+     15
+    ],
+    [
+     "포토에",
+     15
+    ],
+    [
+     "으로",
+     14
+    ],
+    [
+     "기록",
+     14
+    ],
+    [
+     "안드로이드",
+     14
+    ],
+    [
+     "아래는",
+     13
     ]
    ],
    "posWords": [
     [
      "성장",
-     16
+     11
     ],
     [
      "확대",
      4
     ],
     [
-     "주목",
-     1
-    ],
-    [
-     "글로벌",
-     1
-    ],
-    [
-     "협업",
+     "우수",
      1
     ],
     [
      "계약",
+     1
+    ],
+    [
+     "주목",
      1
     ]
    ],
@@ -1006,101 +1002,101 @@
     "구글 홈 미니",
     "구글 홈 제미나이",
     "구글 홈페이지",
-    "구글 홈 미니 초기화",
     "구글 홈 스피커 2026",
+    "구글 홈 미니 초기화",
     "구글 홈화면 없애기",
-    "구글 홈 미니 연결"
+    "구글 홈 미니 2세대"
    ],
    "recent": [
     {
-     "title": "현대캐피탈, 배구 홈경기에 다문화가족·자립준비청년 70여명 초청",
+     "title": "서울시, 방학역 공공주택 420세대·금천 '아이사랑홈' 200세대 통합심의...",
      "source": "breaknews.com",
-     "date": "2026-12-21",
-     "link": "http://www.breaknews.com/1262472"
+     "date": "2026-12-22",
+     "link": "http://www.breaknews.com/1262964"
     },
     {
-     "title": "'2026 홈·테이블데코페어' 폐막..국내외 500여개 브랜드 참가",
+     "title": "구글 드라이브 추천 목록에서 파일 숨기는 방법",
+     "source": "vegannews.co.kr",
+     "date": "2026-12-22",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=427944"
+    },
+    {
+     "title": "냉장고 속 재료로 세계 요리 1,000가지 찾는다…캐시로플렛폼, ‘위쿡 월...",
+     "source": "venturesquare.net",
+     "date": "2026-12-22",
+     "link": "https://www.venturesquare.net/1139310/"
+    },
+    {
+     "title": "브리지스톤, 겨울철 안전운전 타이어 체크포인트 소개",
      "source": "breaknews.com",
-     "date": "2026-12-21",
-     "link": "http://www.breaknews.com/1262491"
+     "date": "2026-12-22",
+     "link": "http://www.breaknews.com/1262769"
     },
     {
-     "title": "테슬라·엔비디아·구글·도요타는 어떻게 미래를 현실로 옮겼나",
-     "source": "betanews.net",
-     "date": "2026-12-21",
-     "link": "https://www.betanews.net/article/view/beta202612210153"
+     "title": "벨킨, 분실 방지 카드지갑 등 '스마트 크리스마스' 6종 공개",
+     "source": "hansbiz.co.kr",
+     "date": "2026-12-22",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897319"
     },
     {
-     "title": "36년째 크리스마스마다 돌아오는 케빈…'나 홀로 집에'는 어떻게 성탄의...",
-     "source": "jnilbo.com",
-     "date": "2026-12-21",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095912"
+     "title": "구글·아마존·애플, 스마트 스피커 다시 키운다… '구형 기기'에도 AI 적...",
+     "source": "it.chosun.com",
+     "date": "2026-12-22",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003939"
     },
     {
-     "title": "LG유플러스, 아이 성장 기록도 TV로…IPTV 생활 플랫폼 확장",
-     "source": "thefirstmedia.net",
-     "date": "2026-12-21",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216983"
+     "title": "다음 전장은 '집'… 삼성전자의 AI홈 승부수는",
+     "source": "sisaweek.com",
+     "date": "2026-12-22",
+     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239670"
     },
     {
-     "title": "‘빵 발효, 이제 내 일정에 맞춘다’... 토스터즈, AI 발효 관리로 북미...",
-     "source": "it.donga.com",
-     "date": "2026-12-21",
-     "link": "https://it.donga.com/110200/"
+     "title": "[SV 유통 단신] 한화리조트, 거제에 아워홈 뷔페 ‘다이브’ 오픈…빙그...",
+     "source": "socialvalue.kr",
+     "date": "2026-12-22",
+     "link": "https://www.socialvalue.kr/news/view/1065593326455459"
     },
     {
-     "title": "LG유플러스, 가입자 150만명 '쑥쑥찰칵' U+tv 연동…아이 성장 기록 TV로",
-     "source": "moneystorm.kr",
-     "date": "2026-12-21",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9864"
-    },
-    {
-     "title": "LG유플러스, U+tv에 '쑥쑥찰칵' 서비스 도입…가족 중심 생활 플랫폼 확...",
-     "source": "job-post.co.kr",
-     "date": "2026-12-21",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246900"
-    },
-    {
-     "title": "LGU+, 제제미미와 제휴…U+tv에서 쑥쑥찰칵 육아 기록 감상 서비스 공개",
-     "source": "newstnt.com",
-     "date": "2026-12-21",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=735174"
-    },
-    {
-     "title": "[통신 브리핑] KT·LG유플러스·SK브로드밴드",
-     "source": "niceeconomy.co.kr",
-     "date": "2026-12-21",
-     "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92437"
-    },
-    {
-     "title": "롯데마트 제타, 23일까지 '월간제타'..한우 등심 50% 할인",
+     "title": "한화리조트 거제 벨버디어, 아워홈 리조트 뷔페 '다이브' 오픈",
      "source": "breaknews.com",
-     "date": "2026-12-21",
-     "link": "http://www.breaknews.com/1262301"
+     "date": "2026-12-22",
+     "link": "http://www.breaknews.com/1262756"
     },
     {
-     "title": "홈플러스 노조 \"12월도 체불..밀린 임금만 4개월분\" 정부 대책 촉구",
+     "title": "[CES 2027] 냉장고는 메뉴 추천, 세탁기는 옷감 판단..AI 가전 경쟁",
+     "source": "4th.kr",
+     "date": "2026-12-22",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124688"
+    },
+    {
+     "title": "[기업 소식] U+tv로 아이 성장 기록 본다…고려아연 과학기술 우수상·한...",
+     "source": "dailypop.kr",
+     "date": "2026-12-22",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106105"
+    },
+    {
+     "title": "산타로 변신한 QWER, V-리그 코트 뜬다..시구부터 미니 콘서트까지",
      "source": "breaknews.com",
-     "date": "2026-12-21",
-     "link": "http://www.breaknews.com/1262302"
+     "date": "2026-12-22",
+     "link": "http://www.breaknews.com/1262663"
     },
     {
-     "title": "쿠팡이츠, '장보기 페스타'..27일까지 매일 최대 1만원 쿠폰",
+     "title": "노태문 삼성전자 사장 \"AI, 일상 동반자 되려면 사람이 주체돼야\"",
      "source": "breaknews.com",
-     "date": "2026-12-21",
-     "link": "http://www.breaknews.com/1262298"
+     "date": "2026-12-22",
+     "link": "http://www.breaknews.com/1262603"
     },
     {
-     "title": "[뉴스워커_LG유플러스] 휴대폰 속 우리 아이 성장 기록을 TV로…150만 육...",
-     "source": "newsworker.co.kr",
-     "date": "2026-12-21",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=520893"
+     "title": "반도체 파운드리처럼 AI도 분업…대만의 기술 자립 전략",
+     "source": "digitaltoday.co.kr",
+     "date": "2026-12-22",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724446"
     },
     {
-     "title": "LG유플러스, U+tv에 육아 기록 앱 '쑥쑥찰칵' 도입…사진을 TV로 공유",
-     "source": "efnews.co.kr",
-     "date": "2026-12-21",
-     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134969"
+     "title": "삼성전자, 갤럭시 뉴스 앱 서비스 종료…홈 화면 피드와 위젯도 중단",
+     "source": "news.appstory.co.kr",
+     "date": "2026-12-22",
+     "link": "https://news.appstory.co.kr/daily19818"
     }
    ]
   }
