@@ -6614,13 +6614,17 @@
        직접 적은 값(Firebase, 빈 값=지움)이 우선, 없으면 기본값. 기본 온라인 값은 예산 시트 집행 메모(품의 내용)+소재 작업 기록 기준.
        (집행 비중으로 자동 추정해 봤더니 매달 '브랜드검색'만 떠서 뺐다) */
     const BUD_EV_DEF={5:'더메종 전시',10:'스마트홈 인테리어 세미나',11:'홈테이블데코페어'};
-    const BUD_EVO_DEF={2:'L100 25% 할인 광고',3:'B2B 인테리어 광고',4:'L100 체험단',5:'L100 캠페인·KOL',6:'L100 온라인 광고',
-      8:'B2B 온라인 광고',9:'B2B·B2C 광고',10:'블프·L100 스마트스토어',11:'CJ 라이브·연말감사제'};
+    const BUD_EVO_DEF={2:'L100 25% 할인 광고',4:'도어락 캠페인',5:'도어락 캠페인·KOL',6:'L100 온라인 광고',
+      10:'까사윈 전동커튼·블프',11:'CJ 라이브·연말감사제'};
+    // 분기별 스마트홈 인테리어(B2B) 온라인 광고 캠페인 — 3개월 띠로 표시, evq.<q>로 수정
+    const BUD_EVQ_DEF={0:'스마트홈 인테리어 1Q',1:'스마트홈 인테리어 2Q',2:'스마트홈 인테리어 3Q',3:'스마트홈 인테리어 4Q'};
     const BUD_EV_KIND={off:{key:'ev',def:BUD_EV_DEF,ls:'aqaraBudEv',lab:'오프라인',ico:'📌',dot:'#BF5332',line:'rgba(191,83,50,.25)',txt:'#8A3A22'},
-                       on:{key:'evo',def:BUD_EVO_DEF,ls:'aqaraBudEvOn',lab:'온라인 광고',ico:'💻',dot:'#2B7A9B',line:'rgba(43,122,155,.25)',txt:'#1E5A73'}};
-    const BUD_EV_ON={}; ['off','on'].forEach(k=>{ try{ BUD_EV_ON[k]=localStorage.getItem(BUD_EV_KIND[k].ls)!=='0'; }catch(e){ BUD_EV_ON[k]=true; } });
+                       on:{key:'evo',def:BUD_EVO_DEF,ls:'aqaraBudEvOn',lab:'온라인 광고',ico:'💻',dot:'#2B7A9B',line:'rgba(43,122,155,.25)',txt:'#1E5A73'},
+                       q:{key:'evq',def:BUD_EVQ_DEF,ls:'aqaraBudEvQ',lab:'인테리어 분기 캠페인',ico:'🏠',dot:'#3E8E5E',line:'rgba(62,142,94,.06)',txt:'#2C6B45'}};
+    const BUD_EV_ON={}; ['off','on','q'].forEach(k=>{ try{ BUD_EV_ON[k]=localStorage.getItem(BUD_EV_KIND[k].ls)!=='0'; }catch(e){ BUD_EV_ON[k]=true; } });
     function budEvToggle(k,on){ BUD_EV_ON[k]=!!on; try{ localStorage.setItem(BUD_EV_KIND[k].ls,on?'1':'0'); }catch(e){} renderBudget(); }
-    function budEvAny(){ return BUD_EV_ON.off||BUD_EV_ON.on; }
+    function budEvAny(){ return BUD_EV_ON.off||BUD_EV_ON.on||BUD_EV_ON.q; }
+    function budEvQ(){ return Array.from({length:4},(_,q)=>{ const bk=budKey('evq.'+q); return BUD_OVER[bk]!=null?{t:BUD_OVER[bk],src:'edit'}:{t:BUD_EVQ_DEF[q]||'',src:'def'}; }); }
     function budEvShort(n){ n=String(n||'').replace(/\(.*?\)/g,'').replace(/\s+/g,' ').trim(); return n.length>9?n.slice(0,9)+'…':n; }
     function budEvents(items){
       return Array.from({length:12},(_,m)=>{ const r={};
@@ -6628,31 +6632,40 @@
           r[k]=BUD_OVER[bk]!=null?{t:BUD_OVER[bk],src:'edit'}:{t:K.def[m]||'',src:'def'}; });
         return r; });
     }
+    function budEvPad(){ return (BUD_EV_ON.off?26:0)+(BUD_EV_ON.on?26:0)+(BUD_EV_ON.q?22:0); }
     function budEvSave(k,m,el){ const v=(el.value||'').trim(); budSave(BUD_EV_KIND[k].key+'.'+m,v); renderBudget(); }
+    function budEvQSave(q,el){ budSave('evq.'+q,(el.value||'').trim()); renderBudget(); }
+    function budEvQReset(q){ budWriteMany({[budKey('evq.'+q)]:null}); renderBudget(); }
     function budEvReset(k,m){ budWriteMany({[budKey(BUD_EV_KIND[k].key+'.'+m)]:null}); renderBudget(); }
     function budPaintChart(all,EV){
       const cv=document.getElementById('budChart'); if(!cv||typeof Chart==='undefined') return;
       if(BUD_CHART){ try{ BUD_CHART.destroy(); }catch(e){} BUD_CHART=null; }
       const cur=budCurM(), cp=[], ca=[]; let sp=0, sa=0;
       for(let m=0;m<12;m++){ sp+=all.p[m]; sa+=all.a[m]; cp.push(sp); ca.push(sa); }
-      const kinds=EV?['off','on'].filter(k=>BUD_EV_ON[k]):[], evOn=kinds.length>0;
+      const kinds=EV?['off','on'].filter(k=>BUD_EV_ON[k]):[], QV=(EV&&BUD_EV_ON.q)?budEvQ():null, qH=QV?22:0, evOn=kinds.length>0||!!QV;
       // 종류마다 두 줄(짝수/홀수 달 엇갈림) — 오프라인이 위, 온라인 광고가 그 아래
       const evPlugin={ id:'budEv', afterDatasetsDraw(ch){ if(!evOn) return; const {ctx,chartArea}=ch, xs=ch.scales.x;
         ctx.save(); ctx.font='600 10.5px Pretendard, sans-serif'; ctx.textAlign='center';
-        kinds.forEach((k,ki)=>{ const K=BUD_EV_KIND[k], base=chartArea.top-6-(kinds.length-1-ki)*26;
+        kinds.forEach((k,ki)=>{ const K=BUD_EV_KIND[k], base=chartArea.top-6-qH-(kinds.length-1-ki)*26;
           EV.forEach((e,m)=>{ const t=e[k].t; if(!t) return; const x=xs.getPixelForValue(m)+(kinds.length>1?(k==='off'?-3:3):0), y=base-(m%2?12:0);
             ctx.fillStyle=K.dot; ctx.beginPath(); ctx.arc(x,chartArea.top+2,2.5,0,Math.PI*2); ctx.fill();
             ctx.strokeStyle=K.line; ctx.setLineDash([2,3]); ctx.beginPath(); ctx.moveTo(x,chartArea.top+2); ctx.lineTo(x,chartArea.bottom); ctx.stroke(); ctx.setLineDash([]);
             ctx.fillStyle=K.txt; ctx.fillText(budEvShort(t),x,y); }); });
+        // 분기 띠: 3개월 폭의 옅은 배경 + 차트 바로 위 이름표
+        if(QV){ const K=BUD_EV_KIND.q, step=xs.getPixelForValue(1)-xs.getPixelForValue(0);
+          QV.forEach((e,q)=>{ if(!e.t) return; const x0=xs.getPixelForValue(q*3)-step/2+3, x1=xs.getPixelForValue(q*3+2)+step/2-3;
+            ctx.fillStyle=K.line; ctx.fillRect(x0,chartArea.top,x1-x0,chartArea.bottom-chartArea.top);
+            ctx.fillStyle='rgba(62,142,94,.18)'; ctx.beginPath(); if(ctx.roundRect) ctx.roundRect(x0,chartArea.top-19,x1-x0,15,4); else ctx.rect(x0,chartArea.top-19,x1-x0,15); ctx.fill();
+            ctx.fillStyle=K.txt; ctx.fillText('🏠 '+e.t,(x0+x1)/2,chartArea.top-8); }); }
         ctx.restore(); } };      BUD_CHART=new Chart(cv,{ type:'bar', plugins:[evPlugin], data:{ labels:Array.from({length:12},(_,m)=>(m+1)+'월'), datasets:[
           {type:'bar', label:'예산', data:all.p, backgroundColor:'#DCD5FF', borderRadius:4, yAxisID:'y', order:3},
           {type:'bar', label:'집행', data:all.a, backgroundColor:all.a.map((_,m)=>m>cur?'rgba(124,92,255,.38)':'#7C5CFF'), borderRadius:4, yAxisID:'y', order:2},
           {type:'line', label:'예산 누적', data:cp, borderColor:'#A9A9AE', borderDash:[5,4], borderWidth:1.5, pointRadius:0, tension:.25, yAxisID:'y2', order:1},
           {type:'line', label:'집행 누적', data:ca, borderColor:'#1D1D1F', borderWidth:2, pointRadius:2, tension:.25, yAxisID:'y2', order:0} ]},
         options:{ responsive:true, maintainAspectRatio:false, interaction:{mode:'index',intersect:false},
-          layout:{ padding:{ top:evOn?(kinds.length*26+4):0 } },
+          layout:{ padding:{ top:evOn?(kinds.length*26+qH+4):0 } },
           plugins:{ legend:{ position:'bottom', labels:{ boxWidth:10, font:{size:11} } },
-            tooltip:{ callbacks:{ afterTitle:c=>(evOn&&c[0])?kinds.map(k=>EV[c[0].dataIndex][k].t?BUD_EV_KIND[k].ico+' '+EV[c[0].dataIndex][k].t:'').filter(Boolean).join('\n'):'',
+            tooltip:{ callbacks:{ afterTitle:c=>(evOn&&c[0])?[...kinds.map(k=>EV[c[0].dataIndex][k].t?BUD_EV_KIND[k].ico+' '+EV[c[0].dataIndex][k].t:''),(QV&&QV[Math.floor(c[0].dataIndex/3)].t)?'🏠 '+QV[Math.floor(c[0].dataIndex/3)].t:''].filter(Boolean).join('\n'):'',
               label:c=>' '+c.dataset.label+' '+budWon(c.raw)+((c.dataset.label==='집행'&&c.dataIndex>cur)?' (예정)':'') } } },
           scales:{ x:{ grid:{display:false}, ticks:{font:{size:11}} },
             y:{ beginAtZero:true, ticks:{ font:{size:10}, callback:v=>budBig(v) }, grid:{color:'#F1EFEA'} },
@@ -6807,10 +6820,11 @@
       <div class="grid grid-cols-1 lg:grid-cols-5 gap-4 mb-4">
         <div class="card p-5 lg:col-span-3">
           <div class="flex flex-wrap items-baseline justify-between gap-2"><h3 class="text-[15px] font-extrabold text-ink">월별 예산 vs 집행</h3>
-            <div class="flex items-center gap-3">${['off','on'].map(k=>`<label class="flex items-center gap-1 text-[12px] font-semibold cursor-pointer" style="color:${BUD_EV_KIND[k].txt}"><input type="checkbox" ${BUD_EV_ON[k]?'checked':''} onchange="budEvToggle('${k}',this.checked)" style="accent-color:${BUD_EV_KIND[k].dot}">${BUD_EV_KIND[k].ico} ${BUD_EV_KIND[k].lab}</label>`).join('')}
+            <div class="flex items-center gap-3">${['off','on','q'].map(k=>`<label class="flex items-center gap-1 text-[12px] font-semibold cursor-pointer" style="color:${BUD_EV_KIND[k].txt}"><input type="checkbox" ${BUD_EV_ON[k]?'checked':''} onchange="budEvToggle('${k}',this.checked)" style="accent-color:${BUD_EV_KIND[k].dot}">${BUD_EV_KIND[k].ico} ${BUD_EV_KIND[k].lab}</label>`).join('')}
             <span class="text-[11px] text-slate-400">연한 막대 = 이번 달 이후 예정분</span></div></div>
-          <div class="mt-3" style="height:${260+(BUD_EV_ON.off?26:0)+(BUD_EV_ON.on?26:0)}px"><canvas id="budChart"></canvas></div>
+          <div class="mt-3" style="height:${260+budEvPad()}px"><canvas id="budChart"></canvas></div>
           ${budEvAny()?`<details class="mt-2"><summary class="text-[11.5px] text-slate-500 cursor-pointer select-none">✏️ 월별 이벤트 고치기 <span class="text-slate-400">(적으면 팀 전체에 저장 · 비우면 숨김 · ↺ 기본값)</span></summary>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-1.5 mt-2">${budEvQ().map((e,q)=>`<label class="flex items-center gap-1.5 text-[11.5px]"><span class="shrink-0 font-bold" style="color:#2C6B45">🏠 ${q+1}Q</span><input value="${esc(e.t)}" placeholder="분기 캠페인 없음" onchange="budEvQSave(${q},this)" class="min-w-0 flex-1 border border-[#E6E3DC] rounded px-1.5 py-0.5" style="color:#2C6B45">${e.src==='edit'?`<button onclick="budEvQReset(${q})" title="기본값으로" class="text-slate-300 hover:text-ared">↺</button>`:''}</label>`).join('')}</div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-1 mt-2">${EV.map((e,m)=>`<div class="flex items-center gap-1.5 text-[11.5px]"><span class="w-7 shrink-0 font-bold text-slate-500 text-right">${m+1}월</span>
               ${['off','on'].map(k=>`<span class="shrink-0" title="${BUD_EV_KIND[k].lab}">${BUD_EV_KIND[k].ico}</span><input value="${esc(e[k].t)}" placeholder="${BUD_EV_KIND[k].lab} 없음" onchange="budEvSave('${k}',${m},this)" class="min-w-0 flex-1 border border-[#E6E3DC] rounded px-1.5 py-0.5" style="color:${BUD_EV_KIND[k].txt}">${e[k].src==='edit'?`<button onclick="budEvReset('${k}',${m})" title="기본값으로" class="text-slate-300 hover:text-ared">↺</button>`:''}`).join('')}</div>`).join('')}</div></details>`:''}
         </div>
