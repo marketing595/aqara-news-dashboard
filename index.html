@@ -6228,6 +6228,10 @@
       if(blur){ el.dataset.o=v; budSave(k,v); budAfterEdit(true); } else window.__budNT=setTimeout(()=>{ el.dataset.o=v; budSave(k,v); },700);
     }
     // 메모 모아보기에서 누르면 그 칸으로 이동
+    function budGoOver(){ const el=document.getElementById('budOverCard'); if(!el) return;
+      el.scrollIntoView({behavior:'smooth',block:'start'});
+      el.style.transition='box-shadow .3s'; el.style.boxShadow='0 0 0 3px rgba(191,83,50,.35)';
+      setTimeout(()=>{ el.style.boxShadow=''; },1600); }
     function budGoCell(i,k,m){
       if(BUD_VIEW!=='both'&&BUD_VIEW!==(k==='p'?'plan':'act')) BUD_VIEW='both';
       const x=budItems().find(z=>z.i===i); if(x&&BUD_FILTER&&BUD_FILTER!==x.g) BUD_FILTER='';
@@ -6645,10 +6649,26 @@
       const noteList=[]; shown.forEach(t=>t.subs.forEach(s=>s.items.forEach(x=>{
         for(let m=0;m<12;m++) ['p','a'].forEach(k=>{ const v=x.cn[k+'.'+m]; if(v) noteList.push({x,k,m,t:v}); }); })));
 
-      const tile=(lab,big,sub,col)=>`<div class="rounded-xl border border-[#ECE9E1] bg-white p-4">
-        <p class="text-[11.5px] font-bold text-slate-500">${lab}</p>
+      const tile=(lab,big,sub,col,click)=>`<div ${click?`onclick="${click}" role="button" tabindex="0" title="눌러서 아래 목록 보기"`:''} class="rounded-xl border border-[#ECE9E1] bg-white p-4 ${click?'cursor-pointer hover:border-[#BF5332] hover:bg-[#FFF8F6] transition':''}">
+        <p class="text-[11.5px] font-bold text-slate-500">${lab}${click?' <span class="text-[#BF5332]">▾ 보기</span>':''}</p>
         <p class="text-[22px] font-extrabold leading-tight mt-1 tabular-nums" style="color:${col||'#1D1D1F'}">${big}</p>
         <div class="text-[11.5px] text-slate-400 mt-1">${sub}</div></div>`;
+      // 예산 초과 항목 목록 — 초과액 큰 순, 누르면 표에서 처음으로 예산을 넘긴 달의 집행 칸으로
+      const overList=over.slice().sort((a,b)=>(b.at-b.pt)-(a.at-a.pt));
+      const overCard=over.length?`<div id="budOverCard" class="card p-4 sm:p-5 mb-4 border-l-4" style="border-left-color:#BF5332;scroll-margin-top:80px">
+        <div class="flex items-baseline justify-between mb-2"><h3 class="text-[15px] font-extrabold text-[#BF5332]">⚠️ 예산 초과 항목 ${over.length}개</h3>
+          <span class="text-[11px] text-slate-400">초과액 큰 순 · 누르면 표의 그 항목으로 이동</span></div>
+        <div class="overflow-x-auto"><table class="w-full text-[12.5px]">
+          <thead><tr class="text-[11px] text-slate-400"><th class="text-left font-semibold py-1">항목</th><th class="text-right font-semibold px-2">연간 예산</th><th class="text-right font-semibold px-2">집행</th><th class="text-right font-semibold px-2">초과액</th><th class="text-right font-semibold pl-2">집행률</th></tr></thead>
+          <tbody>${overList.map(x=>{ let m=x.a.findIndex((v,j)=>v>x.p[j]); if(m<0) m=x.a.findIndex(v=>v>0); if(m<0) m=0;
+            const r=budPct(x.at,x.pt);
+            return `<tr onclick="budGoCell(${x.i},'a',${m})" class="border-t border-[#F1EFEA] cursor-pointer hover:bg-[#FFF8F6]">
+              <td class="py-1.5 pr-2"><span class="text-slate-400">${esc(x.g.replace(' 마케팅',''))} › ${esc(x.s)} › </span><b class="text-ink">${esc(x.n)}</b></td>
+              <td class="px-2 text-right tabular-nums text-slate-500 whitespace-nowrap">${x.pt?budWon(x.pt):'–'}</td>
+              <td class="px-2 text-right tabular-nums whitespace-nowrap">${budWon(x.at)}</td>
+              <td class="px-2 text-right tabular-nums font-bold text-[#BF5332] whitespace-nowrap">+${budWon(x.at-x.pt)}</td>
+              <td class="pl-2 text-right tabular-nums whitespace-nowrap ${x.pt?'text-[#BF5332]':'text-slate-400'}">${x.pt?(r+'%'):'예산 외'}</td></tr>`; }).join('')}</tbody>
+        </table></div></div>`:'';
 
       // 부문별 카드
       const grpCards=tree.map(t=>{ const g=budAgg(t.items), r=budPct(g.at,g.pt);
@@ -6748,7 +6768,7 @@
           ${tile('집행 (예정 포함)', budBig(all.at)+'<span class="text-[13px] text-slate-400 font-bold">원</span>', `<div class="mb-1">${budBar(all.at,all.pt,6)}</div>연간 예산의 <b class="text-[#5B44C7]">${pr==null?'-':pr+'%'}</b>`, '#5B44C7')}
           ${tile('남은 예산', budBig(all.pt-all.at)+'<span class="text-[13px] text-slate-400 font-bold">원</span>', budWon(all.pt-all.at), all.pt-all.at<0?'#BF5332':'#5E7350')}
           ${tile((cur+1)+'월까지 진도', (budPct(toA,toP)==null?'-':budPct(toA,toP)+'%'), `${(cur+1)}월까지 예산 ${budBig(toP)} 중 ${budBig(toA)} 집행${futA?`<br>이후 예정 ${budBig(futA)}`:''}`)}
-          ${tile('예산 초과 항목', over.length+'<span class="text-[13px] text-slate-400 font-bold">개</span>', over.length?over.slice(0,3).map(x=>esc(x.g.replace(' 마케팅',''))+' '+esc(x.n.length>12?x.n.slice(0,12)+'…':x.n)).join('<br>')+(over.length>3?'<br>외 '+(over.length-3)+'개':''):'없음', over.length?'#BF5332':'#5E7350')}
+          ${tile('예산 초과 항목', over.length+'<span class="text-[13px] text-slate-400 font-bold">개</span>', over.length?over.slice(0,3).map(x=>esc(x.g.replace(' 마케팅',''))+' '+esc(x.n.length>12?x.n.slice(0,12)+'…':x.n)).join('<br>')+(over.length>3?'<br>외 '+(over.length-3)+'개':''):'없음', over.length?'#BF5332':'#5E7350', over.length?'budGoOver()':'')}
         </div>
         ${cur>=0?`<p class="text-[12px] text-slate-500 mt-3">이번 달(${cur+1}월) 예산 <b class="text-ink tabular-nums">${budWon(curP)}</b> · 집행 <b class="tabular-nums ${curA>curP?'text-ared':'text-[#5B44C7]'}">${budWon(curA)}</b></p>`:''}
       </div>
@@ -6771,6 +6791,8 @@
             <span class="shrink-0 font-bold text-[#B3261E] tabular-nums">${z.m+1}월</span>
             <span class="shrink-0 text-slate-500 max-w-[40%] truncate">${esc(x.g.replace(' 마케팅',''))} › ${esc(x.n)}</span>
             <span class="text-ink truncate">${esc(z.t)}</span><span class="ml-auto shrink-0 text-slate-400 tabular-nums">${esc(z.no)} · ${esc(z.d)}</span></button>`; }).join('')}</div></div>`:''}
+
+      ${overCard}
 
       <div class="card p-4 sm:p-5 mb-4">
         <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
