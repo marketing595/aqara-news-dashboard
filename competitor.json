@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31 01:14",
+ "generatedAt": "2027-01-01 01:29",
  "brands": [
   {
    "name": "아카라",
@@ -123,13 +123,13 @@
     "아카라이브",
     "아카라",
     "아카라 도어락",
-    "아카라치",
     "아카라 k100",
+    "아카라치",
     "아카라 홈캠",
     "아카라 스위치",
+    "아카라카",
     "아카라이브 19",
-    "아카라 l100",
-    "아카라카"
+    "아카라 l100"
    ],
    "recent": [
     {
@@ -338,13 +338,13 @@
     "헤이홈",
     "헤이홈 홈캠",
     "헤이홈 sd카드",
+    "헤이홈 연결",
     "헤이홈 거치대",
     "헤이홈 오프라인",
-    "헤이홈 연결",
     "헤이홈 공유",
     "헤이홈 중국",
-    "헤이홈 홈캠 거치대",
-    "헤이홈 카메라"
+    "헤이홈 카메라",
+    "헤이홈 홈캠 거치대"
    ],
    "recent": [
     {
@@ -443,60 +443,40 @@
    "name": "삼성 스마트싱스",
    "me": false,
    "query": "삼성 스마트싱스",
-   "total": 70587,
+   "total": 70556,
    "sentiment": {
-    "pos": 32,
-    "neu": 27,
+    "pos": 29,
+    "neu": 30,
     "neg": 1
    },
    "keywords": [
     [
      "AI",
-     41
+     44
     ],
     [
      "삼성전자는",
-     27
-    ],
-    [
-     "모바일",
-     19
-    ],
-    [
-     "프로",
-     19
+     29
     ],
     [
      "가전",
      17
     ],
     [
-     "IoT",
+     "모바일",
+     17
+    ],
+    [
+     "프로",
      17
     ],
     [
      "CES",
-     14
-    ],
-    [
-     "스마트빌딩",
-     14
-    ],
-    [
-     "TV",
-     13
-    ],
-    [
-     "디지털",
-     13
+     16
     ],
     [
      "플랫폼",
-     12
-    ],
-    [
-     "SmartThings",
-     11
+     13
     ],
     [
      "기기를",
@@ -504,23 +484,43 @@
     ],
     [
      "기반으로",
+     11
+    ],
+    [
+     "TV",
+     11
+    ],
+    [
+     "IoT",
+     11
+    ],
+    [
+     "디지털",
+     11
+    ],
+    [
+     "SmartThings",
      10
     ],
     [
-     "공조",
-     10
-    ],
-    [
-     "트윈",
-     10
-    ],
-    [
-     "플래티넘",
+     "스마트빌딩",
      10
     ],
     [
      "에이전틱",
      9
+    ],
+    [
+     "건물",
+     9
+    ],
+    [
+     "세계",
+     8
+    ],
+    [
+     "기능을",
+     8
     ]
    ],
    "posWords": [
@@ -529,19 +529,15 @@
      8
     ],
     [
-     "혁신",
-     6
-    ],
-    [
      "강화",
      6
     ],
     [
-     "글로벌",
+     "혁신",
      5
     ],
     [
-     "최초",
+     "글로벌",
      4
     ],
     [
@@ -553,23 +549,51 @@
      3
     ],
     [
+     "최초",
+     3
+    ],
+    [
      "협업",
      2
     ]
    ],
    "related": [
-    "삼성 스마트싱스 스테이션",
     "삼성 스마트싱스",
+    "삼성 스마트싱스 스테이션",
     "삼성 스마트싱스 허브",
     "삼성 스마트싱스 파인드",
     "삼성 스마트싱스 세탁기",
     "삼성 스마트싱스 앱",
     "삼성 스마트싱스 홈캠",
     "삼성 스마트싱스 허브 5세대",
-    "삼성 스마트싱스 오류",
+    "삼성 스마트싱스 스위치",
     "삼성 스마트싱스 허브 3세대"
    ],
    "recent": [
+    {
+     "title": "[미리보는 CES 2027] 혁신상 휩쓴 한국, 시장도 잡을까 ⑤",
+     "source": "mstoday.co.kr",
+     "date": "2026-12-31",
+     "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200944"
+    },
+    {
+     "title": "2027 신년사로 본 재계 키워드는 AI",
+     "source": "smedaily.co.kr",
+     "date": "2026-12-31",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=368218"
+    },
+    {
+     "title": "\"이미 산 가전에 돈 더 내라니\"⋯삼성 스마트싱스 유료화에 소비자 반발...",
+     "source": "autodaily.co.kr",
+     "date": "2026-12-31",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603299"
+    },
+    {
+     "title": "61조 원 향하는 인도 대형가전 시장…샤오미 가세 채비에 삼성은 절전·...",
+     "source": "g-enews.com",
+     "date": "2026-12-31",
+     "link": "https://www.g-enews.com/view.php?ud=202612301921228132fbbec65dfb_1"
+    },
     {
      "title": "\"공사 없이 스마트홈으로 바꾼다\"… 불가리아 'Shelly', 한국 시장 상륙",
      "source": "woodkorea.co.kr",
@@ -635,30 +659,6 @@
      "source": "wolyo.co.kr",
      "date": "2026-12-30",
      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322908"
-    },
-    {
-     "title": "삼성전자, CES서 북미 상업용 HVAC 정조준…“AI로 냉방 전력 최대 25% 절...",
-     "source": "전자신문",
-     "date": "2026-12-29",
-     "link": "https://n.news.naver.com/mnews/article/030/0003501949?sid=101"
-    },
-    {
-     "title": "AI가 가전 제어하는 시대…삼성 스마트싱스, 외부연동·기업 API 유료화",
-     "source": "머니투데이",
-     "date": "2026-12-29",
-     "link": "https://n.news.naver.com/mnews/article/008/0005461431?sid=101"
-    },
-    {
-     "title": "Matter 지원 더한 듀얼 릴레이 모듈... 티피링크 타포 S112 [연중기획-IT...",
-     "source": "ilovepc.co.kr",
-     "date": "2026-12-29",
-     "link": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61794"
-    },
-    {
-     "title": "코웨이 정수기 브랜드평판 1위…LG전자·SK매직 順",
-     "source": "pinpointnews.co.kr",
-     "date": "2026-12-29",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518558"
     }
    ]
   },
@@ -666,52 +666,52 @@
    "name": "LG 씽큐",
    "me": false,
    "query": "LG 씽큐",
-   "total": 78662,
+   "total": 78584,
    "sentiment": {
-    "pos": 46,
-    "neu": 14,
+    "pos": 44,
+    "neu": 16,
     "neg": 0
    },
    "keywords": [
     [
      "프로",
-     82
-    ],
-    [
-     "솔루션",
-     60
-    ],
-    [
-     "B2B",
-     60
+     80
     ],
     [
      "AI홈",
-     59
+     56
+    ],
+    [
+     "B2B",
+     56
+    ],
+    [
+     "솔루션",
+     56
     ],
     [
      "LG전자",
      54
     ],
     [
-     "글로벌",
-     43
-    ],
-    [
-     "전용",
-     43
-    ],
-    [
      "북미",
      42
     ],
     [
-     "LG전자는",
+     "글로벌",
+     42
+    ],
+    [
+     "전용",
      39
     ],
     [
+     "LG전자는",
+     36
+    ],
+    [
      "공급",
-     35
+     34
     ],
     [
      "AI",
@@ -723,7 +723,7 @@
     ],
     [
      "누적",
-     28
+     27
     ],
     [
      "LG전자가",
@@ -738,26 +738,30 @@
      23
     ],
     [
-     "2500가구를",
-     23
+     "출시한",
+     22
     ],
     [
-     "Pro",
+     "2500가구를",
      22
     ]
    ],
    "posWords": [
     [
      "확대",
-     54
+     51
     ],
     [
      "글로벌",
-     45
+     43
     ],
     [
      "공략",
      8
+    ],
+    [
+     "프리미엄",
+     3
     ],
     [
      "돌파",
@@ -766,10 +770,6 @@
     [
      "강화",
      3
-    ],
-    [
-     "프리미엄",
-     2
     ],
     [
      "1위",
@@ -785,14 +785,32 @@
     "lg 씽큐",
     "lg 씽큐 세탁기",
     "lg 씽큐 연결",
-    "lg 씽큐 허브",
     "lg 씽큐 와이파이",
+    "lg 씽큐 허브",
+    "lg 씽큐 티비연결",
     "lg 씽큐 제습기",
-    "lg 씽큐 초기화",
     "lg 씽큐 냉장고",
-    "lg 씽큐 에어컨"
+    "lg 씽큐 초기화"
    ],
    "recent": [
+    {
+     "title": "'11년 왕좌 굳히기'…LG전자, 현지 특화 'AI 에어컨 4총사'로 브라질 공...",
+     "source": "theguru.co.kr",
+     "date": "2026-12-31",
+     "link": "https://www.theguru.co.kr/news/article.html?no=111765"
+    },
+    {
+     "title": "LG 가전, 북미·유럽서 프리미엄 경쟁력 입증 [뉴스Q]",
+     "source": "newsq.co.kr",
+     "date": "2026-12-31",
+     "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501560"
+    },
+    {
+     "title": "삼성·LG, 가전 한계 넘는다⋯ ‘집·건물 통째’ 관리",
+     "source": "viva100.com",
+     "date": "2026-12-31",
+     "link": "https://www.viva100.com/article/20261230500634"
+    },
     {
      "title": "\"공사 없이 스마트홈으로 바꾼다\"… 불가리아 'Shelly', 한국 시장 상륙",
      "source": "woodkorea.co.kr",
@@ -864,24 +882,6 @@
      "source": "smarttimes.co.kr",
      "date": "2026-12-28",
      "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51787"
-    },
-    {
-     "title": "삼성전자, 가정용 히트펌프 'EHS 올인원' 국내 출시…KT, 기업 무선 서비...",
-     "source": "sisaon.co.kr",
-     "date": "2026-12-28",
-     "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=207330"
-    },
-    {
-     "title": "'모두의 AI' 내년 교육·세무·건강으로 확장…국민이 체감하는 AI 비서...",
-     "source": "newspim.com",
-     "date": "2026-12-28",
-     "link": "https://www.newspim.com/news/view/20261228001054"
-    },
-    {
-     "title": "LG전자, 가전·플랫폼 결합해 건설 B2B 사업 경쟁력 강화",
-     "source": "biztribune.co.kr",
-     "date": "2026-12-28",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365173"
     }
    ]
   },
@@ -889,20 +889,20 @@
    "name": "구글홈",
    "me": false,
    "query": "구글 홈",
-   "total": 77311,
+   "total": 77210,
    "sentiment": {
-    "pos": 10,
-    "neu": 36,
-    "neg": 14
+    "pos": 9,
+    "neu": 35,
+    "neg": 16
    },
    "keywords": [
     [
      "AI",
-     24
+     23
     ],
     [
      "으로",
-     21
+     20
     ],
     [
      "번역한",
@@ -914,6 +914,10 @@
     ],
     [
      "전문",
+     17
+    ],
+    [
+     "입니다",
      17
     ],
     [
@@ -929,31 +933,31 @@
      16
     ],
     [
-     "입니다",
+     "구글번역",
      16
     ],
     [
-     "구글번역",
-     15
-    ],
-    [
      "높이기를",
-     13
+     14
     ],
     [
      "노력하고",
-     13
+     14
     ],
     [
      "있습니다",
-     12
+     13
     ],
     [
      "번역에",
-     12
+     13
     ],
     [
      "오류가",
+     13
+    ],
+    [
+     "이해도",
      12
     ],
     [
@@ -961,25 +965,21 @@
      12
     ],
     [
-     "이해도",
-     11
-    ],
-    [
-     "1월",
-     11
+     "naver",
+     10
     ]
    ],
    "posWords": [
     [
      "확대",
-     9
+     4
     ],
     [
      "협업",
      3
     ],
     [
-     "주목",
+     "돌파",
      2
     ],
     [
@@ -991,22 +991,22 @@
      2
     ],
     [
+     "혁신",
+     1
+    ],
+    [
+     "주목",
+     1
+    ],
+    [
      "호실적",
-     1
-    ],
-    [
-     "글로벌",
-     1
-    ],
-    [
-     "수상",
      1
     ]
    ],
    "related": [
     "구글 홈 스피커",
-    "구글 홈 허브",
     "구글 홈",
+    "구글 홈 허브",
     "구글 홈 미니",
     "구글 홈 제미나이",
     "구글 홈페이지",
@@ -1016,6 +1016,60 @@
     "구글 홈마켓"
    ],
    "recent": [
+    {
+     "title": "민주당 김민석·한병도, 연말 본회의와 탄핵 정국 대응 밝혀",
+     "source": "breaknews.com",
+     "date": "2027-01-01",
+     "link": "http://www.breaknews.com/1266138"
+    },
+    {
+     "title": "자주, 한파에 기능성 내의 '자주 히트' 판매량 최대 165%↑",
+     "source": "breaknews.com",
+     "date": "2026-12-31",
+     "link": "http://www.breaknews.com/1266064"
+    },
+    {
+     "title": "이케아 코리아, 새 학기 앞두고 책상·의자 최대 15% 할인",
+     "source": "breaknews.com",
+     "date": "2026-12-31",
+     "link": "http://www.breaknews.com/1266068"
+    },
+    {
+     "title": "최대 170연속 무료 뽑기에 3,000쿼츠까지! WFS '헤븐 번즈 레드' 새해 선...",
+     "source": "gamechosun.co.kr",
+     "date": "2026-12-31",
+     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229894"
+    },
+    {
+     "title": "2026년 DI에서 놓치면 안 되는 마케팅 기사는?",
+     "source": "ditoday.com",
+     "date": "2026-12-31",
+     "link": "https://ditoday.com/2026%eb%85%84-di%ec%97%90%ec%84%9c-%eb%86%93%ec%b9%98%eb%a9%b4-%ec%95%88-%eb%90%98%eb%8a%94-%eb%a7%88%ec%bc%80%ed%8c%85-%ea%b8%b0%ec%82%ac%eb%8a%94/"
+    },
+    {
+     "title": "[미리보는 CES 2027] 혁신상 휩쓴 한국, 시장도 잡을까 ⑤",
+     "source": "mstoday.co.kr",
+     "date": "2026-12-31",
+     "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200944"
+    },
+    {
+     "title": "삼성·LG 장기 OS 전략…스마트TV와 앱의 엇갈린 수명",
+     "source": "itdaily.kr",
+     "date": "2026-12-31",
+     "link": "https://www.itdaily.kr/news/articleView.html?idxno=243957"
+    },
+    {
+     "title": "[Who Is ?] 정용진 신세계그룹 회장",
+     "source": "businesspost.co.kr",
+     "date": "2026-12-31",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455000"
+    },
+    {
+     "title": "[2027 화웨이 전망] 매출 1조 위안 돌파속 AI 인프라·하모니OS로 ‘脫美...",
+     "source": "g-enews.com",
+     "date": "2026-12-31",
+     "link": "https://www.g-enews.com/view.php?ud=2026123019403493910c8c1c064d_1"
+    },
     {
      "title": "민주당 김민석·한병도, 조 대법원장 탄핵심판·일몰법 처리 총력",
      "source": "breaknews.com",
@@ -1051,60 +1105,6 @@
      "source": "ppss.kr",
      "date": "2026-12-30",
      "link": "https://www.ppss.kr/news/articleView.html?idxno=329303"
-    },
-    {
-     "title": "AI가전 경쟁에도…스마트홈 가전 출하량은 12% 급감",
-     "source": "전자신문",
-     "date": "2026-12-30",
-     "link": "https://n.news.naver.com/mnews/article/030/0003502402?sid=105"
-    },
-    {
-     "title": "르세라핌 사쿠라, 뜨개질 머치 ‘꾸로셰’ 세 번째 시즌..스웨터·가방까...",
-     "source": "breaknews.com",
-     "date": "2026-12-30",
-     "link": "http://www.breaknews.com/1265513"
-    },
-    {
-     "title": "대구시, 청년 공공인턴 43명 모집…2월 한 달간 행정 실무 경험 제공",
-     "source": "breaknews.com",
-     "date": "2026-12-30",
-     "link": "http://www.breaknews.com/1265526"
-    },
-    {
-     "title": "내가 보는 화면 AI도…삼성·LG 스크린 경쟁, 개인정보 보호 시험대",
-     "source": "news1.kr",
-     "date": "2026-12-30",
-     "link": "https://n.news.naver.com/mnews/article/421/0009372913?sid=101"
-    },
-    {
-     "title": "르세라핌 사쿠라, 뜨개질 머치 '꾸로셰' 새 시즌…\"일상에 작은 따뜻함...",
-     "source": "enews.imbc.com",
-     "date": "2026-12-30",
-     "link": "https://m.entertain.naver.com/article/408/0000332993"
-    },
-    {
-     "title": "LG전자, '삼성 TV 광고통' 김남호 상무 영입",
-     "source": "newsway.co.kr",
-     "date": "2026-12-30",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026123010050660749"
-    },
-    {
-     "title": "르세라핌 사쿠라, 뜨개질 머치 ‘꾸로셰’ 3번째 시즌 공개…취향 담은...",
-     "source": "osen.co.kr",
-     "date": "2026-12-30",
-     "link": "https://m.entertain.naver.com/article/109/0005659693"
-    },
-    {
-     "title": "르세라핌 사쿠라, '꾸로셰' 시즌3 공개",
-     "source": "bntnews.co.kr",
-     "date": "2026-12-30",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612300151"
-    },
-    {
-     "title": "中 추격에 TV 마진 한계...삼성·LG전자, 에이전틱 AI TV로 승부수",
-     "source": "asiaa.co.kr",
-     "date": "2026-12-30",
-     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=278203"
     }
    ]
   }
@@ -1157,7 +1157,8 @@
    "2026-08-01",
    "2026-09-01",
    "2026-10-01",
-   "2026-11-01"
+   "2026-11-01",
+   "2026-12-01"
   ],
   "series": {
    "아카라": [
@@ -1207,7 +1208,8 @@
     10.53,
     8.31,
     9.14,
-    8.7
+    8.7,
+    8.43
    ],
    "헤이홈": [
     44.57,
@@ -1256,7 +1258,8 @@
     57.56,
     47.46,
     44.77,
-    46.52
+    46.52,
+    38.91
    ],
    "삼성 스마트싱스": [
     15.63,
@@ -1305,7 +1308,8 @@
     23.08,
     20.5,
     10.91,
-    10.41
+    10.41,
+    9.07
    ],
    "LG 씽큐": [
     1.79,
@@ -1354,7 +1358,8 @@
     1.11,
     0.68,
     0.45,
-    0.37
+    0.37,
+    0.34
    ],
    "구글홈": [
     7.28,
@@ -1403,7 +1408,8 @@
     2.45,
     1.96,
     2.2,
-    2.24
+    2.24,
+    3.28
    ]
   }
  }
