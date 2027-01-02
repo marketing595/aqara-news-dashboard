@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02",
+ "generatedAt": "2027-01-03",
  "year": 2027,
  "basis": "keywords",
  "items": [
@@ -124,78 +124,72 @@
   {
    "name": "삼성 스마트싱스",
    "query": "삼성 스마트싱스",
-   "ytd": 2,
+   "ytd": 4,
    "capped": false,
    "analyzed": 100,
    "topKw": [
     {
      "kw": "AI",
-     "n": 83,
-     "title": "이재용·최태원·정의선·구광모...4대그룹, AI 경쟁력 강화에 '올인'",
-     "link": "https://sateconomy.co.kr/news/view/1065602102503167"
-    },
-    {
-     "kw": "모바일",
-     "n": 51,
-     "title": "[미리보는 CES 2027] 선언 넘어 상용화…'일하는 AI·로봇' 전면전",
-     "link": "https://www.ajunews.com/view/20261230153259504"
+     "n": 84,
+     "title": "[인생2막, 실버 블루오션-①대기업 '실버테크'] 산업계 핵심 소비층 부...",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097715"
     },
     {
      "kw": "IoT",
      "n": 50,
-     "title": "삼성전자, CES서 북미 상업용 HVAC 정조준…“AI로 냉방 전력 최대 25% 절...",
-     "link": "https://www.etnews.com/20261229000298"
+     "title": "[인생2막, 실버 블루오션-①대기업 '실버테크'] 산업계 핵심 소비층 부...",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097715"
+    },
+    {
+     "kw": "모바일",
+     "n": 50,
+     "title": "AI가 알아서 집안일 척척…삼성·LG전자가 그리는 AI홈은?[CES 프리뷰③]",
+     "link": "https://www.newsis.com/view/NISX20261231_0003931405"
     },
     {
      "kw": "스마트빌딩",
-     "n": 48,
+     "n": 46,
      "title": "삼성전자·LG전자, 'HVAC·IoT' 현지화 승부",
      "link": "https://www.techm.kr/news/articleView.html?idxno=158697"
     },
     {
      "kw": "프로",
-     "n": 44,
+     "n": 43,
      "title": "삼성전자, 유럽 공조 사업 수장 10년 만에 교체 … HVAC 사업 전략 재정...",
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050078.html"
     },
     {
      "kw": "TV",
      "n": 42,
-     "title": "[미리보는 CES 2027] 선언 넘어 상용화…'일하는 AI·로봇' 전면전",
-     "link": "https://www.ajunews.com/view/20261230153259504"
+     "title": "[인생2막, 실버 블루오션-①대기업 '실버테크'] 산업계 핵심 소비층 부...",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097715"
+    },
+    {
+     "kw": "기기",
+     "n": 37,
+     "title": "[인생2막, 실버 블루오션-①대기업 '실버테크'] 산업계 핵심 소비층 부...",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097715"
     },
     {
      "kw": "디지털",
-     "n": 38,
+     "n": 37,
      "title": "삼성전자·LG전자, 'HVAC·IoT' 현지화 승부",
      "link": "https://www.techm.kr/news/articleView.html?idxno=158697"
     },
     {
-     "kw": "기기",
-     "n": 36,
-     "title": "[미리보는 CES 2027] 혁신상 휩쓴 한국, 시장도 잡을까 ⑤",
-     "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200944"
-    },
-    {
      "kw": "트윈",
-     "n": 34,
+     "n": 33,
      "title": "삼성전자·LG전자, 'HVAC·IoT' 현지화 승부",
      "link": "https://www.techm.kr/news/articleView.html?idxno=158697"
     },
     {
      "kw": "인증",
-     "n": 32,
+     "n": 31,
      "title": "[2027 IT 산업 대전망] 가전·정보기기, 메모리값 상승에 스마트폰·PC 시...",
      "link": "https://www.itdaily.kr/news/articleView.html?idxno=243958"
     },
     {
      "kw": "캠퍼스",
-     "n": 32,
-     "title": "삼성전자, 스마트스코어 '플래티넘' 국내 최초 획득...서울 R&D 캠퍼스 C...",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56408"
-    },
-    {
-     "kw": "서울",
      "n": 31,
      "title": "삼성전자, 스마트스코어 '플래티넘' 국내 최초 획득...서울 R&D 캠퍼스 C...",
      "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56408"
@@ -207,137 +201,143 @@
      "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56408"
     },
     {
-     "kw": "가전",
-     "n": 28,
-     "title": "\"이미 산 가전에 돈 더 내라니\"⋯삼성 스마트싱스 유료화에 소비자 반발...",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603299"
-    },
-    {
-     "kw": "건물",
-     "n": 26,
-     "title": "삼성전자, 유럽 공조 사업 수장 10년 만에 교체 … HVAC 사업 전략 재정...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050078.html"
-    },
-    {
-     "kw": "획득",
-     "n": 25,
+     "kw": "서울",
+     "n": 30,
      "title": "삼성전자, 스마트스코어 '플래티넘' 국내 최초 획득...서울 R&D 캠퍼스 C...",
      "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56408"
     },
     {
-     "kw": "CES",
-     "n": 23,
-     "title": "[미리보는 CES 2027] 혁신상 휩쓴 한국, 시장도 잡을까 ⑤",
-     "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200944"
+     "kw": "가전",
+     "n": 29,
+     "title": "[인생2막, 실버 블루오션-①대기업 '실버테크'] 산업계 핵심 소비층 부...",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097715"
+    },
+    {
+     "kw": "건물",
+     "n": 25,
+     "title": "삼성전자, 유럽 공조 사업 수장 10년 만에 교체 … HVAC 사업 전략 재정...",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050078.html"
     },
     {
      "kw": "플랫폼",
-     "n": 22,
-     "title": "[미리보는 CES 2027] 혁신상 휩쓴 한국, 시장도 잡을까 ⑤",
-     "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200944"
+     "n": 24,
+     "title": "[인생2막, 실버 블루오션-①대기업 '실버테크'] 산업계 핵심 소비층 부...",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097715"
+    },
+    {
+     "kw": "CES",
+     "n": 24,
+     "title": "AI가 알아서 집안일 척척…삼성·LG전자가 그리는 AI홈은?[CES 프리뷰③]",
+     "link": "https://www.newsis.com/view/NISX20261231_0003931405"
+    },
+    {
+     "kw": "획득",
+     "n": 24,
+     "title": "삼성전자, 스마트스코어 '플래티넘' 국내 최초 획득...서울 R&D 캠퍼스 C...",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56408"
     }
    ]
   },
   {
    "name": "LG 씽큐",
    "query": "LG 씽큐",
-   "ytd": 0,
+   "ytd": 2,
    "capped": false,
    "analyzed": 100,
    "topKw": [
     {
      "kw": "LG전자",
-     "n": 227,
-     "title": "'11년 왕좌 굳히기'…LG전자, 현지 특화 'AI 에어컨 4총사'로 브라질 공...",
-     "link": "https://www.theguru.co.kr/news/article.html?no=111765"
+     "n": 225,
+     "title": "[CES 2027] 삼성전자·SK하이닉스·LG전자, AI 메모리·AI홈·로봇 총력전",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309988"
     },
     {
      "kw": "프로",
-     "n": 204,
+     "n": 199,
      "title": "LG 가전, 북미·유럽서 프리미엄 경쟁력 입증 [뉴스Q]",
      "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501560"
     },
     {
      "kw": "북미",
-     "n": 120,
+     "n": 119,
      "title": "LG 가전, 북미·유럽서 프리미엄 경쟁력 입증 [뉴스Q]",
      "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501560"
     },
     {
      "kw": "B2B",
-     "n": 115,
+     "n": 113,
      "title": "LG 가전, 북미·유럽서 프리미엄 경쟁력 입증 [뉴스Q]",
      "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501560"
     },
     {
      "kw": "AI홈",
-     "n": 105,
-     "title": "LG 가전, 북미·유럽서 프리미엄 경쟁력 입증 [뉴스Q]",
-     "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501560"
+     "n": 102,
+     "title": "[CES 2027] 삼성전자·SK하이닉스·LG전자, AI 메모리·AI홈·로봇 총력전",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309988"
     },
     {
      "kw": "솔루션",
-     "n": 101,
-     "title": "LG 가전, 북미·유럽서 프리미엄 경쟁력 입증 [뉴스Q]",
-     "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501560"
+     "n": 99,
+     "title": "[인생2막, 실버 블루오션-①대기업 '실버테크'] 산업계 핵심 소비층 부...",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097715"
     },
     {
      "kw": "전용",
-     "n": 75,
+     "n": 73,
      "title": "LG전자, AI홈 솔루션 글로벌 공략 속도…북미 2500가구 공급 돌파",
      "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=527214"
     },
     {
      "kw": "공급",
-     "n": 72,
-     "title": "삼성·LG, 가전 한계 넘는다⋯ ‘집·건물 통째’ 관리",
-     "link": "https://www.viva100.com/article/20261230500634"
-    },
-    {
-     "kw": "2500가구",
-     "n": 59,
-     "title": "삼성·LG, 가전 한계 넘는다⋯ ‘집·건물 통째’ 관리",
-     "link": "https://www.viva100.com/article/20261230500634"
-    },
-    {
-     "kw": "3월",
-     "n": 56,
+     "n": 71,
      "title": "삼성·LG, 가전 한계 넘는다⋯ ‘집·건물 통째’ 관리",
      "link": "https://www.viva100.com/article/20261230500634"
     },
     {
      "kw": "AI",
-     "n": 54,
-     "title": "'11년 왕좌 굳히기'…LG전자, 현지 특화 'AI 에어컨 4총사'로 브라질 공...",
-     "link": "https://www.theguru.co.kr/news/article.html?no=111765"
+     "n": 58,
+     "title": "[CES 2027] 삼성전자·SK하이닉스·LG전자, AI 메모리·AI홈·로봇 총력전",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309988"
+    },
+    {
+     "kw": "2500가구",
+     "n": 58,
+     "title": "삼성·LG, 가전 한계 넘는다⋯ ‘집·건물 통째’ 관리",
+     "link": "https://www.viva100.com/article/20261230500634"
+    },
+    {
+     "kw": "3월",
+     "n": 55,
+     "title": "삼성·LG, 가전 한계 넘는다⋯ ‘집·건물 통째’ 관리",
+     "link": "https://www.viva100.com/article/20261230500634"
+    },
+    {
+     "kw": "가전",
+     "n": 53,
+     "title": "[CES 2027] 삼성전자·SK하이닉스·LG전자, AI 메모리·AI홈·로봇 총력전",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309988"
     },
     {
      "kw": "유럽",
-     "n": 54,
+     "n": 53,
      "title": "LG전자, 가전·플랫폼 결합해 건설 B2B 사업 경쟁력 강화",
      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365173"
     },
     {
-     "kw": "가전",
-     "n": 52,
-     "title": "LG 가전, 북미·유럽서 프리미엄 경쟁력 입증 [뉴스Q]",
-     "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501560"
-    },
-    {
      "kw": "건물",
-     "n": 52,
+     "n": 50,
      "title": "삼성·LG, 가전 한계 넘는다⋯ ‘집·건물 통째’ 관리",
      "link": "https://www.viva100.com/article/20261230500634"
     },
     {
      "kw": "누적",
-     "n": 51,
+     "n": 50,
      "title": "삼성·LG, 가전 한계 넘는다⋯ ‘집·건물 통째’ 관리",
      "link": "https://www.viva100.com/article/20261230500634"
     },
     {
      "kw": "규모",
-     "n": 45,
+     "n": 44,
      "title": "삼성·LG, 가전 한계 넘는다⋯ ‘집·건물 통째’ 관리",
      "link": "https://www.viva100.com/article/20261230500634"
     },
@@ -349,7 +349,7 @@
     },
     {
      "kw": "Pro",
-     "n": 37,
+     "n": 36,
      "title": "LG전자, AI홈 솔루션 글로벌 공략 속도…북미 2500가구 공급 돌파",
      "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=527214"
     }
@@ -592,25 +592,25 @@
   {
    "name": "구글 홈",
    "query": "구글 홈 스마트홈",
-   "ytd": 3,
+   "ytd": 4,
    "capped": false,
    "analyzed": 100,
    "topKw": [
     {
      "kw": "AI",
-     "n": 81,
-     "title": "똘똘한 '비서' 뒀더니...'딸깍' 한 번에 '뚝딱', 돈도 시간도 아꼈다",
-     "link": "https://www.mt.co.kr/tech/2027/01/01/2026123109433526214"
+     "n": 82,
+     "title": "[신년기획 / 붉은 양의 승부사들 ⑤] AI에 사활 건 67년생 CEO, 숫자로 답...",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=647471"
     },
     {
      "kw": "TV",
-     "n": 79,
+     "n": 76,
      "title": "삼성·LG 장기 OS 전략…스마트TV와 앱의 엇갈린 수명",
      "link": "https://www.itdaily.kr/news/articleView.html?idxno=243957"
     },
     {
      "kw": "스마트폰",
-     "n": 43,
+     "n": 42,
      "title": "고향사랑기부 세액공제 확대…지역사랑상품권 최대 14% 할인",
      "link": "http://www.breaknews.com/1266351"
     },
@@ -628,9 +628,9 @@
     },
     {
      "kw": "삼성전자",
-     "n": 28,
-     "title": "LG전자, '삼성 TV 광고통' 김남호 상무 영입",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026123010050660749"
+     "n": 29,
+     "title": "[신년기획 / 붉은 양의 승부사들 ⑤] AI에 사활 건 67년생 CEO, 숫자로 답...",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=647471"
     },
     {
      "kw": "애플",
@@ -640,13 +640,13 @@
     },
     {
      "kw": "기기",
-     "n": 22,
+     "n": 21,
      "title": "[2027 화웨이 전망] 매출 1조 위안 돌파속 AI 인프라·하모니OS로 ‘脫美...",
      "link": "https://www.g-enews.com/view.php?ud=2026123019403493910c8c1c064d_1"
     },
     {
      "kw": "사진",
-     "n": 22,
+     "n": 21,
      "title": "구글, 안드로이드 17에 양자내성암호 도입…앱 보안 강화",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725969"
     },
@@ -681,22 +681,22 @@
      "link": "https://www.news1.kr/industry/general-industry/6403143"
     },
     {
+     "kw": "이용자",
+     "n": 14,
+     "title": "[신년기획 / 붉은 양의 승부사들 ⑤] AI에 사활 건 67년생 CEO, 숫자로 답...",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=647471"
+    },
+    {
      "kw": "샤오미",
-     "n": 15,
+     "n": 13,
      "title": "영화인 줄 알았더니 우리 집이네…한가인도 놀란 '천만 앱' [손안의 패권...",
      "link": "https://www.hankyung.com/article/202612190342g"
     },
     {
      "kw": "QLED",
-     "n": 14,
+     "n": 13,
      "title": "샤오미, 70만원대 65인치 QLED TV 출시…3년 무상 보증 승부수",
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894534"
-    },
-    {
-     "kw": "이용자",
-     "n": 13,
-     "title": "삼성·LG 장기 OS 전략…스마트TV와 앱의 엇갈린 수명",
-     "link": "https://www.itdaily.kr/news/articleView.html?idxno=243957"
     },
     {
      "kw": "아마존",
